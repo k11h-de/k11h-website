@@ -5,15 +5,15 @@ menu_item: 2
 
 # k11h SecOps Services
 
-Ich prüfe Web-Anwendungen auf Schwachstellen, schule Entwicklungs- und Betriebsteams und begleite den Aufbau von Bug-Bounty- und Vulnerability-Disclosure-Programmen.
+Ich analysiere die Sicherheit von Web-Anwendungen, schule Entwicklungs- und Betriebsteams und konzipiere Bug-Bounty- und Vulnerability-Disclosure-Programme. Alle Leistungen erbringe ich persönlich und eigenverantwortlich.
 
 Die Leistungen richten sich an Behörden und öffentliche Auftraggeber, an mittelständische Unternehmen mit eigener Web-Anwendung und an Agenturen.
 
 ## Leistungen
 
-### Web-App-Assessment
+### Sicherheitsanalyse von Web-Anwendungen
 
-Sicherheitsprüfung einer Web-Anwendung aus Sicht eines Angreifers. Grundlage sind OWASP Top 10 und OWASP ASVS.
+Analyse einer Web-Anwendung aus Sicht eines Angreifers, Bewertung der Befunde und Empfehlungen zur Behebung. Grundlage sind OWASP Top 10 und OWASP ASVS.
 
 * Scoping-Termin, schriftliche Testfreigabe, Testzeitraum nach Absprache
 * manuelle Prüfung, unterstützt durch Tools wie Burp Suite, ffuf und nuclei
@@ -34,18 +34,18 @@ Praxisnahe Workshops zu Web-App-Security für Entwicklung, Betrieb und Security-
 
 **Umfang:** 1 Tag inkl. Vorbereitung · **ab 1.800 €**
 
-### Bug-Bounty- und VDP-Aufbau
+### Konzeption von Bug-Bounty- und VDP-Programmen
 
-Begleitung beim Aufbau eines Bug-Bounty-Programms oder einer Vulnerability Disclosure Policy, aus Sicht der Organisation, die Meldungen empfängt.
+Konzeption eines Bug-Bounty-Programms oder einer Vulnerability Disclosure Policy, aus Sicht der Organisation, die Meldungen empfängt.
 
 * Scope, Regeln und Belohnungsmodell
 * `security.txt` und ein verlässlicher Meldeweg
 * Triage-Prozess, Bewertung nach CVSS und Kommunikation mit Researchern
-* Auswahl einer Plattform oder Eigenbetrieb
+* Bewertung: Plattform oder Eigenbetrieb
 
 **Umfang:** 3 Tage · **ab 3.600 €**
 
-Alle Preise netto. Die Angebote richten sich an Unternehmen und öffentliche Auftraggeber.
+Alle Preise sind Endpreise. Als Kleinunternehmer berechne ich gemäß § 19 UStG keine Umsatzsteuer. Die Angebote richten sich an Unternehmen und öffentliche Auftraggeber.
 
 ## Responsible Disclosure und Aufträge
 
