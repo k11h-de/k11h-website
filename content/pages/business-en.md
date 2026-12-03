@@ -1,0 +1,70 @@
+Title: business
+slug: business
+lang: en
+menu_item: 2
+
+# k11h SecOps Services
+
+I test web applications for vulnerabilities, train development and operations teams, and help organisations set up bug bounty and vulnerability disclosure programmes.
+
+My services are aimed at public authorities, mid-sized companies running their own web applications, and agencies.
+
+## Services
+
+### Web app assessment
+
+Security assessment of a web application from an attacker's point of view, based on the OWASP Top 10 and OWASP ASVS.
+
+* scoping call, written test authorisation, test window by agreement
+* manual testing, supported by tools such as Burp Suite, ffuf and nuclei
+* report with reproducible findings, CVSS scores and concrete recommendations
+* wrap-up session with development and operations
+
+**Scope:** 3 days · **from €3,600**<br>
+**Retest** after remediation: 0.5 days · €600
+
+### Workshops and trainings
+
+Hands-on web app security workshops for development, operations and security teams, built on real vulnerabilities from bug bounty reports and including live demos.
+
+* common vulnerabilities such as SQL injection, XSS, path traversal and broken access control
+* the external researcher's perspective: what they find and what internal teams miss
+* defence at code, server and browser level
+* on site in Berlin or remote, up to 12 participants
+
+**Scope:** 1 day incl. preparation · **from €1,800**
+
+### Bug bounty and VDP setup
+
+Support in setting up a bug bounty programme or a vulnerability disclosure policy, from the perspective of the organisation receiving the reports.
+
+* scope, rules and reward model
+* `security.txt` and a reliable reporting channel
+* triage process, CVSS-based rating and communication with researchers
+* choosing a platform or running the programme in-house
+
+**Scope:** 3 days · **from €3,600**
+
+All prices are net. Offers are for businesses and public sector clients only.
+
+## Responsible disclosure and paid work
+
+Vulnerabilities I find independently are reported free of charge and without conditions. A report is neither an offer nor a precondition for an engagement. Engagements only start at your request.
+
+## Terms
+
+* I work on this part-time and take on few engagements at a time. Please allow about four weeks of lead time.
+* I do not accept engagements from the publishing and education sectors.
+* Testing only takes place with written authorisation and an agreed scope.
+
+## Credentials
+
+* Workshop [Web App Security & Bug Bounty Lessons Learned]({filename}/security/conference.md), SLAC 2026
+* [GitLab Certified Security Associate]({static}/static/2026.07.GitLab-Certified-Security-Associate.pdf){:target="_blank"} (2026)
+* [IBM and ISC2 Cybersecurity Specialist]({static}/static/2025.09.IBM-CyberSecurity-Specialist.pdf){:target="_blank"} (2025)
+* [Google Cybersecurity Certified Professional]({static}/static/2024.11.Google-CyberSecurity.pdf){:target="_blank"} (2024)
+* bug bounty profiles on [Intigriti](https://app.intigriti.com/profile/karsten_berlin){:target="_blank"} and [HackerOne](https://hackerone.com/k11h){:target="_blank"}
+
+## Contact
+
+Please send enquiries to [mail@k11h.de](mailto:mail@k11h.de). A short description of the application or topic, the preferred time frame and a contact person help me respond quickly.

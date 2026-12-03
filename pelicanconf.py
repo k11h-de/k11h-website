@@ -4,9 +4,9 @@
 from datetime import datetime
 
 AUTHOR = 'Karsten'
-SITENAME = 'k11h DevOps'
-SITETITLE = "k11h DevOps"
-SITESUBTITLE = "devops professional"
+SITENAME = 'k11h SecOps'
+SITETITLE = "k11h SecOps"
+SITESUBTITLE = "security & devops"
 SITEURL = ''
 SITELOGO = "/images/logo.svg"
 FAVICON = '/favicon.ico'

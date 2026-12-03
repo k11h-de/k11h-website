@@ -1,0 +1,70 @@
+Title: business
+slug: business
+lang: de
+menu_item: 2
+
+# k11h SecOps Services
+
+Ich prüfe Web-Anwendungen auf Schwachstellen, schule Entwicklungs- und Betriebsteams und begleite den Aufbau von Bug-Bounty- und Vulnerability-Disclosure-Programmen.
+
+Die Leistungen richten sich an Behörden und öffentliche Auftraggeber, an mittelständische Unternehmen mit eigener Web-Anwendung und an Agenturen.
+
+## Leistungen
+
+### Web-App-Assessment
+
+Sicherheitsprüfung einer Web-Anwendung aus Sicht eines Angreifers. Grundlage sind OWASP Top 10 und OWASP ASVS.
+
+* Scoping-Termin, schriftliche Testfreigabe, Testzeitraum nach Absprache
+* manuelle Prüfung, unterstützt durch Tools wie Burp Suite, ffuf und nuclei
+* Bericht mit nachvollziehbaren Befunden, CVSS-Bewertung und konkreten Empfehlungen
+* Abschlussbesprechung mit Entwicklung und Betrieb
+
+**Umfang:** 3 Tage · **ab 3.600 €**<br>
+**Nachtest** nach Behebung: 0,5 Tage · 600 €
+
+### Workshops und Schulungen
+
+Praxisnahe Workshops zu Web-App-Security für Entwicklung, Betrieb und Security-Teams. Grundlage sind reale Schwachstellen aus Bug-Bounty-Meldungen, mit Live-Demos.
+
+* typische Schwachstellen wie SQL Injection, XSS, Path Traversal und fehlerhafte Zugriffskontrolle
+* die Perspektive externer Researcher: was sie finden und was interne Teams übersehen
+* Abwehr auf Code-, Server- und Browserebene
+* vor Ort in Berlin oder remote, bis 12 Teilnehmende
+
+**Umfang:** 1 Tag inkl. Vorbereitung · **ab 1.800 €**
+
+### Bug-Bounty- und VDP-Aufbau
+
+Begleitung beim Aufbau eines Bug-Bounty-Programms oder einer Vulnerability Disclosure Policy, aus Sicht der Organisation, die Meldungen empfängt.
+
+* Scope, Regeln und Belohnungsmodell
+* `security.txt` und ein verlässlicher Meldeweg
+* Triage-Prozess, Bewertung nach CVSS und Kommunikation mit Researchern
+* Auswahl einer Plattform oder Eigenbetrieb
+
+**Umfang:** 3 Tage · **ab 3.600 €**
+
+Alle Preise netto. Die Angebote richten sich an Unternehmen und öffentliche Auftraggeber.
+
+## Responsible Disclosure und Aufträge
+
+Schwachstellen, die ich unabhängig finde, melde ich kostenlos und ohne Bedingung. Eine Meldung ist kein Angebot und keine Voraussetzung für einen Auftrag. Aufträge entstehen ausschließlich auf Ihre Anfrage.
+
+## Rahmenbedingungen
+
+* Ich arbeite nebenberuflich und nehme wenige Aufträge parallel an. Planen Sie etwa vier Wochen Vorlauf ein.
+* Aufträge aus der Verlags- und Bildungsbranche nehme ich nicht an.
+* Tests finden nur mit schriftlicher Freigabe und festgelegtem Scope statt.
+
+## Nachweise
+
+* Workshop [Web App Security & Bug Bounty Lessons Learned]({filename}/security/conference.md), SLAC 2026
+* [GitLab Certified Security Associate]({static}/static/2026.07.GitLab-Certified-Security-Associate.pdf){:target="_blank"} (2026)
+* [IBM and ISC2 Cybersecurity Specialist]({static}/static/2025.09.IBM-CyberSecurity-Specialist.pdf){:target="_blank"} (2025)
+* [Google Cybersecurity Certified Professional]({static}/static/2024.11.Google-CyberSecurity.pdf){:target="_blank"} (2024)
+* Bug-Bounty-Profile bei [Intigriti](https://app.intigriti.com/profile/karsten_berlin){:target="_blank"} und [HackerOne](https://hackerone.com/k11h){:target="_blank"}
+
+## Kontakt
+
+Anfragen bitte per E-Mail an [mail@k11h.de](mailto:mail@k11h.de). Hilfreich sind eine kurze Beschreibung der Anwendung oder des Themas, der gewünschte Zeitraum und eine Ansprechperson.
