@@ -1,6 +1,5 @@
 Title: bbot-ui: Scan-Ergebnisse von BBOT im Terminal sichten
 Date: 2025-12-05 08:00
-Modified: 2026-12-05 12:00
 Tags: tools, recon, python
 slug: bbot-ui
 lang: de

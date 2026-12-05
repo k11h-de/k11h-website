@@ -1,5 +1,5 @@
 Title: xsspop: reflektierte Parameter automatisch als XSS bestätigen
-Date: 2026-12-05 16:00
+Date: 2026-01-07 19:30
 Tags: xss, nuclei, recon, tools
 slug: xsspop
 lang: de

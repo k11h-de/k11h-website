@@ -1,5 +1,5 @@
 Title: Claw RGB: Lichtsteuerung für den MSI Claw unter Linux, mit KI gebaut
-Date: 2026-12-05 15:00
+Date: 2026-12-02 21:00
 Tags: ki, softwareentwicklung, linux, rust
 slug: claw-rgb
 lang: de

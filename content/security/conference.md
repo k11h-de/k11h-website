@@ -1,6 +1,5 @@
 Title: SLAC 2026: Workshop „Web App Security & Bug Bounty Lessons Learned“
-Date: 2026-03-02 20:15
-Modified: 2026-12-05 12:00
+Date: 2026-05-19 20:15
 Tags: workshop, konferenz, bug-bounty
 slug: slac-2026
 lang: de
