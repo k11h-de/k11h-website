@@ -51,7 +51,7 @@ career
 
 # security
 
-I only test with authorisation: on bug bounty platforms, in programmes with safe harbour, or on behalf of a client. I report the vulnerabilities I find free of charge and without conditions ([responsible disclosure](https://en.wikipedia.org/wiki/Coordinated_vulnerability_disclosure){:target="_blank"}).
+I only test with authorisation: on bug bounty platforms, in programmes with safe harbour, or on behalf of a client. I report the vulnerabilities I find free of charge and without conditions. How I go about it is described under [responsible disclosure]({filename}/pages/disclosure-en.md).
 
 Profiles: [Intigriti](https://app.intigriti.com/profile/karsten_berlin){:target="_blank"} · [HackerOne](https://hackerone.com/k11h){:target="_blank"}
 

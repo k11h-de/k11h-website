@@ -46,6 +46,10 @@ EXTRA_PATH_METADATA = {
     'extra/robots.txt': {'path': 'robots.txt'},
     'images/favicon.ico': {'path': 'favicon.ico'},
     'images/apple-touch-icon.png': {'path': 'apple-touch-icon.png'},
+    'extra/htaccess': {'path': '.htaccess'},
+    # fallback if .htaccess is not honoured: old blog URL of the disclosure page
+    'extra/redirect-bug-bounty.redirect': {'path': 'blog/bug-bounty.html'},
+    'extra/redirect-bug-bounty-en.redirect': {'path': 'blog/bug-bounty-en.html'},
 }
 USE_FOLDER_AS_CATEGORY = True
 LINKS = (

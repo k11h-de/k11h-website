@@ -51,7 +51,7 @@ Alle Preise sind Endpreise. Als Kleinunternehmer berechne ich gemäß § 19 UStG
 
 ## Responsible Disclosure und Aufträge
 
-Schwachstellen, die ich unabhängig finde, melde ich kostenlos und ohne Bedingung. Eine Meldung ist kein Angebot und keine Voraussetzung für einen Auftrag. Aufträge entstehen ausschließlich auf Ihre Anfrage.
+Schwachstellen, die ich unabhängig finde, melde ich kostenlos und ohne Bedingung. Eine Meldung ist kein Angebot und keine Voraussetzung für einen Auftrag. Aufträge entstehen ausschließlich auf Ihre Anfrage. Mehr dazu unter [Responsible Disclosure]({filename}/pages/disclosure.md).
 
 ## Arbeitsweise und KI-Einsatz
 

@@ -51,7 +51,7 @@ All prices are final. As a small business under section 19 of the German VAT Act
 
 ## Responsible disclosure and paid work
 
-Vulnerabilities I find independently are reported free of charge and without conditions. A report is neither an offer nor a precondition for an engagement. Engagements only start at your request.
+Vulnerabilities I find independently are reported free of charge and without conditions. A report is neither an offer nor a precondition for an engagement. Engagements only start at your request. More under [responsible disclosure]({filename}/pages/disclosure-en.md).
 
 ## Approach and use of AI
 

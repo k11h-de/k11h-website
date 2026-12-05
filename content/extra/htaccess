@@ -1,0 +1,3 @@
+# moved pages
+Redirect 301 /blog/bug-bounty.html /disclosure.html
+Redirect 301 /blog/bug-bounty-en.html /disclosure-en.html
