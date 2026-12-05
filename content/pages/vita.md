@@ -17,7 +17,7 @@ Summary: Karsten Brusch, IT Security Engineer in Berlin. Sicherheitsanalysen von
 
 Ich bin IT Security Engineer mit rund 20 Jahren Erfahrung in Betrieb, DevOps und Cloud-Architektur. Ich kenne Anwendungen also nicht nur von außen, sondern auch aus der Sicht der Teams, die sie bauen und betreiben.
 
-Seit 2021 suche ich in meiner Freizeit Schwachstellen in Web-Anwendungen und melde sie verantwortungsvoll. Behörden des Bundes und der Länder, Kommunen und Unternehmen haben so bereits Lücken geschlossen.
+Seit 2021 suche ich in meiner Freizeit Schwachstellen in Web-Anwendungen und melde sie verantwortungsvoll. Behörden des Bundes und der Länder, Kommunen und Unternehmen haben so bereits Lücken geschlossen. Öffentlich bedankt haben sich unter anderem [IBM](https://www.ibm.com/support/pages/node/6610583){:target="_blank"}, [Bayer](https://www.bayer.com/en/about-us/explore-bayer/corporate-compliance/cybersecurity-hall-of-fame){:target="_blank"} und die [init AG](https://www.init.de/security/thanks/){:target="_blank"}, IT-Dienstleister mehrerer Bundesministerien.
 
 Schwerpunkte:
 
@@ -57,10 +57,7 @@ Ich teste nur mit Autorisierung: auf Bug-Bounty-Plattformen, in Programmen mit S
 
 Profile: [Intigriti](https://app.intigriti.com/profile/karsten_berlin){:target="_blank"} · [HackerOne](https://hackerone.com/k11h){:target="_blank"}
 
-### hall of fame
-
-* **Behörden und öffentliche Stellen:** [bafoeg-digital.de](https://www.init.de/security/thanks/){:target="_blank"}, [bmdv.bund.de](https://www.init.de/security/thanks/){:target="_blank"}, [bmfsfj.de](https://www.init.de/security/thanks/){:target="_blank"}, bag.bund.de, bbr.bund.de, bibliothek.bundesarchiv.de, bonn.de, bremen.de, kiel.de
-* **Unternehmen und Medien:** [bayer.com](https://www.bayer.com/en/cybersecurity-hall-of-fame){:target="_blank"}, [ibm.com](https://www.ibm.com/support/pages/node/6610583){:target="_blank"}, heise.de, tagesspiegel.de, ticker.taz.de, fremdenverkehrsamt.com
+Betroffene Organisationen nenne ich nur, wenn sie selbst öffentlich danken.
 
 ### vorträge
 
@@ -90,16 +87,16 @@ zertifikate
 schulungen
 ├── security
 │   ├── 2023.08  [Sichere Webentwicklung](https://www.linuxhotel.de/course/web_sicherheit-de/){:target="_blank"}
-│   ├── 2021.10  [Angriffstechniken](https://www.linuxhotel.de/course/angriffstechniken-de){:target="_blank"}
-│   ├── 2020.12  [Kali Linux Deep Dive](https://acloudguru.com/course/kali-linux-deep-dive){:target="_blank"}
+│   ├── 2021.10  Angriffstechniken (Linuxhotel)
+│   ├── 2020.12  Kali Linux Deep Dive (A Cloud Guru)
 │   └── 2019.09  AWS Security Engineering
 ├── cloud & devops
 │   ├── 2023.02  [LFS458 Kubernetes Administration](https://training.linuxfoundation.org/training/kubernetes-administration/){:target="_blank"}
 │   ├── 2022.09  [Terraform Masterclass](https://www.tecracer.com/training/terraform-engineering/){:target="_blank"}
 │   ├── 2020.08  AWS DevOps Engineering
-│   ├── 2019.11  [Kubernetes DevOps Camp](https://devops-training.de/kubernetes-camp/){:target="_blank"}
+│   ├── 2019.11  [Kubernetes DevOps Camp](https://devopscon.io/camps/kubernetes-camp/){:target="_blank"}
 │   ├── 2018     AWS Advanced Architecting, Systems Operations, Architecting on AWS
 │   ├── 2017     [Ansible Automation](https://www.heinlein-support.de/schulung/konfigurationsmanagement-mit-ansible){:target="_blank"}, AWS Tech Essentials
-│   └── 2016     [MongoDB Administration](https://www.linuxhotel.de/kurs/mongodb_admin/){:target="_blank"}, Docker Orchestration
+│   └── 2016     [MongoDB Administration](https://www.linuxhotel.de/course/mongodb_admin-de/){:target="_blank"}, Docker Orchestration
 └── 2009–2014    Cisco ASA, MS SQL Server, Oracle, F5 BIG-IP, MySQL Cluster
 </samp>

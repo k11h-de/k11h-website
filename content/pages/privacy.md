@@ -43,7 +43,7 @@ Für vertrauliche Inhalte, etwa Details zu einer Schwachstelle, sprechen Sie mic
 
 ## Externe Links
 
-Die Website verlinkt auf andere Angebote, etwa GitHub, LinkedIn, XING oder Bug-Bounty-Plattformen. Erst wenn Sie einem Link folgen, gelten dort die Datenschutzbestimmungen des jeweiligen Anbieters.
+Die Website verlinkt auf andere Angebote, etwa GitHub, LinkedIn oder Bug-Bounty-Plattformen. Erst wenn Sie einem Link folgen, gelten dort die Datenschutzbestimmungen des jeweiligen Anbieters.
 
 ## Ihre Rechte
 
