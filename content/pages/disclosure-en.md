@@ -53,3 +53,7 @@ Bugcrowd rates by priority P4 to P1. The mapping to CVSS ranges is my approximat
 The Common Vulnerability Scoring System (CVSS) is a standardized scale from 0.0 to 10.0 for rating the severity of a security vulnerability. The higher the score, the more serious the vulnerability. It is maintained by FIRST (Forum of Incident Response and Security Teams).
 
 A good interactive calculator is provided by [turingpoint](https://turingpoint.de/calculator/cvss-wizard/?version=3.1&step=1){:target="_blank"}. It walks you through a CVSS 3.1 rating step by step.
+
+## Voluntary support
+
+If you would like to show your appreciation independently of a specific report, you can support my lab environment and training via [PayPal](https://paypal.me/KarBerlin){:target="_blank"} or my [Amazon wishlist](https://www.amazon.de/hz/wishlist/ls/16BKUO7S8QAYB){:target="_blank"}. This is entirely voluntary and makes no difference to how a report is handled.
