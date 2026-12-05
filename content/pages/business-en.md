@@ -22,7 +22,9 @@ Analysis of a web application from an attacker's point of view, assessment of th
 * report with reproducible findings, CVSS scores and concrete recommendations
 * wrap-up session with development and operations
 
-**Scope:** 3 days · **from €3,600**<br>
+**S** · one application, up to 2 roles · 3 days · **€3,600**<br>
+**M** · multiple roles, tenants or an API · 5 days · **€6,000**<br>
+**L** · large applications · **after scoping**<br>
 **Retest** after remediation: 0.5 days · €600
 
 ### Workshops and trainings
@@ -48,10 +50,6 @@ Design of a bug bounty programme or a vulnerability disclosure policy, from the 
 **Scope:** 3 days · **from €3,600**
 
 All prices are final. As a small business under section 19 of the German VAT Act (UStG), I do not charge VAT. Offers are for businesses and public sector clients only.
-
-## Responsible disclosure and paid work
-
-Vulnerabilities I find independently are reported free of charge and without conditions. A report is neither an offer nor a precondition for an engagement. Engagements only start at your request. More under [responsible disclosure]({filename}/pages/disclosure-en.md).
 
 ## Approach and use of AI
 
