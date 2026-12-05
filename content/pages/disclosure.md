@@ -31,7 +31,7 @@ Gern prüfe ich nach der Behebung noch einmal nach, ob die Lücke geschlossen is
 
 * ein Eintrag in Ihrer Hall of Fame oder Danksagungsseite
 * eine Empfehlung auf [LinkedIn](https://de.linkedin.com/in/karsten-brusch-k11h){:target="_blank"}
-* eine freiwillige Belohnung. Wenn Sie eine zahlen möchten, geben die Tabellen unten einen Anhaltspunkt. Das untere Ende der Spannen ist für mich völlig in Ordnung.
+* eine freiwillige Belohnung. Wenn Sie eine zahlen möchten, gibt die Tabelle unten einen Anhaltspunkt. Das untere Ende der Spannen ist für mich völlig in Ordnung.
 
 #### Empfehlung von Bugcrowd
 
@@ -47,15 +47,6 @@ Die Bug-Bounty-Plattform Bugcrowd leitet aus Programmen von fast 1.000 Unternehm
 Quelle: [Bugcrowd, Defensive Vulnerability Pricing Model (PDF)](https://www.bugcrowd.com/wp-content/uploads/2023/12/bugcrowd-whats-a-bug-worth.pdf){:target="_blank"}
 
 Bugcrowd stuft nach Prioritäten P4 bis P1 ein. Die Zuordnung zu den CVSS-Bereichen finden Sie unten in der Tabelle. Für Systeme mit personenbezogenen, Gesundheits- oder Finanzdaten empfiehlt Bugcrowd höhere Beträge. Für APIs und mobile Apps liegen die Richtwerte ebenfalls höher.
-
-#### Medianwerte auf Intigriti
-
-So viel zahlen Unternehmen auf der Bug-Bounty-Plattform Intigriti im Median, gestaffelt nach CVSS:
-
-| | Low | Medium | High | Critical | Exceptional |
-|---|---:|---:|---:|---:|---:|
-| **CVSS-Score** | 0,1–3,9 | 4,0–6,9 | 7,0–8,9 | 9,0–9,4 | 9,5–10,0 |
-| **Median Belohnung** | 100 € | 260 € | 780 € | 1.590 € | 2.500 € |
 
 #### Was ist CVSS?
 

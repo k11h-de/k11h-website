@@ -31,7 +31,7 @@ Once you have fixed the issue, I'm happy to retest it. A short email to [mail@k1
 
 * an entry in your hall of fame or acknowledgements page
 * a recommendation on [LinkedIn](https://de.linkedin.com/in/karsten-brusch-k11h){:target="_blank"}
-* a voluntary reward. If you'd like to pay one, the tables below are a good reference point. The lower end of each range is fine with me.
+* a voluntary reward. If you'd like to pay one, the table below is a good reference point. The lower end of each range is fine with me.
 
 #### Bugcrowd recommendation
 
@@ -47,15 +47,6 @@ The bug bounty platform Bugcrowd derives reference amounts from data of nearly 1
 Source: [Bugcrowd, Defensive Vulnerability Pricing Model (PDF)](https://www.bugcrowd.com/wp-content/uploads/2023/12/bugcrowd-whats-a-bug-worth.pdf){:target="_blank"}
 
 Bugcrowd rates by priority P4 to P1. The mapping to CVSS ranges is my approximation. For systems handling personal, health or financial data, Bugcrowd recommends higher amounts. Reference amounts for APIs and mobile apps are higher as well.
-
-#### Median payouts on Intigriti
-
-Median payouts by companies on the bug bounty platform Intigriti, by CVSS score:
-
-| | Low | Medium | High | Critical | Exceptional |
-|---|---:|---:|---:|---:|---:|
-| **CVSS score** | 0.1–3.9 | 4.0–6.9 | 7.0–8.9 | 9.0–9.4 | 9.5–10.0 |
-| **Median reward** | €100 | €260 | €780 | €1,590 | €2,500 |
 
 #### What is CVSS?
 
