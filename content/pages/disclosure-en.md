@@ -8,6 +8,12 @@ Summary: How I report vulnerabilities, what I expect, and what a voluntary rewar
 
 In my free time I look for vulnerabilities in web applications and report them confidentially to their operators, so they can be fixed before anyone exploits them.
 
+## Then and now
+
+In past years I also found vulnerabilities without an engagement and outside bug bounty platforms, and reported them to the operators, among them federal and state authorities, municipalities and companies. Many of them thanked me with an entry in their hall of fame.
+
+Since December 2026 I only test with explicit permission.
+
 ## How I work
 
 * I only test with authorisation: on bug bounty platforms, in programmes with safe harbour, or on behalf of a client.

@@ -8,6 +8,12 @@ Summary: Wie ich Schwachstellen melde, was ich erwarte und woran sich eine freiw
 
 Ich suche in meiner Freizeit nach Schwachstellen in Web-Anwendungen und melde sie den Betreibern vertraulich, damit sie behoben werden können, bevor jemand sie ausnutzt.
 
+## Früher und heute
+
+In den vergangenen Jahren habe ich Schwachstellen auch ohne Auftrag und außerhalb von Bug-Bounty-Plattformen gefunden und den Betreibern gemeldet, darunter Behörden des Bundes und der Länder, Kommunen und Unternehmen. Viele davon haben sich mit einem Eintrag in ihrer Hall of Fame bedankt.
+
+Seit Dezember 2026 teste ich nur noch mit ausdrücklicher Erlaubnis.
+
 ## Wie ich vorgehe
 
 * Ich teste nur mit Autorisierung: auf Bug-Bounty-Plattformen, in Programmen mit Safe Harbor oder im Auftrag.
