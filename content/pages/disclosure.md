@@ -1,46 +1,31 @@
-Title: bug bounty
-Date: 2021-12-31 23:59
-slug: bug-bounty
+Title: disclosure
+slug: disclosure
 lang: de
+menu_item: 3
+Summary: Wie ich Schwachstellen melde, was ich erwarte und woran sich eine freiwillige Belohnung orientieren kann.
 
-## Motivation
+# Responsible Disclosure
 
-Ich investiere gern einen Teil meiner Freizeit in die Suche und das Melden von Schwachstellen. Selbstverständlich erwarte ich hierfür keinerlei Gegenleistung.
+Ich suche in meiner Freizeit nach Schwachstellen in Web-Anwendungen und melde sie den Betreibern vertraulich, damit sie behoben werden können, bevor jemand sie ausnutzt.
 
-Dennoch möchten sich die meisten Betreiber gern erkenntlich zeigen und meine Arbeit unterstützen.
+## Wie ich vorgehe
 
-        
-       
-## Unterstützung 
+* Ich teste nur mit Autorisierung: auf Bug-Bounty-Plattformen, in Programmen mit Safe Harbor oder im Auftrag.
+* Ich greife nur so weit zu, wie es für den Nachweis nötig ist, und lösche Daten, auf die ich dabei stoße.
+* Ich melde die Schwachstelle vertraulich an den Betreiber, bei öffentlichen Stellen auf Wunsch über das CERT des Bundes oder des Landes.
+* Veröffentlicht wird erst, wenn die Lücke geschlossen ist, und nur in Absprache.
 
-Wenn Sie meine Arbeit unterstützen möchten können Sie dies auf folgende Weise:
+## Was ich erwarte
 
-#### 1) Eine Spende für 
+Nichts. Meldungen sind kostenlos und an keine Bedingung geknüpft. Eine Meldung ist kein Angebot und keine Voraussetzung für einen Auftrag. Meine [bezahlten Leistungen]({filename}/pages/business.md) sind davon strikt getrennt.
 
-* Servermiete / Laborumgebung (ca. 50€/Monat)
-* Software Lizenzen (z.B. [Burp Suite](https://portswigger.net/burp/pro): 350€/Jahr)
-* die geplante Schulung und [Zertifizierung](https://www.eccouncil.org/programs/certified-ethical-hacker-ceh/) als Ethical Hacker (ca. 2500€)
+Gern prüfe ich nach der Behebung noch einmal nach, ob die Lücke geschlossen ist. Eine kurze E-Mail an [mail@k11h.de](mailto:mail@k11h.de) genügt.
 
-[![PayPal](https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg){:height="50px"}](https://paypal.me/KarBerlin){:target="_blank"}         
-[https://paypal.me/KarBerlin](https://paypal.me/KarBerlin){:target="_blank"}
+## Wenn Sie sich bedanken möchten
 
-#### 2) Amazon-Wunschliste
-
-[![Amazon](https://upload.wikimedia.org/wikipedia/commons/a/a9/Amazon_logo.svg){:height="50px"}](https://www.amazon.de/hz/wishlist/ls/16BKUO7S8QAYB){:target="_blank"}         
-[https://www.amazon.de/hz/wishlist/ls/16BKUO7S8QAYB](https://www.amazon.de/hz/wishlist/ls/16BKUO7S8QAYB)
-
-#### 3) Eine Empfehlung 
-
-via [LinkedIn](https://www.linkedin.com/in/karsten-brusch-a11a782ab/){:target="_blank"} 
-
-#### 4) Karma
-
-oder ganz klassisch mit einem "Danke sehr" oder einem originellen [T-Shirt](https://www.spreadshirt.de/shop/maenner/bekleidung/t-shirts/?size=4) (in Größe L).
-
-
-## Hinweis zu Belohnungen
-
-Eine Belohnung erwarte ich nicht. Wenn Sie sich erkenntlich zeigen möchten, bieten die beiden Tabellen unten einen Anhaltspunkt.
+* ein Eintrag in Ihrer Hall of Fame oder Danksagungsseite
+* eine Empfehlung auf [LinkedIn](https://de.linkedin.com/in/karsten-brusch-k11h){:target="_blank"}
+* eine freiwillige Belohnung. Wenn Sie eine zahlen möchten, geben die Tabellen unten einen Anhaltspunkt. Das untere Ende der Spannen ist für mich völlig in Ordnung.
 
 #### Empfehlung von Bugcrowd
 

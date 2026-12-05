@@ -53,7 +53,7 @@ werdegang
 
 # security
 
-Ich teste nur mit Autorisierung: auf Bug-Bounty-Plattformen, in Programmen mit Safe Harbor oder im Auftrag. Schwachstellen, die ich finde, melde ich kostenlos und ohne Bedingung ([Responsible Disclosure](https://de.wikipedia.org/wiki/Responsible_Disclosure_(IT-Sicherheit)){:target="_blank"}).
+Ich teste nur mit Autorisierung: auf Bug-Bounty-Plattformen, in Programmen mit Safe Harbor oder im Auftrag. Schwachstellen, die ich finde, melde ich kostenlos und ohne Bedingung. Wie ich dabei vorgehe, steht unter [Responsible Disclosure]({filename}/pages/disclosure.md).
 
 Profile: [Intigriti](https://app.intigriti.com/profile/karsten_berlin){:target="_blank"} · [HackerOne](https://hackerone.com/k11h){:target="_blank"}
 
