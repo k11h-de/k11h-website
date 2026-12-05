@@ -5,6 +5,8 @@ menu_item: 2
 
 # k11h SecOps Services
 
+> **Aufträge ab Januar 2027.** Anfragen nehme ich schon jetzt gern entgegen.
+
 Ich analysiere die Sicherheit von Web-Anwendungen, schule Entwicklungs- und Betriebsteams und konzipiere Bug-Bounty- und Vulnerability-Disclosure-Programme. Alle Leistungen erbringe ich persönlich und eigenverantwortlich.
 
 Die Leistungen richten sich an Behörden und öffentliche Auftraggeber, an mittelständische Unternehmen mit eigener Web-Anwendung und an Agenturen.

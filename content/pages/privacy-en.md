@@ -5,7 +5,7 @@ menu_item: 7
 
 # Privacy policy
 
-Last updated: January 2027
+Last updated: December 2026
 
 ## Controller
 

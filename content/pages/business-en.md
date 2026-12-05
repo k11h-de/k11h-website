@@ -5,6 +5,8 @@ menu_item: 2
 
 # k11h SecOps Services
 
+> **Engagements from January 2027.** Enquiries are welcome now.
+
 I analyse the security of web applications, train development and operations teams, and design bug bounty and vulnerability disclosure programmes. I deliver all services personally and on my own responsibility.
 
 My services are aimed at public authorities, mid-sized companies running their own web applications, and agencies.

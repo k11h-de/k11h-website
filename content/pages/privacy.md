@@ -5,7 +5,7 @@ menu_item: 7
 
 # Datenschutzerklärung
 
-Stand: Januar 2027
+Stand: Dezember 2026
 
 ## Verantwortlicher
 
