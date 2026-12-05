@@ -51,10 +51,6 @@ Design of a bug bounty programme or a vulnerability disclosure policy, from the 
 
 All prices are final. As a small business under section 19 of the German VAT Act (UStG), I do not charge VAT. Offers are for businesses and public sector clients only.
 
-## Responsible disclosure and paid work
-
-Vulnerabilities I find independently are reported free of charge and without conditions. A report is neither an offer nor a precondition for an engagement. Engagements only start at your request. More under [responsible disclosure]({filename}/pages/disclosure-en.md).
-
 ## Approach and use of AI
 
 I combine manual testing with AI-assisted tools of the kind attackers now use as well. I reproduce and assess every finding myself. I only process client data with providers that have signed a data processing agreement, or, on request, exclusively with locally run models.

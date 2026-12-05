@@ -51,10 +51,6 @@ Konzeption eines Bug-Bounty-Programms oder einer Vulnerability Disclosure Policy
 
 Alle Preise sind Endpreise. Als Kleinunternehmer berechne ich gemäß § 19 UStG keine Umsatzsteuer. Die Angebote richten sich an Unternehmen und öffentliche Auftraggeber.
 
-## Responsible Disclosure und Aufträge
-
-Schwachstellen, die ich unabhängig finde, melde ich kostenlos und ohne Bedingung. Eine Meldung ist kein Angebot und keine Voraussetzung für einen Auftrag. Aufträge entstehen ausschließlich auf Ihre Anfrage. Mehr dazu unter [Responsible Disclosure]({filename}/pages/disclosure.md).
-
 ## Arbeitsweise und KI-Einsatz
 
 Ich kombiniere manuelle Prüfung mit KI-gestützten Werkzeugen, wie sie inzwischen auch Angreifer einsetzen. Jedes Finding reproduziere und bewerte ich selbst. Kundendaten verarbeite ich nur bei Anbietern, mit denen ein Vertrag zur Auftragsverarbeitung besteht, oder auf Wunsch ausschließlich mit lokal betriebenen Modellen.
