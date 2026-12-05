@@ -37,7 +37,7 @@ Wählen Sie das helle oder dunkle Farbschema oder die Terminal-Ansicht, speicher
 
 Schreiben Sie mir an [mail@k11h.de](mailto:mail@k11h.de), verarbeite ich Ihre E-Mail-Adresse, Ihren Namen und den Inhalt der Nachricht, um Ihre Anfrage zu beantworten. Geht es um eine Anfrage zu einem Auftrag, ist die Rechtsgrundlage Art. 6 Abs. 1 lit. b DSGVO (vorvertragliche Maßnahmen), sonst Art. 6 Abs. 1 lit. f DSGVO (Interesse an der Beantwortung Ihrer Nachricht).
 
-Das Postfach wird bei [ANBIETER] betrieben, mit dem ein Vertrag zur Auftragsverarbeitung besteht. Ich lösche Anfragen, sobald sie erledigt sind und keine gesetzlichen Aufbewahrungsfristen bestehen. Geschäftsbriefe bewahre ich nach § 147 AO und § 257 HGB sechs Jahre, rechnungsrelevante Unterlagen bis zu zehn Jahre auf.
+Das Postfach liegt bei mailbox.org (Heinlein Hosting GmbH, Schwedter Straße 8/9A, 10119 Berlin) auf Servern in Deutschland. Mit dem Anbieter besteht ein Vertrag zur Auftragsverarbeitung. Ich lösche Anfragen, sobald sie erledigt sind und keine gesetzlichen Aufbewahrungsfristen bestehen. Geschäftsbriefe bewahre ich nach § 147 AO und § 257 HGB sechs Jahre, rechnungsrelevante Unterlagen bis zu zehn Jahre auf.
 
 Für vertrauliche Inhalte, etwa Details zu einer Schwachstelle, sprechen Sie mich bitte zuerst an. Wir vereinbaren dann einen verschlüsselten Weg.
 

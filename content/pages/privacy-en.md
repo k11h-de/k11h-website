@@ -37,7 +37,7 @@ If you choose the light or dark colour scheme or the terminal view, the website 
 
 If you write to [mail@k11h.de](mailto:mail@k11h.de), I process your email address, your name and the content of your message in order to reply. For enquiries about an engagement, the legal basis is Art. 6(1)(b) GDPR (pre-contractual measures), otherwise Art. 6(1)(f) GDPR (interest in replying to your message).
 
-The mailbox is operated by [PROVIDER] under a data processing agreement. I delete enquiries once they have been dealt with, unless statutory retention periods apply. Business correspondence is kept for six years and documents relevant to invoices for up to ten years (section 147 AO, section 257 HGB).
+The mailbox is hosted by mailbox.org (Heinlein Hosting GmbH, Schwedter Straße 8/9A, 10119 Berlin, Germany) on servers in Germany under a data processing agreement. I delete enquiries once they have been dealt with, unless statutory retention periods apply. Business correspondence is kept for six years and documents relevant to invoices for up to ten years (section 147 AO, section 257 HGB).
 
 For confidential matters, such as details of a vulnerability, please contact me first so we can agree on an encrypted channel.
 
