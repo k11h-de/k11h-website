@@ -15,7 +15,7 @@ Summary: Karsten Brusch, IT security engineer in Berlin. Web application securit
 
 I am an IT security engineer with around 20 years of experience in operations, DevOps and cloud architecture. So I know applications not only from the outside, but also from the perspective of the teams who build and run them.
 
-Since 2021 I have been looking for vulnerabilities in web applications in my free time and reporting them responsibly. Federal and state authorities, municipalities and companies have closed gaps as a result. Public acknowledgements include [IBM](https://www.ibm.com/support/pages/node/6610583){:target="_blank"}, [Bayer](https://www.bayer.com/en/cybersecurity-hall-of-fame){:target="_blank"} and [init AG](https://www.init.de/security/thanks/){:target="_blank"}, IT service provider to several German federal ministries.
+Since 2021 I have been looking for vulnerabilities in web applications in my free time and reporting them responsibly. Federal and state authorities, municipalities and companies have closed gaps as a result. Public acknowledgements include [IBM](https://www.ibm.com/support/pages/node/6610583){:target="_blank"}, [Bayer](https://www.bayer.com/en/about-us/explore-bayer/corporate-compliance/cybersecurity-hall-of-fame){:target="_blank"} and [init AG](https://www.init.de/security/thanks/){:target="_blank"}, IT service provider to several German federal ministries.
 
 Focus areas:
 
@@ -85,16 +85,16 @@ certifications
 trainings
 ├── security
 │   ├── 2023.08  [Secure web development](https://www.linuxhotel.de/course/web_sicherheit-de/){:target="_blank"}
-│   ├── 2021.10  [Attack techniques](https://www.linuxhotel.de/course/angriffstechniken-de){:target="_blank"}
-│   ├── 2020.12  [Kali Linux Deep Dive](https://acloudguru.com/course/kali-linux-deep-dive){:target="_blank"}
+│   ├── 2021.10  Attack techniques (Linuxhotel)
+│   ├── 2020.12  Kali Linux Deep Dive (A Cloud Guru)
 │   └── 2019.09  AWS Security Engineering
 ├── cloud & devops
 │   ├── 2023.02  [LFS458 Kubernetes Administration](https://training.linuxfoundation.org/training/kubernetes-administration/){:target="_blank"}
 │   ├── 2022.09  [Terraform Masterclass](https://www.tecracer.com/training/terraform-engineering/){:target="_blank"}
 │   ├── 2020.08  AWS DevOps Engineering
-│   ├── 2019.11  [Kubernetes DevOps Camp](https://devops-training.de/kubernetes-camp/){:target="_blank"}
+│   ├── 2019.11  [Kubernetes DevOps Camp](https://devopscon.io/camps/kubernetes-camp/){:target="_blank"}
 │   ├── 2018     AWS Advanced Architecting, Systems Operations, Architecting on AWS
 │   ├── 2017     [Ansible Automation](https://www.heinlein-support.de/schulung/konfigurationsmanagement-mit-ansible){:target="_blank"}, AWS Tech Essentials
-│   └── 2016     [MongoDB Administration](https://www.linuxhotel.de/kurs/mongodb_admin/){:target="_blank"}, Docker Orchestration
+│   └── 2016     [MongoDB Administration](https://www.linuxhotel.de/course/mongodb_admin-de/){:target="_blank"}, Docker Orchestration
 └── 2009–2014    Cisco ASA, MS SQL Server, Oracle, F5 BIG-IP, MySQL Cluster
 </samp>
