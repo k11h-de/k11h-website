@@ -22,13 +22,19 @@
           <span class="prompt" aria-hidden="true"><span class="prompt__user">karsten</span><span class="prompt__at">@</span><span class="prompt__host">k11h</span><span class="prompt__path">:~/{{ active if active != 'vita' else '' }}</span><span class="prompt__sign">$</span><span class="cursor"></span></span>
         </a>
         <nav class="side__nav" aria-label="main">
-          {%- for p in pages %}
+          {#- pages with menu_item < 5 come first, then LINKS (blog), then legal pages -#}
+          {%- for p in pages if (p.menu_item|default(99)|int) < 5 %}
             {%- set tr = p.translations|selectattr('lang', 'equalto', cur_lang)|list %}
             {%- set target = tr[0] if tr and p.lang != cur_lang else p %}
           <a href="{{ SITEURL }}/{{ target.url }}"{% if active == p.slug %} aria-current="page"{% endif %}>{{ p.title|lower }}</a>
           {%- endfor %}
           {%- for name, link in LINKS %}
           <a href="{{ link }}"{% if active == name %} aria-current="page"{% endif %}>{{ name }}</a>
+          {%- endfor %}
+          {%- for p in pages if (p.menu_item|default(99)|int) >= 5 %}
+            {%- set tr = p.translations|selectattr('lang', 'equalto', cur_lang)|list %}
+            {%- set target = tr[0] if tr and p.lang != cur_lang else p %}
+          <a href="{{ SITEURL }}/{{ target.url }}"{% if active == p.slug %} aria-current="page"{% endif %}>{{ p.title|lower }}</a>
           {%- endfor %}
         </nav>
         <div class="side__bar">

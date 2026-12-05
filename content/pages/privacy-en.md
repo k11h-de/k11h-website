@@ -1,7 +1,7 @@
 Title: Privacy
 slug: privacy
 lang: en
-menu_item: 9
+menu_item: 7
 
 # Privacy policy
 

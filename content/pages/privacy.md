@@ -1,7 +1,7 @@
 Title: Datenschutz
 slug: privacy
 lang: de
-menu_item: 9
+menu_item: 7
 
 # Datenschutzerklärung
 
