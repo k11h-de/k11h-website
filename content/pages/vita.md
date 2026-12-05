@@ -57,18 +57,13 @@ Ich teste nur mit Autorisierung: auf Bug-Bounty-Plattformen, in Programmen mit S
 
 Profile: [Intigriti](https://app.intigriti.com/profile/karsten_berlin){:target="_blank"} · [HackerOne](https://hackerone.com/k11h){:target="_blank"}
 
-### gemeldete schwachstellen
-
-Eine Auswahl der Stellen, denen ich Schwachstellen gemeldet habe:
-
-* **Behörden und öffentliche Stellen:** bafoeg-digital.de, bmdv.bund.de, bmfsfj.de, bag.bund.de, bbr.bund.de, bibliothek.bundesarchiv.de, bonn.de, bremen.de, kiel.de
-* **Unternehmen und Medien:** bayer.com, ibm.com, heise.de, tagesspiegel.de, ticker.taz.de, fremdenverkehrsamt.com
+Meine Meldungen gingen an Behörden des Bundes und der Länder, Kommunen, Medienhäuser und Unternehmen. Namen nenne ich nur, wenn die Betreiber selbst öffentlich danken.
 
 ### danksagungen
 
 * [IBM](https://www.ibm.com/support/pages/node/6610583){:target="_blank"}
 * [Bayer, Cybersecurity Hall of Fame](https://www.bayer.com/en/cybersecurity-hall-of-fame){:target="_blank"}
-* [init AG](https://www.init.de/security/thanks/){:target="_blank"} (für bafoeg-digital.de, bmdv.bund.de, bmfsfj.de)
+* [init AG](https://www.init.de/security/thanks/){:target="_blank"}
 
 ### vorträge
 

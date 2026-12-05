@@ -55,18 +55,13 @@ I only test with authorisation: on bug bounty platforms, in programmes with safe
 
 Profiles: [Intigriti](https://app.intigriti.com/profile/karsten_berlin){:target="_blank"} · [HackerOne](https://hackerone.com/k11h){:target="_blank"}
 
-### reported vulnerabilities
-
-A selection of organisations I have reported vulnerabilities to:
-
-* **Public authorities:** bafoeg-digital.de, bmdv.bund.de, bmfsfj.de, bag.bund.de, bbr.bund.de, bibliothek.bundesarchiv.de, bonn.de, bremen.de, kiel.de
-* **Companies and media:** bayer.com, ibm.com, heise.de, tagesspiegel.de, ticker.taz.de, fremdenverkehrsamt.com
+My reports went to federal and state authorities, municipalities, media companies and businesses. I only name organisations that thank researchers publicly themselves.
 
 ### acknowledgements
 
 * [IBM](https://www.ibm.com/support/pages/node/6610583){:target="_blank"}
 * [Bayer, Cybersecurity Hall of Fame](https://www.bayer.com/en/cybersecurity-hall-of-fame){:target="_blank"}
-* [init AG](https://www.init.de/security/thanks/){:target="_blank"} (for bafoeg-digital.de, bmdv.bund.de, bmfsfj.de)
+* [init AG](https://www.init.de/security/thanks/){:target="_blank"}
 
 ### talks
 

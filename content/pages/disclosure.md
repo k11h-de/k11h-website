@@ -10,7 +10,7 @@ Ich suche in meiner Freizeit nach Schwachstellen in Web-Anwendungen und melde si
 
 ## Früher und heute
 
-In den vergangenen Jahren habe ich Schwachstellen auch ohne Auftrag und außerhalb von Bug-Bounty-Plattformen gefunden und den Betreibern gemeldet, darunter Behörden des Bundes und der Länder, Kommunen und Unternehmen. Eine Auswahl steht in meiner [Vita]({filename}/pages/vita.md).
+In den vergangenen Jahren habe ich Schwachstellen auch ohne Auftrag und außerhalb von Bug-Bounty-Plattformen gefunden und den Betreibern gemeldet, darunter Behörden des Bundes und der Länder, Kommunen und Unternehmen. Namen nenne ich nur, wenn die Betreiber selbst öffentlich danken.
 
 Seit Dezember 2026 teste ich nur noch mit ausdrücklicher Erlaubnis.
 
