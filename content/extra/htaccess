@@ -1,3 +1,10 @@
 # moved pages
 Redirect 301 /blog/bug-bounty.html /disclosure.html
 Redirect 301 /blog/bug-bounty-en.html /disclosure-en.html
+
+# archived blog posts (2026-12)
+Redirect 301 /blog/ansible-in-docker.html /blog/
+Redirect 301 /blog/python-jinja2-templating.html https://github.com/k11h-de/jinja2-templating
+Redirect 301 /blog/shared-alb-by-tag.html https://github.com/k11h-de/aws-lambda/tree/main/shared-alb-by-tag
+Redirect 301 /blog/zabbix-http-check-ansible.html https://github.com/k11h-de/zabbix-http-ansible
+Redirect 301 /blog/vpn-providers.html /blog/
