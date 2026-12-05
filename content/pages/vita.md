@@ -17,7 +17,7 @@ Summary: Karsten Brusch, IT Security Engineer in Berlin. Sicherheitsanalysen von
 
 Ich bin IT Security Engineer mit rund 20 Jahren Erfahrung in Betrieb, DevOps und Cloud-Architektur. Ich kenne Anwendungen also nicht nur von außen, sondern auch aus der Sicht der Teams, die sie bauen und betreiben.
 
-Seit 2021 suche ich in meiner Freizeit Schwachstellen in Web-Anwendungen und melde sie verantwortungsvoll. Behörden des Bundes und der Länder, Kommunen und Unternehmen haben so bereits Lücken geschlossen.
+Seit 2021 suche ich in meiner Freizeit Schwachstellen in Web-Anwendungen und melde sie verantwortungsvoll. Behörden des Bundes und der Länder, Kommunen und Unternehmen haben so bereits Lücken geschlossen. Öffentlich bedankt haben sich unter anderem [IBM](https://www.ibm.com/support/pages/node/6610583){:target="_blank"}, [Bayer](https://www.bayer.com/en/cybersecurity-hall-of-fame){:target="_blank"} und die [init AG](https://www.init.de/security/thanks/){:target="_blank"}, IT-Dienstleister mehrerer Bundesministerien.
 
 Schwerpunkte:
 
@@ -57,13 +57,7 @@ Ich teste nur mit Autorisierung: auf Bug-Bounty-Plattformen, in Programmen mit S
 
 Profile: [Intigriti](https://app.intigriti.com/profile/karsten_berlin){:target="_blank"} · [HackerOne](https://hackerone.com/k11h){:target="_blank"}
 
-Meine Meldungen gingen an Behörden des Bundes und der Länder, Kommunen, Medienhäuser und Unternehmen. Namen nenne ich nur, wenn die Betreiber selbst öffentlich danken.
-
-### danksagungen
-
-* [IBM](https://www.ibm.com/support/pages/node/6610583){:target="_blank"}
-* [Bayer, Cybersecurity Hall of Fame](https://www.bayer.com/en/cybersecurity-hall-of-fame){:target="_blank"}
-* [init AG](https://www.init.de/security/thanks/){:target="_blank"}
+Betroffene Organisationen nenne ich nur, wenn sie selbst öffentlich danken.
 
 ### vorträge
 

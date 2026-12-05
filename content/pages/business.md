@@ -71,6 +71,7 @@ Ein Test ist eine Stichprobe im vereinbarten Zeitraum und keine Garantie, dass k
 * [GitLab Certified Security Associate]({static}/static/2026.07.GitLab-Certified-Security-Associate.pdf){:target="_blank"} (2026)
 * [IBM and ISC2 Cybersecurity Specialist]({static}/static/2025.09.IBM-CyberSecurity-Specialist.pdf){:target="_blank"} (2025)
 * [Google Cybersecurity Certified Professional]({static}/static/2024.11.Google-CyberSecurity.pdf){:target="_blank"} (2024)
+* öffentliche Danksagungen für gemeldete Schwachstellen, u. a. von [IBM](https://www.ibm.com/support/pages/node/6610583){:target="_blank"}, [Bayer](https://www.bayer.com/en/cybersecurity-hall-of-fame){:target="_blank"} und der [init AG](https://www.init.de/security/thanks/){:target="_blank"} (IT-Dienstleister mehrerer Bundesministerien)
 * Bug-Bounty-Profile bei [Intigriti](https://app.intigriti.com/profile/karsten_berlin){:target="_blank"} und [HackerOne](https://hackerone.com/k11h){:target="_blank"}
 
 ## Kontakt

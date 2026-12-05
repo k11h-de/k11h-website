@@ -15,7 +15,7 @@ Summary: Karsten Brusch, IT security engineer in Berlin. Web application securit
 
 I am an IT security engineer with around 20 years of experience in operations, DevOps and cloud architecture. So I know applications not only from the outside, but also from the perspective of the teams who build and run them.
 
-Since 2021 I have been looking for vulnerabilities in web applications in my free time and reporting them responsibly. Federal and state authorities, municipalities and companies have closed gaps as a result.
+Since 2021 I have been looking for vulnerabilities in web applications in my free time and reporting them responsibly. Federal and state authorities, municipalities and companies have closed gaps as a result. Public acknowledgements include [IBM](https://www.ibm.com/support/pages/node/6610583){:target="_blank"}, [Bayer](https://www.bayer.com/en/cybersecurity-hall-of-fame){:target="_blank"} and [init AG](https://www.init.de/security/thanks/){:target="_blank"}, IT service provider to several German federal ministries.
 
 Focus areas:
 
@@ -55,13 +55,7 @@ I only test with authorisation: on bug bounty platforms, in programmes with safe
 
 Profiles: [Intigriti](https://app.intigriti.com/profile/karsten_berlin){:target="_blank"} · [HackerOne](https://hackerone.com/k11h){:target="_blank"}
 
-My reports went to federal and state authorities, municipalities, media companies and businesses. I only name organisations that thank researchers publicly themselves.
-
-### acknowledgements
-
-* [IBM](https://www.ibm.com/support/pages/node/6610583){:target="_blank"}
-* [Bayer, Cybersecurity Hall of Fame](https://www.bayer.com/en/cybersecurity-hall-of-fame){:target="_blank"}
-* [init AG](https://www.init.de/security/thanks/){:target="_blank"}
+I only name affected organisations if they thank researchers publicly themselves.
 
 ### talks
 
