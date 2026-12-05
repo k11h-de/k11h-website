@@ -31,6 +31,7 @@ Gern prüfe ich nach der Behebung noch einmal nach, ob die Lücke geschlossen is
 
 * ein Eintrag in Ihrer Hall of Fame oder Danksagungsseite
 * eine Empfehlung auf [LinkedIn](https://de.linkedin.com/in/karsten-brusch-k11h){:target="_blank"}
+* eine Unterstützung meiner Laborumgebung und Weiterbildung per [PayPal](https://paypal.me/KarBerlin){:target="_blank"} oder über meine [Amazon-Wunschliste](https://www.amazon.de/hz/wishlist/ls/16BKUO7S8QAYB){:target="_blank"}
 * eine freiwillige Belohnung. Wenn Sie eine zahlen möchten, gibt die Tabelle unten einen Anhaltspunkt. Das untere Ende der Spannen ist für mich völlig in Ordnung.
 
 #### Empfehlung von Bugcrowd
@@ -53,7 +54,3 @@ Bugcrowd stuft nach Prioritäten P4 bis P1 ein. Die Zuordnung zu den CVSS-Bereic
 Das Common Vulnerability Scoring System (CVSS) ist eine standardisierte Skala von 0,0 bis 10,0 zur Bewertung des Schweregrads einer Sicherheitslücke. Je höher der Wert, desto kritischer die Schwachstelle. Die Skala wird von FIRST (Forum of Incident Response and Security Teams) gepflegt.
 
 Einen guten interaktiven Rechner bietet [turingpoint](https://turingpoint.de/calculator/cvss-wizard/?version=3.1&step=1){:target="_blank"}. Er führt Schritt für Schritt durch die Bewertung einer Schwachstelle nach CVSS.
-
-## Freiwillige Unterstützung
-
-Wer sich unabhängig von einer konkreten Meldung erkenntlich zeigen möchte, kann meine Laborumgebung und Weiterbildung unterstützen, per [PayPal](https://paypal.me/KarBerlin){:target="_blank"} oder über meine [Amazon-Wunschliste](https://www.amazon.de/hz/wishlist/ls/16BKUO7S8QAYB){:target="_blank"}. Das ist freiwillig und ändert nichts an der Meldung.
