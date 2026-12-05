@@ -1,41 +1,48 @@
-Title: Impress
+Title: Impressum
 slug: impress
 lang: de
 menu_item: 8
 
 # Impressum
 
-Angaben gemäß § 5 TMG
+## Angaben gemäß § 5 DDG
 
-Karsten Brusch
-Martin-Buber-Str. 12
-14163 Berlin
+Karsten Brusch<br>
+k11h SecOps<br>
+Martin-Buber-Str. 12<br>
+14163 Berlin<br>
+Deutschland
 
-Vertreten durch:
-Karsten Brusch
+## Kontakt
 
-Kontakt:
-Telefon: 030-50341959
-E-Mail: mail@k11h.de
+Telefon: +49 30 50341959<br>
+E-Mail: [mail@k11h.de](mailto:mail@k11h.de)
 
-# Haftungsausschluss:
+<!--
+OFFEN: Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG ist beantragt.
+Sobald das BZSt sie vergeben hat, diesen Block einkommentieren:
 
-## Haftung für Inhalte
+## Umsatzsteuer-ID
 
-Die Inhalte unserer Seiten wurden mit größter Sorgfalt erstellt. Für die Richtigkeit, Vollständigkeit und Aktualität der Inhalte können wir jedoch keine Gewähr übernehmen. Als Diensteanbieter sind wir gemäß § 7 Abs.1 TMG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 TMG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen. Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt. Eine diesbezügliche Haftung ist jedoch erst ab dem Zeitpunkt der Kenntnis einer konkreten Rechtsverletzung möglich. Bei Bekanntwerden von entsprechenden Rechtsverletzungen werden wir diese Inhalte umgehend entfernen.
+Umsatzsteuer-Identifikationsnummer gemäß § 27a UStG: DE XXX XXX XXX
 
-## Haftung für Links
+Die Steuernummer ist im Impressum nicht vorgeschrieben und gehört nur auf Rechnungen.
+-->
 
-Unser Angebot enthält Links zu externen Webseiten Dritter, auf deren Inhalte wir keinen Einfluss haben. Deshalb können wir für diese fremden Inhalte auch keine Gewähr übernehmen. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber der Seiten verantwortlich. Die verlinkten Seiten wurden zum Zeitpunkt der Verlinkung auf mögliche Rechtsverstöße überprüft. Rechtswidrige Inhalte waren zum Zeitpunkt der Verlinkung nicht erkennbar. Eine permanente inhaltliche Kontrolle der verlinkten Seiten ist jedoch ohne konkrete Anhaltspunkte einer Rechtsverletzung nicht zumutbar. Bei Bekanntwerden von Rechtsverletzungen werden wir derartige Links umgehend entfernen.
+Als Kleinunternehmer im Sinne von § 19 UStG wird keine Umsatzsteuer berechnet.
+
+## Verantwortlich für den Inhalt
+
+Karsten Brusch, Anschrift wie oben.
+
+## Haftung für Inhalte und Links
+
+Ich erstelle die Inhalte dieser Website mit Sorgfalt, kann für Richtigkeit, Vollständigkeit und Aktualität aber keine Gewähr übernehmen. Für fremde Inhalte, auf die ich verlinke, sind deren Anbieter verantwortlich. Zum Zeitpunkt der Verlinkung waren keine Rechtsverstöße erkennbar. Erfahre ich von einem Rechtsverstoß, entferne ich den Inhalt oder Link umgehend.
 
 ## Urheberrecht
 
-Die durch die Seitenbetreiber erstellten Inhalte und Werke auf diesen Seiten unterliegen dem deutschen Urheberrecht. Die Vervielfältigung, Bearbeitung, Verbreitung und jede Art der Verwertung außerhalb der Grenzen des Urheberrechtes bedürfen der schriftlichen Zustimmung des jeweiligen Autors bzw. Erstellers. Downloads und Kopien dieser Seite sind nur für den privaten, nicht kommerziellen Gebrauch gestattet. Soweit die Inhalte auf dieser Seite nicht vom Betreiber erstellt wurden, werden die Urheberrechte Dritter beachtet. Insbesondere werden Inhalte Dritter als solche gekennzeichnet. Sollten Sie trotzdem auf eine Urheberrechtsverletzung aufmerksam werden, bitten wir um einen entsprechenden Hinweis. Bei Bekanntwerden von Rechtsverletzungen werden wir derartige Inhalte umgehend entfernen.
+Texte, Bilder und Grafiken auf dieser Website stehen, soweit nicht anders gekennzeichnet, unter meinem Urheberrecht. Eine Verwendung außerhalb der gesetzlichen Schranken bedarf meiner Zustimmung. Code-Beispiele im Blog dürfen frei verwendet werden.
 
 ## Datenschutz
 
-Die Nutzung unserer Webseite ist in der Regel ohne Angabe personenbezogener Daten möglich. Soweit auf unseren Seiten personenbezogene Daten (beispielsweise Name, Anschrift oder eMail-Adressen) erhoben werden, erfolgt dies, soweit möglich, stets auf freiwilliger Basis. Diese Daten werden ohne Ihre ausdrückliche Zustimmung nicht an Dritte weitergegeben.
-Wir weisen darauf hin, dass die Datenübertragung im Internet (z.B. bei der Kommunikation per E-Mail) Sicherheitslücken aufweisen kann. Ein lückenloser Schutz der Daten vor dem Zugriff durch Dritte ist nicht möglich.
-Der Nutzung von im Rahmen der Impressumspflicht veröffentlichten Kontaktdaten durch Dritte zur Übersendung von nicht ausdrücklich angeforderter Werbung und Informationsmaterialien wird hiermit ausdrücklich widersprochen. Die Betreiber der Seiten behalten sich ausdrücklich rechtliche Schritte im Falle der unverlangten Zusendung von Werbeinformationen, etwa durch Spam-Mails, vor.
-
-Impressum vom Impressum Generator der Kanzlei Hasselbach, Frankfurt
+Informationen zur Verarbeitung personenbezogener Daten finden Sie in der [Datenschutzerklärung]({filename}/pages/privacy.md).

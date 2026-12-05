@@ -51,6 +51,12 @@ All prices are final. As a small business under section 19 of the German VAT Act
 
 Vulnerabilities I find independently are reported free of charge and without conditions. A report is neither an offer nor a precondition for an engagement. Engagements only start at your request.
 
+## Approach and use of AI
+
+I combine manual testing with AI-assisted tools of the kind attackers now use as well. I reproduce and assess every finding myself. I only process client data with providers that have signed a data processing agreement, or, on request, exclusively with locally run models.
+
+A test is a sample within the agreed time frame and no guarantee that no further vulnerabilities exist.
+
 ## Terms
 
 * I work on this part-time and take on few engagements at a time. Please allow about four weeks of lead time.
