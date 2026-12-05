@@ -50,6 +50,12 @@ EXTRA_PATH_METADATA = {
     # fallback if .htaccess is not honoured: old blog URL of the disclosure page
     'extra/redirect-bug-bounty.redirect': {'path': 'blog/bug-bounty.html'},
     'extra/redirect-bug-bounty-en.redirect': {'path': 'blog/bug-bounty-en.html'},
+    # archived blog posts (2026-12)
+    'extra/redirect-ansible-in-docker.redirect': {'path': 'blog/ansible-in-docker.html'},
+    'extra/redirect-python-jinja2-templating.redirect': {'path': 'blog/python-jinja2-templating.html'},
+    'extra/redirect-shared-alb-by-tag.redirect': {'path': 'blog/shared-alb-by-tag.html'},
+    'extra/redirect-zabbix-http-check-ansible.redirect': {'path': 'blog/zabbix-http-check-ansible.html'},
+    'extra/redirect-vpn-providers.redirect': {'path': 'blog/vpn-providers.html'},
 }
 USE_FOLDER_AS_CATEGORY = True
 LINKS = (
