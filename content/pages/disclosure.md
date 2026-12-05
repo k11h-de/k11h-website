@@ -46,7 +46,7 @@ Die Bug-Bounty-Plattform Bugcrowd leitet aus Programmen von fast 1.000 Unternehm
 
 Quelle: [Bugcrowd, Defensive Vulnerability Pricing Model (PDF)](https://www.bugcrowd.com/wp-content/uploads/2023/12/bugcrowd-whats-a-bug-worth.pdf){:target="_blank"}
 
-Bugcrowd stuft nach Prioritäten P4 bis P1 ein. Die Zuordnung zu den CVSS-Bereichen finden Sie unten in der Tabelle. Für Systeme mit personenbezogenen, Gesundheits- oder Finanzdaten empfiehlt Bugcrowd höhere Beträge. Für APIs und mobile Apps liegen die Richtwerte ebenfalls höher.
+Bugcrowd stuft nach Prioritäten P4 bis P1 ein. Die Zuordnung zu den CVSS-Bereichen in der Tabelle ist meine Näherung. Für Systeme mit personenbezogenen, Gesundheits- oder Finanzdaten empfiehlt Bugcrowd höhere Beträge. Für APIs und mobile Apps liegen die Richtwerte ebenfalls höher.
 
 #### Was ist CVSS?
 
