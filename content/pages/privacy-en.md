@@ -43,7 +43,7 @@ For confidential matters, such as details of a vulnerability, please contact me 
 
 ## External links
 
-The website links to other services such as GitHub, LinkedIn, XING or bug bounty platforms. Their privacy policies only apply once you follow such a link.
+The website links to other services such as GitHub, LinkedIn or bug bounty platforms. Their privacy policies only apply once you follow such a link.
 
 ## Your rights
 
