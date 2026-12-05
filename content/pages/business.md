@@ -22,7 +22,9 @@ Analyse einer Web-Anwendung aus Sicht eines Angreifers, Bewertung der Befunde un
 * Bericht mit nachvollziehbaren Befunden, CVSS-Bewertung und konkreten Empfehlungen
 * Abschlussbesprechung mit Entwicklung und Betrieb
 
-**Umfang:** 3 Tage · **ab 3.600 €**<br>
+**S** · eine Anwendung, bis 2 Rollen · 3 Tage · **3.600 €**<br>
+**M** · mehrere Rollen, Mandanten oder API · 5 Tage · **6.000 €**<br>
+**L** · umfangreiche Anwendungen · **nach Scoping**<br>
 **Nachtest** nach Behebung: 0,5 Tage · 600 €
 
 ### Workshops und Schulungen
