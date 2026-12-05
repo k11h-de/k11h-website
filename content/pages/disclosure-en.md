@@ -10,7 +10,7 @@ In my free time I look for vulnerabilities in web applications and report them c
 
 ## Then and now
 
-In past years I also found vulnerabilities without an engagement and outside bug bounty platforms, and reported them to the operators, among them federal and state authorities, municipalities and companies. Many of them thanked me with an entry in their hall of fame.
+In past years I also found vulnerabilities without an engagement and outside bug bounty platforms, and reported them to the operators, among them federal and state authorities, municipalities and companies. A selection is listed in my [vita]({filename}/pages/vita-en.md).
 
 Since December 2026 I only test with explicit permission.
 
