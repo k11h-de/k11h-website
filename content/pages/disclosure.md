@@ -29,7 +29,6 @@ Gern prüfe ich nach der Behebung noch einmal nach, ob die Lücke geschlossen is
 
 ## Wenn Sie sich bedanken möchten
 
-* ein Eintrag in Ihrer Hall of Fame oder Danksagungsseite
 * eine Empfehlung auf [LinkedIn](https://de.linkedin.com/in/karsten-brusch-k11h){:target="_blank"}
 * eine Unterstützung meiner Laborumgebung und Weiterbildung per [PayPal](https://paypal.me/KarBerlin){:target="_blank"} oder über meine [Amazon-Wunschliste](https://www.amazon.de/hz/wishlist/ls/16BKUO7S8QAYB){:target="_blank"}
 * eine freiwillige Belohnung. Wenn Sie eine zahlen möchten, gibt die Tabelle unten einen Anhaltspunkt. Das untere Ende der Spannen ist für mich völlig in Ordnung.

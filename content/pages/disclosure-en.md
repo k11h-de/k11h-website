@@ -29,7 +29,6 @@ Once you have fixed the issue, I'm happy to retest it. A short email to [mail@k1
 
 ## If you would like to say thanks
 
-* an entry in your hall of fame or acknowledgements page
 * a recommendation on [LinkedIn](https://de.linkedin.com/in/karsten-brusch-k11h){:target="_blank"}
 * support for my lab environment and training via [PayPal](https://paypal.me/KarBerlin){:target="_blank"} or my [Amazon wishlist](https://www.amazon.de/hz/wishlist/ls/16BKUO7S8QAYB){:target="_blank"}
 * a voluntary reward. If you'd like to pay one, the table below is a good reference point. The lower end of each range is fine with me.
