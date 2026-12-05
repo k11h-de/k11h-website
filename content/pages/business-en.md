@@ -5,6 +5,8 @@ menu_item: 2
 
 # k11h SecOps Services
 
+> **Engagements from January 2027.** Enquiries are welcome now.
+
 I analyse the security of web applications, train development and operations teams, and design bug bounty and vulnerability disclosure programmes. I deliver all services personally and on my own responsibility.
 
 My services are aimed at public authorities, mid-sized companies running their own web applications, and agencies.
@@ -50,6 +52,12 @@ All prices are final. As a small business under section 19 of the German VAT Act
 ## Responsible disclosure and paid work
 
 Vulnerabilities I find independently are reported free of charge and without conditions. A report is neither an offer nor a precondition for an engagement. Engagements only start at your request.
+
+## Approach and use of AI
+
+I combine manual testing with AI-assisted tools of the kind attackers now use as well. I reproduce and assess every finding myself. I only process client data with providers that have signed a data processing agreement, or, on request, exclusively with locally run models.
+
+A test is a sample within the agreed time frame and no guarantee that no further vulnerabilities exist.
 
 ## Terms
 

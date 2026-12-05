@@ -5,6 +5,8 @@ menu_item: 2
 
 # k11h SecOps Services
 
+> **Aufträge ab Januar 2027.** Anfragen nehme ich schon jetzt gern entgegen.
+
 Ich analysiere die Sicherheit von Web-Anwendungen, schule Entwicklungs- und Betriebsteams und konzipiere Bug-Bounty- und Vulnerability-Disclosure-Programme. Alle Leistungen erbringe ich persönlich und eigenverantwortlich.
 
 Die Leistungen richten sich an Behörden und öffentliche Auftraggeber, an mittelständische Unternehmen mit eigener Web-Anwendung und an Agenturen.
@@ -50,6 +52,12 @@ Alle Preise sind Endpreise. Als Kleinunternehmer berechne ich gemäß § 19 UStG
 ## Responsible Disclosure und Aufträge
 
 Schwachstellen, die ich unabhängig finde, melde ich kostenlos und ohne Bedingung. Eine Meldung ist kein Angebot und keine Voraussetzung für einen Auftrag. Aufträge entstehen ausschließlich auf Ihre Anfrage.
+
+## Arbeitsweise und KI-Einsatz
+
+Ich kombiniere manuelle Prüfung mit KI-gestützten Werkzeugen, wie sie inzwischen auch Angreifer einsetzen. Jedes Finding reproduziere und bewerte ich selbst. Kundendaten verarbeite ich nur bei Anbietern, mit denen ein Vertrag zur Auftragsverarbeitung besteht, oder auf Wunsch ausschließlich mit lokal betriebenen Modellen.
+
+Ein Test ist eine Stichprobe im vereinbarten Zeitraum und keine Garantie, dass keine weiteren Schwachstellen bestehen.
 
 ## Rahmenbedingungen
 

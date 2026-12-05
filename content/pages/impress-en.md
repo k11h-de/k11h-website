@@ -1,26 +1,46 @@
-Title: Impress
+Title: Legal notice
 slug: impress
 lang: en
 menu_item: 8
 
-# Legal Disclosure
-Information in accordance with Section 5 TMG
+# Legal notice
 
-Karsten Brusch
-Martin-Buber-Str. 12
-14163 Berlin
+## Information pursuant to section 5 DDG (German Digital Services Act)
 
-# Contact Information
-Telephone: +49 30 50341959
-E-Mail: mail@k11h.de
-Internet address: k11h.de
+Karsten Brusch<br>
+k11h SecOps<br>
+Martin-Buber-Str. 12<br>
+14163 Berlin<br>
+Germany
 
-# Disclaimer
-## Accountability for content
-The contents of our pages have been created with the utmost care. However, we cannot guarantee the contents' accuracy, completeness or topicality. According to statutory provisions, we are furthermore responsible for our own content on these web pages. In this matter, please note that we are not obliged to monitor the transmitted or saved information of third parties, or investigate circumstances pointing to illegal activity. Our obligations to remove or block the use of information under generally applicable laws remain unaffected by this as per §§ 8 to 10 of the Telemedia Act (TMG).
+## Contact
 
-## Accountability for links
-Responsibility for the content of external links (to web pages of third parties) lies solely with the operators of the linked pages. No violations were evident to us at the time of linking. Should any legal infringement become known to us, we will remove the respective link immediately.
+Phone: +49 30 50341959<br>
+Email: [mail@k11h.de](mailto:mail@k11h.de)
+
+<!--
+OPEN: VAT identification number pursuant to section 27a UStG has been applied for.
+Uncomment once it has been issued:
+
+## VAT ID
+
+VAT identification number pursuant to section 27a UStG: DE XXX XXX XXX
+-->
+
+As a small business under section 19 of the German VAT Act (UStG), I do not charge VAT.
+
+## Responsible for content
+
+Karsten Brusch, address as above.
+
+## Liability for content and links
+
+I create the content of this website with care but cannot guarantee that it is accurate, complete or up to date. The providers of linked external content are responsible for it. No legal violations were apparent at the time of linking. If I become aware of a violation, I will remove the content or link immediately.
 
 ## Copyright
-Our web pages and their contents are subject to German copyright law. Unless expressly permitted by law, every form of utilizing, reproducing or processing works subject to copyright protection on our web pages requires the prior consent of the respective owner of the rights. Individual reproductions of a work are only allowed for private use. The materials from these pages are copyrighted and any unauthorized use may violate copyright laws.
+
+Unless stated otherwise, texts, images and graphics on this website are protected by my copyright. Any use beyond the limits of copyright law requires my consent. Code examples in the blog may be used freely.
+
+## Privacy
+
+Information on the processing of personal data is available in the [privacy policy]({filename}/pages/privacy-en.md).
