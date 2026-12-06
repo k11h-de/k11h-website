@@ -1,0 +1,11 @@
+# security.txt for k11h.de (RFC 9116)
+# Found a vulnerability on this website? Thanks for checking. Please report it
+# confidentially by e-mail. German or English, both are fine.
+
+Contact: mailto:mail@k11h.de
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: de, en
+Canonical: https://k11h.de/.well-known/security.txt
+Policy: https://k11h.de/disclosure.html#k11h
+
+# PS: If you read files like this one, have a look at robots.txt as well.

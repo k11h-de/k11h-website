@@ -27,6 +27,10 @@ Nothing. Reports are free of charge and come without conditions. A report is nei
 
 Once you have fixed the issue, I'm happy to retest it. A short email to [mail@k11h.de](mailto:mail@k11h.de) is enough.
 
+## Found a vulnerability on my site? {: #k11h }
+
+Then the same applies to k11h.de that I ask of others: write to me confidentially at [mail@k11h.de](mailto:mail@k11h.de), ideally with a short description and proof. I will reply promptly and am happy to credit you if you like. The contact details are also available in machine-readable form in my [security.txt](/.well-known/security.txt).
+
 ## If you would like to say thanks
 
 * a recommendation on [LinkedIn](https://de.linkedin.com/in/karsten-brusch-k11h){:target="_blank"}
