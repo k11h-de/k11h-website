@@ -27,6 +27,10 @@ Nichts. Meldungen sind kostenlos und an keine Bedingung geknüpft. Eine Meldung 
 
 Gern prüfe ich nach der Behebung noch einmal nach, ob die Lücke geschlossen ist. Eine kurze E-Mail an [mail@k11h.de](mailto:mail@k11h.de) genügt.
 
+## Eine Lücke bei mir gefunden? {: #k11h }
+
+Dann gilt für k11h.de dasselbe, was ich von anderen erbitte: Schreiben Sie mir vertraulich an [mail@k11h.de](mailto:mail@k11h.de), am besten mit kurzer Beschreibung und Nachweis. Ich antworte zeitnah und nenne Sie auf Wunsch gern mit Dank. Die Kontaktdaten stehen auch maschinenlesbar in der [security.txt](/.well-known/security.txt).
+
 ## Wenn Sie sich bedanken möchten
 
 * eine Empfehlung auf [LinkedIn](https://de.linkedin.com/in/karsten-brusch-k11h){:target="_blank"}

@@ -44,6 +44,7 @@ AUTHOR_FEED_RSS = None
 STATIC_PATHS = ['extra', 'images', 'static' ] 
 EXTRA_PATH_METADATA = {
     'extra/robots.txt': {'path': 'robots.txt'},
+    'extra/security.txt': {'path': '.well-known/security.txt'},
     'images/favicon.ico': {'path': 'favicon.ico'},
     'images/apple-touch-icon.png': {'path': 'apple-touch-icon.png'},
     'extra/htaccess': {'path': '.htaccess'},
