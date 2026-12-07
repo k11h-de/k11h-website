@@ -2,6 +2,8 @@ Title: business
 slug: business
 lang: de
 menu_item: 2
+Seo_title: Penetrationstest für Web-Anwendungen in Berlin | k11h SecOps
+Summary: Penetrationstests für Web-Anwendungen nach OWASP, Security-Workshops für Entwicklung und Betrieb sowie Konzeption von Bug-Bounty- und VDP-Programmen. Berlin und remote.
 
 # k11h SecOps Services
 
@@ -13,7 +15,7 @@ Die Leistungen richten sich an Behörden und öffentliche Auftraggeber, an mitte
 
 ## Leistungen
 
-### Sicherheitsanalyse von Web-Anwendungen
+### Penetrationstest für Web-Anwendungen
 
 Analyse einer Web-Anwendung aus Sicht eines Angreifers, Bewertung der Befunde und Empfehlungen zur Behebung. Grundlage sind OWASP Top 10 und OWASP ASVS.
 

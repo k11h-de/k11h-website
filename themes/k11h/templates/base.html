@@ -6,7 +6,7 @@
 <html lang="{{ cur_lang }}" data-skin="sidebar">
 <head>
 {% include "partial/head.html" %}
-  <title>{% block title %}{% endblock %}{{ SITENAME }}</title>
+  <title>{% if obj and obj.seo_title %}{{ obj.seo_title|striptags }}{% else %}{% block title %}{% endblock %}{{ SITENAME }}{% endif %}</title>
 </head>
 <body>
   <a class="skip" href="#main">skip to content</a>

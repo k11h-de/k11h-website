@@ -2,6 +2,8 @@ Title: business
 slug: business
 lang: en
 menu_item: 2
+Seo_title: Web application penetration testing in Berlin | k11h SecOps
+Summary: Web application penetration testing based on OWASP, security workshops for development and operations, and design of bug bounty and VDP programmes. Berlin and remote.
 
 # k11h SecOps Services
 
@@ -13,7 +15,7 @@ My services are aimed at public authorities, mid-sized companies running their o
 
 ## Services
 
-### Web application security analysis
+### Web application penetration testing
 
 Analysis of a web application from an attacker's point of view, assessment of the findings and recommendations for remediation, based on the OWASP Top 10 and OWASP ASVS.
 

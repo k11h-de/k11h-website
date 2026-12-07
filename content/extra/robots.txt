@@ -3,3 +3,5 @@ Disallow: /drafts/
 Disallow: /impress*
 # Bitte nicht indexieren, da liegt nur altes Zeug. Wirklich.
 Disallow: /k11h-intern/
+
+Sitemap: https://k11h.de/sitemap.xml

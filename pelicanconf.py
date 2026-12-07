@@ -72,3 +72,7 @@ DISABLE_URL_HASH = True
 
 PAGE_ORDER_BY = "menu_item"
 
+
+# SEO: sitemap.xml rendered from themes/k11h/templates/sitemap.html (no plugin needed)
+DIRECT_TEMPLATES = ['index', 'tags', 'archives', 'sitemap']
+SITEMAP_SAVE_AS = 'sitemap.xml'
