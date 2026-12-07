@@ -4,9 +4,10 @@ lang: de
 menu_item: 1
 url:
 save_as: index.html
-Summary: Karsten Brusch, IT Security Engineer in Berlin. Sicherheitsanalysen von Web-Anwendungen, Workshops und Bug-Bounty-Programme, mit rund 20 Jahren Erfahrung in Betrieb, DevOps und Cloud.
+Summary: Karsten Brusch, IT Security Engineer in Berlin: Penetrationstests für Web-Anwendungen, Security-Workshops und Bug-Bounty-Programme, mit rund 20 Jahren Erfahrung in Betrieb, DevOps und Cloud.
+Seo_title: Karsten Brusch · IT-Security und Pentests in Berlin | k11h SecOps
 
-<p class='portrait' markdown="1">![Porträt Karsten Brusch]({static}/images/portrait.png)</p>
+<p class='portrait' markdown="1">![Porträt Karsten Brusch]({static}/images/portrait-web.jpg){: width="531" height="520"}</p>
 
 ## Karsten Brusch
 
@@ -21,7 +22,7 @@ Seit 2021 suche ich in meiner Freizeit Schwachstellen in Web-Anwendungen und mel
 
 Schwerpunkte:
 
-* **Sicherheitsanalysen von Web-Anwendungen** nach OWASP Top 10 und ASVS
+* **Penetrationstests für Web-Anwendungen** nach OWASP Top 10 und ASVS
 * **Workshops** zu Web-App-Security für Entwicklung, Betrieb und Security-Teams
 * **Bug-Bounty- und Vulnerability-Disclosure-Programme** aus Sicht der empfangenden Organisation
 * **Sichere Cloud- und CI/CD-Plattformen**: AWS, Kubernetes, GitLab

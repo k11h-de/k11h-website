@@ -2,9 +2,10 @@ Title: vita
 slug: vita
 lang: en
 menu_item: 1
-Summary: Karsten Brusch, IT security engineer in Berlin. Web application security analysis, workshops and bug bounty programmes, backed by around 20 years in operations, DevOps and cloud.
+Summary: Karsten Brusch, IT security engineer in Berlin: web application penetration testing, security workshops and bug bounty programmes, backed by around 20 years in operations, DevOps and cloud.
+Seo_title: Karsten Brusch · IT security and pentesting in Berlin | k11h SecOps
 
-<p class='portrait' markdown="1">![Portrait Karsten Brusch]({static}/images/portrait.png)</p>
+<p class='portrait' markdown="1">![Portrait Karsten Brusch]({static}/images/portrait-web.jpg){: width="531" height="520"}</p>
 
 ## Karsten Brusch
 
@@ -19,7 +20,7 @@ Since 2021 I have been looking for vulnerabilities in web applications in my fre
 
 Focus areas:
 
-* **Web application security analysis** based on OWASP Top 10 and ASVS
+* **Web application penetration testing** based on OWASP Top 10 and ASVS
 * **Workshops** on web app security for development, operations and security teams
 * **Bug bounty and vulnerability disclosure programmes** from the receiving organisation's perspective
 * **Secure cloud and CI/CD platforms**: AWS, Kubernetes, GitLab

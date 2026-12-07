@@ -3,6 +3,7 @@ slug: disclosure
 lang: de
 menu_item: 3
 Summary: Wie ich Schwachstellen melde, was ich erwarte und woran sich eine freiwillige Belohnung orientieren kann.
+Seo_title: Responsible Disclosure: wie ich Schwachstellen melde | k11h SecOps
 
 # Responsible Disclosure
 

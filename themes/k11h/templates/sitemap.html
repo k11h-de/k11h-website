@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+{%- macro entry(o) %}
+  <url>
+    <loc>{{ SITEURL }}/{{ o.url }}</loc>
+    {%- if o.modified or o.date %}
+    <lastmod>{{ (o.modified or o.date).strftime('%Y-%m-%d') }}</lastmod>
+    {%- endif %}
+    {%- if o.translations %}
+    {%- for t in [o] + o.translations %}
+    <xhtml:link rel="alternate" hreflang="{{ t.lang }}" href="{{ SITEURL }}/{{ t.url }}"/>
+    {%- endfor %}
+    {%- endif %}
+  </url>
+{%- endmacro %}
+{%- for p in pages if p.slug not in ['impress', 'privacy'] %}
+{{ entry(p) }}
+{%- for t in p.translations %}{{ entry(t) }}{% endfor %}
+{%- endfor %}
+  <url><loc>{{ SITEURL }}/blog/</loc></url>
+{%- for a in articles %}
+{{ entry(a) }}
+{%- for t in a.translations %}{{ entry(t) }}{% endfor %}
+{%- endfor %}
+</urlset>

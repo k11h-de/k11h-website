@@ -1,0 +1,40 @@
+{#- structured data (schema.org) for the start page (Person) and the business page (ProfessionalService) -#}
+{%- set person = {
+  "@type": "Person",
+  "@id": SITEURL ~ "/#person",
+  "name": "Karsten Brusch",
+  "jobTitle": "IT Security Engineer",
+  "url": SITEURL ~ "/",
+  "image": SITEURL ~ "/images/portrait-web.jpg",
+  "email": "mailto:mail@k11h.de",
+  "address": {"@type": "PostalAddress", "addressLocality": "Berlin", "addressCountry": "DE"},
+  "knowsAbout": ["Penetration Testing", "Web Application Security", "OWASP Top 10", "OWASP ASVS", "Bug Bounty", "Vulnerability Disclosure", "DevSecOps", "Cloud Security"],
+  "sameAs": ["https://github.com/k11h-de", "https://de.linkedin.com/in/karsten-brusch-k11h", "https://hackerone.com/k11h", "https://app.intigriti.com/profile/karsten_berlin"]
+} -%}
+{%- if page is defined and page and page.slug == 'vita' %}
+  <script type="application/ld+json">{{ {"@context": "https://schema.org", "@graph": [person, {"@type": "WebSite", "@id": SITEURL ~ "/#website", "url": SITEURL ~ "/", "name": SITENAME, "inLanguage": ["de", "en"], "publisher": {"@id": SITEURL ~ "/#person"}}]}|tojson }}</script>
+{%- elif page is defined and page and page.slug == 'business' %}
+  {%- set en = page.lang == 'en' %}
+  {%- set svc = {
+    "@type": "ProfessionalService",
+    "@id": SITEURL ~ "/business.html#service",
+    "name": "k11h SecOps Services",
+    "url": SITEURL ~ "/" ~ page.url,
+    "description": page.summary|striptags,
+    "image": SITEURL ~ "/images/og-k11h.jpg",
+    "logo": SITEURL ~ "/images/logo.png",
+    "email": "mail@k11h.de",
+    "founder": {"@id": SITEURL ~ "/#person"},
+    "address": {"@type": "PostalAddress", "addressLocality": "Berlin", "addressCountry": "DE"},
+    "areaServed": [{"@type": "City", "name": "Berlin"}, {"@type": "Country", "name": "Germany" if en else "Deutschland"}],
+    "knowsLanguage": ["de", "en"],
+    "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Services" if en else "Leistungen", "itemListElement": [
+      {"@type": "Offer", "price": "3600", "priceCurrency": "EUR", "itemOffered": {"@type": "Service", "name": "Web application penetration test" if en else "Penetrationstest für Web-Anwendungen"}},
+      {"@type": "Offer", "price": "1800", "priceCurrency": "EUR", "itemOffered": {"@type": "Service", "name": "Web application security workshop" if en else "Workshop Web-App-Security"}},
+      {"@type": "Offer", "price": "3600", "priceCurrency": "EUR", "itemOffered": {"@type": "Service", "name": "Bug bounty and vulnerability disclosure programme design" if en else "Konzeption von Bug-Bounty- und VDP-Programmen"}}
+    ]}
+  } %}
+  <script type="application/ld+json">{{ {"@context": "https://schema.org", "@graph": [svc, person]}|tojson }}</script>
+{%- elif article is defined and article %}
+  <script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "BlogPosting", "headline": article.title|striptags, "datePublished": article.date.isoformat(), "dateModified": (article.modified or article.date).isoformat(), "inLanguage": article.lang, "url": SITEURL ~ "/" ~ article.url, "image": SITEURL ~ "/images/og-k11h.jpg", "author": {"@type": "Person", "name": "Karsten Brusch", "url": SITEURL ~ "/"}}|tojson }}</script>
+{%- endif %}

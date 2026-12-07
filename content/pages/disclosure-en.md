@@ -3,6 +3,7 @@ slug: disclosure
 lang: en
 menu_item: 3
 Summary: How I report vulnerabilities, what I expect, and what a voluntary reward can be based on.
+Seo_title: Responsible disclosure: how I report vulnerabilities | k11h SecOps
 
 # Responsible disclosure
 
