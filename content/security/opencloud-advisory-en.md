@@ -34,7 +34,7 @@ The trigger was a perfectly sensible change in version 5.0.0: since then, the pr
 
 ### The second report: user data via the Graph API
 
-Back in late October I had reported a smaller issue. OpenCloud's Graph API hid other users' private attributes only in the user list. When an authenticated user without admin rights requested a single user by ID, they got the full object: first and last name, account status, last sign-in and, with `$expand=memberOf`, group memberships as well. Passwords were not affected.
+I had also reported a smaller issue. OpenCloud's Graph API hid other users' private attributes only in the user list. When an authenticated user without admin rights requested a single user by ID, they got the full object: first and last name, account status, last sign-in and, with `$expand=memberOf`, group memberships as well. Passwords were not affected.
 
 Versions up to 9.2.0 are affected; it is fixed in 9.3.0, 9.1.2, 7.2.7 and 4.0.11. The lesson: a filter rule belongs where data is handed out, not on a single endpoint.
 
@@ -48,6 +48,6 @@ Versions up to 9.2.0 are affected; it is fixed in 9.3.0, 9.1.2, 7.2.7 and 4.0.11
 
 ### Thanks
 
-Thanks to the OpenCloud team for the quick response, the open communication and the fair rating. That is how responsible disclosure should work.
+Thanks to the OpenCloud team for the open communication and the fair rating. That is how responsible disclosure should work.
 
 If you want to know whether your own web application has similar weaknesses: that is exactly what I check in my [web application assessment](/business-en.html). How I report vulnerabilities is described on my [disclosure page](/disclosure-en.html).

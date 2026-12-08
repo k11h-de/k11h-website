@@ -34,7 +34,7 @@ Auslöser war eine an sich sinnvolle Änderung aus Version 5.0.0: Seitdem routet
 
 ### Die zweite Meldung: Nutzerdaten über die Graph-API
 
-Schon Ende Oktober hatte ich eine kleinere Lücke gemeldet. Die Graph-API von OpenCloud blendete private Attribute anderer Nutzer nur in der Nutzerliste aus. Fragte ein angemeldeter Nutzer ohne Admin-Rechte einen einzelnen Nutzer über dessen ID ab, bekam er das vollständige Objekt: Vor- und Nachname, Kontostatus, letzte Anmeldung und mit `$expand=memberOf` auch die Gruppenmitgliedschaften. Passwörter waren nicht betroffen.
+Außerdem hatte ich eine kleinere Lücke gemeldet. Die Graph-API von OpenCloud blendete private Attribute anderer Nutzer nur in der Nutzerliste aus. Fragte ein angemeldeter Nutzer ohne Admin-Rechte einen einzelnen Nutzer über dessen ID ab, bekam er das vollständige Objekt: Vor- und Nachname, Kontostatus, letzte Anmeldung und mit `$expand=memberOf` auch die Gruppenmitgliedschaften. Passwörter waren nicht betroffen.
 
 Betroffen sind Versionen bis 9.2.0, behoben in 9.3.0, 9.1.2, 7.2.7 und 4.0.11. Die Lehre: Eine Filterregel gehört an die Stelle, an der Daten herausgegeben werden, nicht an einen einzelnen Endpunkt.
 
@@ -48,6 +48,6 @@ Betroffen sind Versionen bis 9.2.0, behoben in 9.3.0, 9.1.2, 7.2.7 und 4.0.11. D
 
 ### Danke
 
-Danke an das OpenCloud-Team für die schnelle Antwort, die offene Kommunikation und die faire Bewertung. So macht Responsible Disclosure Spaß.
+Danke an das OpenCloud-Team für die offene Kommunikation und die faire Bewertung. So macht Responsible Disclosure Spaß.
 
 Wenn Sie wissen möchten, ob Ihre eigene Web-Anwendung ähnliche Schwachstellen hat: Genau das prüfe ich in meiner [Web-App-Analyse](/business.html). Wie ich Schwachstellen melde, steht auf meiner [Disclosure-Seite](/disclosure.html).
