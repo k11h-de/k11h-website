@@ -46,17 +46,6 @@ Versions up to 9.2.0 are affected; it is fixed in 9.3.0, 9.1.2, 7.2.7 and 4.0.11
 - A regression test with `..%2f` in the path costs very little.
 - Authorisation filters belong at data output, not on individual endpoints.
 
-### Timeline
-
-| Date | Step |
-| --- | --- |
-| 2026-12-08 | Fix and advisory published |
-| 2026-11-24 | Credited as reporter in the advisory, CVE requested |
-| 2026-11-23 | Publication on 8 December agreed |
-| 2026-11-17 | OpenCloud asks for a little more time for a clean fix |
-| 2026-11-03 | Proxy bypass reported to OpenCloud, receipt confirmed the same day |
-| late 2026-10 | Graph API issue reported to OpenCloud |
-
 ### Thanks
 
 Thanks to the OpenCloud team for the quick response, the open communication and the fair rating. That is how responsible disclosure should work.

@@ -46,17 +46,6 @@ Betroffen sind Versionen bis 9.2.0, behoben in 9.3.0, 9.1.2, 7.2.7 und 4.0.11. D
 - Ein Regressionstest mit `..%2f` im Pfad kostet wenig.
 - Berechtigungsfilter gehören an die Datenausgabe, nicht an einzelne Endpunkte.
 
-### Ablauf
-
-| Datum | Schritt |
-| --- | --- |
-| 08.12.2026 | Fix und Advisory veröffentlicht |
-| 24.11.2026 | Als Reporter im Advisory eingetragen, CVE beantragt |
-| 23.11.2026 | Veröffentlichung für den 08.12. vereinbart |
-| 17.11.2026 | OpenCloud bittet um etwas mehr Zeit für einen sauberen Fix |
-| 03.11.2026 | Meldung des Proxy-Bypass an OpenCloud, Eingang am selben Tag bestätigt |
-| Ende 10.2026 | Meldung der Graph-API-Lücke an OpenCloud |
-
 ### Danke
 
 Danke an das OpenCloud-Team für die schnelle Antwort, die offene Kommunikation und die faire Bewertung. So macht Responsible Disclosure Spaß.
