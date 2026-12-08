@@ -48,6 +48,6 @@ Versions up to 9.2.0 are affected; it is fixed in 9.3.0, 9.1.2, 7.2.7 and 4.0.11
 
 ### Thanks
 
-Thanks to the OpenCloud team for the open communication and the fair rating. That is how responsible disclosure should work.
+Thanks to the OpenCloud team for the quick response, the open communication and the fair rating. That is how responsible disclosure should work.
 
 If you want to know whether your own web application has similar weaknesses: that is exactly what I check in my [web application assessment](/business-en.html). How I report vulnerabilities is described on my [disclosure page](/disclosure-en.html).
