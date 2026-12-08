@@ -1,11 +1,16 @@
-Title: My first security advisory: unauthenticated access to calendars and contacts in OpenCloud
+Title: My first security advisories: calendars, contacts and user data in OpenCloud
 Date: 2026-12-08 18:00
 Tags: advisory, opencloud, disclosure
 slug: opencloud-advisory
 lang: en
-Summary: A critical flaw in the OpenCloud proxy allowed anyone to read and modify any user's calendars and contacts without logging in. A fix has been available since 8 December 2026.
+Summary: Two vulnerabilities in OpenCloud, one of them critical: anyone could read and modify any user's calendars and contacts without logging in. Fixes have been available since 8 December 2026.
 
-On 8 December 2026 OpenCloud published a security advisory for a vulnerability I reported in early November: [GHSA-wj8x-m9gv-8fw9](https://github.com/opencloud-eu/opencloud/security/advisories/GHSA-wj8x-m9gv-8fw9){:target="_blank"}. It is my first own advisory, and right away a critical one: CVSS 3.1 **9.1**. A CVE number has been requested.
+On 8 December 2026 OpenCloud published two security advisories for vulnerabilities I reported. They are my first own advisories:
+
+- [GHSA-wj8x-m9gv-8fw9](https://github.com/opencloud-eu/opencloud/security/advisories/GHSA-wj8x-m9gv-8fw9){:target="_blank"}: unauthenticated access to calendars and contacts, **critical (CVSS 3.1 9.1)**. A CVE number has been requested.
+- [GHSA-wrv2-rmfx-j2jv](https://github.com/opencloud-eu/opencloud/security/advisories/GHSA-wrv2-rmfx-j2jv){:target="_blank"}: user data via the Graph API, **moderate (CVSS 3.1 4.3)**, more on that below.
+
+Most of this article is about the critical one.
 
 ### Who is affected
 
@@ -27,12 +32,19 @@ Three details, each inconspicuous on its own, worked together:
 
 The trigger was a perfectly sensible change in version 5.0.0: since then, the proxy routes on cleaned paths. The public-share check was not adapted at the same time.
 
+### The second report: user data via the Graph API
+
+Back in late October I had reported a smaller issue. OpenCloud's Graph API hid other users' private attributes only in the user list. When an authenticated user without admin rights requested a single user by ID, they got the full object: first and last name, account status, last sign-in and, with `$expand=memberOf`, group memberships as well. Passwords were not affected.
+
+Versions up to 9.2.0 are affected; it is fixed in 9.3.0, 9.1.2, 7.2.7 and 4.0.11. The lesson: a filter rule belongs where data is handed out, not on a single endpoint.
+
 ### Takeaways for developers
 
 - Security decisions and routing must be based on exactly the same normalised path.
 - Headers that a backend uses to establish identity should be stripped at the edge and only set after successful authentication.
 - "Treated as authenticated" must never come out without a verified token.
 - A regression test with `..%2f` in the path costs very little.
+- Authorisation filters belong at data output, not on individual endpoints.
 
 ### Timeline
 
@@ -42,7 +54,8 @@ The trigger was a perfectly sensible change in version 5.0.0: since then, the pr
 | 2026-11-24 | Credited as reporter in the advisory, CVE requested |
 | 2026-11-23 | Publication on 8 December agreed |
 | 2026-11-17 | OpenCloud asks for a little more time for a clean fix |
-| 2026-11-03 | Report sent to OpenCloud, receipt confirmed the same day |
+| 2026-11-03 | Proxy bypass reported to OpenCloud, receipt confirmed the same day |
+| late 2026-10 | Graph API issue reported to OpenCloud |
 
 ### Thanks
 
