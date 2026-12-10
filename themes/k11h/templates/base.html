@@ -57,6 +57,7 @@
 
       <footer class="foot">
         <p class="foot__line"><span class="foot__hash">#</span> © {{ COPYRIGHT_YEAR }} Karsten Brusch · Berlin</p>
+        <p class="foot__motto">Surprises are <span>for birthdays.</span></p>
         <ul class="foot__links">
           {%- for name, link in SOCIAL %}
           <li><a href="{{ link }}"{% if not link.startswith('/') %} rel="me noopener" target="_blank"{% endif %}>{{ name }}</a></li>

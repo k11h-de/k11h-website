@@ -202,3 +202,6 @@ tr:hover td { background: var(--bg-2); }
 .foot__links a::before { content: "→ "; color: var(--fg-faint); }
 .foot__links a:hover { color: var(--accent); }
 .foot__exit { color: var(--fg-faint); }
+.foot__motto { font-weight: 700; color: var(--fg); }
+.foot__motto::before { content: "$ cat /etc/motd → "; font-weight: 400; color: var(--fg-faint); }
+.foot__motto span { color: var(--accent-2); }
