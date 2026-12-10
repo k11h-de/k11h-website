@@ -205,5 +205,7 @@ th { background: var(--surface-2); font-weight: 600; color: var(--fg-2); }
 .foot { max-width: 48rem; margin-top: 3rem; font-size: .8rem; color: var(--fg-3); }
 .foot p { margin: 0; }
 .foot__hash, .foot__links, .foot__exit { display: none; }
+.foot__motto { font-family: var(--mono); font-weight: 700; margin-top: .35rem !important; color: var(--fg-2); }
+.foot__motto span { color: var(--orange); }
 .listing__cmd { display: none; }
 .badge:not([class*="badge--"]) { display: none; }
