@@ -52,6 +52,11 @@
   {#- skin.js picks sidebar|terminal and light|dark|auto from localStorage before first paint -#}
   <script src="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/js/skin.js" data-css="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/css/"></script>
   <script src="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/js/eggs.js" defer></script>
+  {%- if page is defined and page and page.slug == 'vita' %}
+  <link rel="stylesheet" href="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/css/hero.css">
+  <script src="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/js/hero.js" defer></script>
+  <noscript><style>.hero { display: none; }</style></noscript>
+  {%- endif %}
   <noscript>
   <link rel="stylesheet" href="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/css/skin-sidebar.css">
   <link rel="stylesheet" href="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/css/pygments-sidebar.css">

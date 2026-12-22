@@ -3,6 +3,9 @@
 {% block title %}{% if page.slug != 'vita' %}{{ page.title|striptags }} · {% endif %}{% endblock %}
 {% block content %}
 {%- set own_h1 = page.content.strip().startswith('<h1') %}
+{%- if page.slug == 'vita' %}
+<div class="hero"></div>
+{%- endif %}
 <article class="page page--{{ page.slug }}">
   {%- if page.translations %}
   <div class="page__tools">{{ lang_switch(page) }}</div>
