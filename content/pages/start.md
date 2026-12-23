@@ -10,9 +10,9 @@ Summary: Penetrationstests für Web-Anwendungen, Security-Workshops und Bug-Boun
 <section class="intro" markdown="1">
 ![Porträt Karsten Brusch]({static}/images/portrait-web.jpg){: .intro__photo width="531" height="520"}
 
-# Ich finde Schwachstellen in Web-Anwendungen, bevor es andere tun.
+# Ich finde Schwachstellen, bevor andere es tun.
 
-Penetrationstests, Workshops und Bug-Bounty-Konzepte für Behörden, Mittelstand und Agenturen. Ich bin Karsten Brusch, IT Security Engineer in Berlin, und kenne Anwendungen auch aus der Sicht der Teams, die sie bauen und betreiben.
+Penetrationstests, Workshops und Bug-Bounty-Konzepte für Behörden, Mittelstand und Agenturen. Ich bin Karsten Brusch, IT Security Engineer in Berlin, und kenne Web-Anwendungen auch aus der Sicht der Teams, die sie bauen und betreiben.
 {: .intro__text }
 
 [Leistungen & Preise]({filename}/pages/business.md){: .btn .btn--main } [Anfrage schreiben](mailto:mail@k11h.de?subject=Anfrage){: .btn }
