@@ -11,7 +11,7 @@
   "knowsAbout": ["Penetration Testing", "Web Application Security", "OWASP Top 10", "OWASP ASVS", "Bug Bounty", "Vulnerability Disclosure", "DevSecOps", "Cloud Security"],
   "sameAs": ["https://github.com/k11h-de", "https://de.linkedin.com/in/karsten-brusch-k11h", "https://hackerone.com/k11h", "https://app.intigriti.com/profile/karsten_berlin"]
 } -%}
-{%- if page is defined and page and page.slug == 'vita' %}
+{%- if page is defined and page and page.slug == 'start' %}
   <script type="application/ld+json">{{ {"@context": "https://schema.org", "@graph": [person, {"@type": "WebSite", "@id": SITEURL ~ "/#website", "url": SITEURL ~ "/", "name": SITENAME, "inLanguage": ["de", "en"], "publisher": {"@id": SITEURL ~ "/#person"}}]}|tojson }}</script>
 {%- elif page is defined and page and page.slug == 'business' %}
   {%- set en = page.lang == 'en' %}

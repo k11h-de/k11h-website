@@ -1,7 +1,7 @@
 /* k11h · skin terminal (opt-in via >_ button) — dark-first, monospace chrome */
 :root {
   --bg: #0b0f14; --bg-2: #111820; --bg-3: #17212b; --line: #22303c;
-  --fg: #d6dde4; --fg-dim: #8b98a5; --fg-faint: #5b6875;
+  --fg: #d6dde4; --fg-dim: #8b98a5; --fg-faint: #7f8c99;
   --accent: #3ddc84; --accent-2: #eaa258; --link: #7cc7da; --danger: #ff6b6b;
   --logo-ink: #e8ebef;
   color-scheme: dark;
@@ -12,16 +12,16 @@
 }
 :root[data-theme="light"] {
   --bg: #f7f7f2; --bg-2: #efefe8; --bg-3: #e6e6dd; --line: #d7d7cc;
-  --fg: #1d232a; --fg-dim: #56616c; --fg-faint: #8a939b;
-  --accent: #0f8a4a; --accent-2: #b4651d; --link: #1f6f86; --danger: #c22;
+  --fg: #1d232a; --fg-dim: #56616c; --fg-faint: #666f78;
+  --accent: #0c7a41; --accent-2: #a05714; --link: #1f6f86; --danger: #c22;
   --logo-ink: #2b2f36;
   color-scheme: light;
 }
 @media (prefers-color-scheme: light) {
   :root:not([data-theme="dark"]) {
     --bg: #f7f7f2; --bg-2: #efefe8; --bg-3: #e6e6dd; --line: #d7d7cc;
-    --fg: #1d232a; --fg-dim: #56616c; --fg-faint: #8a939b;
-    --accent: #0f8a4a; --accent-2: #b4651d; --link: #1f6f86; --danger: #c22;
+    --fg: #1d232a; --fg-dim: #56616c; --fg-faint: #666f78;
+    --accent: #0c7a41; --accent-2: #a05714; --link: #1f6f86; --danger: #c22;
     --logo-ink: #2b2f36;
     color-scheme: light;
   }
@@ -128,11 +128,11 @@ tr:hover td { background: var(--bg-2); }
 /* vita hero: portrait floats next to name + roles */
 .page--vita .portrait { float: right; margin: 0 0 1rem 1.5rem; width: clamp(120px, 30%, 200px); }
 .page--vita .portrait img { display: block; border-radius: var(--radius); border: 1px solid var(--line); filter: grayscale(1) contrast(1.05); }
-.page--vita .prose > h2:first-of-type { margin-top: .5rem; font-size: 2rem; }
-.page--vita .prose > h2:first-of-type::before { content: none; }
-.page--vita .prose > h4:first-of-type { color: var(--accent); margin: 0; font-size: 1rem; }
-.page--vita .prose > h5:first-of-type { margin: .3rem 0 0; font-weight: 400; }
-.page--vita .prose h1 { clear: both; }
+.page--vita .prose > h1 { margin-top: .5rem; font-size: 2rem; }
+.page--vita .prose > h1::before { content: none; }
+.page--vita .prose > .role { color: var(--accent); margin: 0; font-size: 1rem; }
+.page--vita .prose > .role-sub { margin: .3rem 0 0; font-weight: 400; }
+.page--vita .prose h2 { clear: both; }
 .portrait img { border-radius: var(--radius); }
 
 /* ---------- page tools / lang ---------- */
@@ -205,3 +205,22 @@ tr:hover td { background: var(--bg-2); }
 .foot__motto { font-weight: 700; color: var(--fg); }
 .foot__motto::before { content: "$ cat /etc/motd → "; font-weight: 400; color: var(--fg-faint); }
 .foot__motto span { color: var(--accent-2); }
+.foot__legal { display: flex; flex-wrap: wrap; gap: 0 1.2rem; }
+
+/* ---------- start page ---------- */
+.btn { display: inline-flex; align-items: center; min-height: 44px; padding: .3rem 1rem; border: 1px solid var(--accent); border-radius: var(--radius); font-family: var(--mono); font-size: .95rem; text-decoration: none; }
+.btn--main, .btn--main:hover { background: var(--accent); color: var(--bg); }
+.intro { display: flow-root; }
+.intro > p:first-child { float: right; width: 9rem; margin: 0 0 1rem 1.5rem; }
+.intro__photo { display: block; border: 1px solid var(--line); border-radius: var(--radius); filter: grayscale(1); }
+.intro h1 { margin-top: 0; }
+.intro__cta { display: flex; flex-wrap: wrap; gap: .7rem; }
+.intro__note { color: var(--fg-dim); font-size: .95rem; }
+.offer { padding: 1rem 0; border-top: 1px solid var(--line); }
+.offer h3 { margin: 0 0 .3rem; }
+.offer p { margin: 0 0 .3rem; }
+.proof { margin: 0 0 1.2em; padding: 1rem 1.2rem; border: 1px solid var(--line); border-left: 3px solid var(--danger); border-radius: var(--radius); }
+.proof p { margin: 0; }
+.proof__score { display: block; font-family: var(--mono); color: var(--danger); }
+.contact { margin-top: 3rem; border-top: 1px dashed var(--line); }
+@media (max-width: 40rem) { .intro > p:first-child { width: 5.5rem; margin-left: 1rem; } }

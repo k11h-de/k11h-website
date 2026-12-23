@@ -1,13 +1,13 @@
 Title: business
 slug: business
 lang: de
-menu_item: 2
+menu_item: 1
 Seo_title: Penetrationstest für Web-Anwendungen in Berlin | k11h SecOps
 Summary: Penetrationstests für Web-Anwendungen nach OWASP, Security-Workshops für Entwicklung und Betrieb sowie Konzeption von Bug-Bounty- und VDP-Programmen. Berlin und remote.
 
 # k11h SecOps Services
 
-> **Aufträge ab Januar 2027.** Anfragen nehme ich schon jetzt gern entgegen.
+> **Aufträge ab Januar 2027.** Anfragen nehme ich schon jetzt gern entgegen: [mail@k11h.de](mailto:mail@k11h.de?subject=Anfrage)
 
 Ich analysiere die Sicherheit von Web-Anwendungen, schule Entwicklungs- und Betriebsteams und konzipiere Bug-Bounty- und Vulnerability-Disclosure-Programme. Alle Leistungen erbringe ich persönlich und eigenverantwortlich.
 
@@ -15,7 +15,7 @@ Die Leistungen richten sich an Behörden und öffentliche Auftraggeber, an mitte
 
 ## Leistungen
 
-### Penetrationstest für Web-Anwendungen
+### Penetrationstest für Web-Anwendungen {: #pentest }
 
 Analyse einer Web-Anwendung aus Sicht eines Angreifers, Bewertung der Befunde und Empfehlungen zur Behebung. Grundlage sind OWASP Top 10 und OWASP ASVS.
 
@@ -29,7 +29,7 @@ Analyse einer Web-Anwendung aus Sicht eines Angreifers, Bewertung der Befunde un
 **L** · umfangreiche Anwendungen · **nach Scoping**<br>
 **Nachtest** nach Behebung: 0,5 Tage · 600 €
 
-### Workshops und Schulungen
+### Workshops und Schulungen {: #workshop }
 
 Praxisnahe Workshops zu Web-App-Security für Entwicklung, Betrieb und Security-Teams. Grundlage sind reale Schwachstellen aus Bug-Bounty-Meldungen, mit Live-Demos.
 
@@ -40,7 +40,7 @@ Praxisnahe Workshops zu Web-App-Security für Entwicklung, Betrieb und Security-
 
 **Umfang:** 1 Tag inkl. Vorbereitung · **ab 1.800 €**
 
-### Konzeption von Bug-Bounty- und VDP-Programmen
+### Konzeption von Bug-Bounty- und VDP-Programmen {: #bug-bounty }
 
 Konzeption eines Bug-Bounty-Programms oder einer Vulnerability Disclosure Policy, aus Sicht der Organisation, die Meldungen empfängt.
 
@@ -67,6 +67,7 @@ Ein Test ist eine Stichprobe im vereinbarten Zeitraum und keine Garantie, dass k
 
 ## Nachweise
 
+* Security Advisory zu einer kritischen Lücke in [OpenCloud]({filename}/security/opencloud-advisory.md) (CVSS 9.1), Dezember 2026
 * Workshop [Web App Security & Bug Bounty Lessons Learned]({filename}/security/conference.md), SLAC 2026
 * [GitLab Certified Security Associate]({static}/static/2026.07.GitLab-Certified-Security-Associate.pdf){:target="_blank"} (2026)
 * [IBM and ISC2 Cybersecurity Specialist]({static}/static/2025.09.IBM-CyberSecurity-Specialist.pdf){:target="_blank"} (2025)
