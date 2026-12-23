@@ -8,9 +8,9 @@ Summary: Web application penetration tests, security workshops and bug bounty de
 <section class="intro" markdown="1">
 ![Portrait Karsten Brusch]({static}/images/portrait-web.jpg){: .intro__photo width="531" height="520"}
 
-# I find vulnerabilities in web applications before others do.
+# I find vulnerabilities before others do.
 
-Penetration tests, workshops and bug bounty design for public authorities, mid-sized companies and agencies. I am Karsten Brusch, an IT security engineer in Berlin, and I also know applications from the perspective of the teams who build and run them.
+Penetration tests, workshops and bug bounty design for public authorities, mid-sized companies and agencies. I am Karsten Brusch, an IT security engineer in Berlin, and I also know web applications from the perspective of the teams who build and run them.
 {: .intro__text }
 
 [Services & prices]({filename}/pages/business-en.md){: .btn .btn--main } [Send an enquiry](mailto:mail@k11h.de?subject=Enquiry){: .btn }
