@@ -7,6 +7,8 @@
   <meta name="author" content="Karsten Brusch">
   {%- if obj and obj.summary %}
   <meta name="description" content="{{ obj.summary|striptags|truncate(160, end='…')|e }}">
+  {%- elif output_file is defined and output_file.startswith('blog/') %}
+  <meta name="description" content="Artikel von Karsten Brusch zu Web-App-Security, Bug Bounty, Security Advisories und eigenen Tools.">
   {%- elif SITESUBTITLE %}
   <meta name="description" content="{{ SITESUBTITLE }}">
   {%- endif %}
@@ -48,14 +50,12 @@
   {%- if SITELOGO %}
   <link rel="icon" href="{{ SITEURL }}{{ SITELOGO }}" type="image/svg+xml">
   {%- endif %}
-  <link rel="apple-touch-icon" href="{{ SITEURL }}/images/apple-touch-icon.png">
+  <link rel="apple-touch-icon" href="{{ SITEURL }}/apple-touch-icon.png">
   {#- skin.js picks sidebar|terminal and light|dark|auto from localStorage before first paint -#}
   <script src="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/js/skin.js" data-css="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/css/"></script>
   <script src="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/js/eggs.js" defer></script>
-  {%- if page is defined and page and page.slug == 'vita' %}
-  <link rel="stylesheet" href="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/css/hero.css">
-  <script src="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/js/hero.js" defer></script>
-  <noscript><style>.hero { display: none; }</style></noscript>
+  {%- if page is defined and page and page.slug == 'start' %}
+  <script src="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/js/intro.js" defer></script>
   {%- endif %}
   <noscript>
   <link rel="stylesheet" href="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/css/skin-sidebar.css">

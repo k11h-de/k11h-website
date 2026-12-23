@@ -1,20 +1,21 @@
 Title: vita
 slug: vita
 lang: de
-menu_item: 1
-url:
-save_as: index.html
+menu_item: 2
 Summary: Karsten Brusch, IT Security Engineer in Berlin: Penetrationstests für Web-Anwendungen, Security-Workshops und Bug-Bounty-Programme, mit rund 20 Jahren Erfahrung in Betrieb, DevOps und Cloud.
-Seo_title: Karsten Brusch · IT-Security und Pentests in Berlin | k11h SecOps
+Seo_title: Vita: Karsten Brusch, IT Security Engineer in Berlin | k11h SecOps
 
 <p class='portrait' markdown="1">![Porträt Karsten Brusch]({static}/images/portrait-web.jpg){: width="531" height="520"}</p>
 
-## Karsten Brusch
+# Karsten Brusch
 
-#### IT Security Engineer · Web-App-Security · DevOps & Cloud
-##### Sicherheitsforscher in Berlin
+IT Security Engineer · Web-App-Security · DevOps & Cloud
+{: .role }
 
-# profil
+Sicherheitsforscher in Berlin
+{: .role-sub }
+
+## profil
 
 Ich bin IT Security Engineer mit rund 20 Jahren Erfahrung in Betrieb, DevOps und Cloud-Architektur. Ich kenne Anwendungen also nicht nur von außen, sondern auch aus der Sicht der Teams, die sie bauen und betreiben.
 
@@ -29,7 +30,7 @@ Schwerpunkte:
 
 Nebenberuflich biete ich das als [k11h SecOps Services](/business.html) an.
 
-# werdegang
+## werdegang
 
 <samp>
 werdegang
@@ -52,7 +53,7 @@ werdegang
               Berufsakademie / HWR Berlin, bei der IBM Deutschland GmbH
 </samp>
 
-# security
+## security
 
 Ich teste nur mit Autorisierung: auf Bug-Bounty-Plattformen, in Programmen mit Safe Harbor oder im Auftrag. Schwachstellen, die ich finde, melde ich kostenlos und ohne Bedingung. Wie ich dabei vorgehe, steht unter [Responsible Disclosure]({filename}/pages/disclosure.md).
 
@@ -60,11 +61,15 @@ Profile: [Intigriti](https://app.intigriti.com/profile/karsten_berlin){:target="
 
 Betroffene Organisationen nenne ich nur, wenn sie selbst öffentlich danken.
 
+### advisories
+
+* Security Advisory [OpenCloud, kritisch (CVSS 9.1)]({filename}/security/opencloud-advisory.md), Dezember 2026
+
 ### vorträge
 
 * Workshop [Web App Security & Bug Bounty Lessons Learned]({filename}/security/conference.md), SLAC 2026
 
-# skills
+## skills
 
 | <samp>bereich</samp> | <samp>schwerpunkte</samp> |
 | :--- | :--- |
@@ -73,7 +78,7 @@ Betroffene Organisationen nenne ich nur, wenn sie selbst öffentlich danken.
 | Automatisierung | [Ansible](https://github.com/k11h-de/zabbix-http-ansible){:target="_blank"}, Terraform, GitOps mit Flux, [Python](https://github.com/k11h-de/jinja2-templating){:target="_blank"}, Bash |
 | CI/CD & Betrieb | GitLab CI, Jenkins, Zabbix, Artifactory, MongoDB |
 
-# zertifikate & schulungen
+## zertifikate & schulungen
 
 <samp>
 zertifikate

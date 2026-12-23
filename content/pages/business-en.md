@@ -1,13 +1,13 @@
 Title: business
 slug: business
 lang: en
-menu_item: 2
+menu_item: 1
 Seo_title: Web application penetration testing in Berlin | k11h SecOps
 Summary: Web application penetration testing based on OWASP, security workshops for development and operations, and design of bug bounty and VDP programmes. Berlin and remote.
 
 # k11h SecOps Services
 
-> **Engagements from January 2027.** Enquiries are welcome now.
+> **Engagements from January 2027.** Enquiries are welcome now: [mail@k11h.de](mailto:mail@k11h.de?subject=Enquiry)
 
 I analyse the security of web applications, train development and operations teams, and design bug bounty and vulnerability disclosure programmes. I deliver all services personally and on my own responsibility.
 
@@ -15,7 +15,7 @@ My services are aimed at public authorities, mid-sized companies running their o
 
 ## Services
 
-### Web application penetration testing
+### Web application penetration testing {: #pentest }
 
 Analysis of a web application from an attacker's point of view, assessment of the findings and recommendations for remediation, based on the OWASP Top 10 and OWASP ASVS.
 
@@ -29,7 +29,7 @@ Analysis of a web application from an attacker's point of view, assessment of th
 **L** · large applications · **after scoping**<br>
 **Retest** after remediation: 0.5 days · €600
 
-### Workshops and trainings
+### Workshops and trainings {: #workshop }
 
 Hands-on web app security workshops for development, operations and security teams, built on real vulnerabilities from bug bounty reports and including live demos.
 
@@ -40,7 +40,7 @@ Hands-on web app security workshops for development, operations and security tea
 
 **Scope:** 1 day incl. preparation · **from €1,800**
 
-### Bug bounty and VDP programme design
+### Bug bounty and VDP programme design {: #bug-bounty }
 
 Design of a bug bounty programme or a vulnerability disclosure policy, from the perspective of the organisation receiving the reports.
 
@@ -67,6 +67,7 @@ A test is a sample within the agreed time frame and no guarantee that no further
 
 ## Credentials
 
+* security advisory on a critical vulnerability in [OpenCloud]({filename}/security/opencloud-advisory-en.md) (CVSS 9.1), December 2026
 * Workshop [Web App Security & Bug Bounty Lessons Learned]({filename}/security/conference.md), SLAC 2026
 * [GitLab Certified Security Associate]({static}/static/2026.07.GitLab-Certified-Security-Associate.pdf){:target="_blank"} (2026)
 * [IBM and ISC2 Cybersecurity Specialist]({static}/static/2025.09.IBM-CyberSecurity-Specialist.pdf){:target="_blank"} (2025)
