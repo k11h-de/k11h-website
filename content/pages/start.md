@@ -18,7 +18,7 @@ Penetrationstests, Workshops und Bug-Bounty-Konzepte für Behörden, Mittelstand
 [Leistungen & Preise]({filename}/pages/business.md){: .btn .btn--main } [Anfrage schreiben](mailto:mail@k11h.de?subject=Anfrage){: .btn }
 {: .intro__cta }
 
-Aufträge ab Januar 2027, Anfragen gern schon jetzt an [mail@k11h.de](mailto:mail@k11h.de).
+Anfragen gern per E-Mail an [mail@k11h.de](mailto:mail@k11h.de).
 {: .intro__note }
 </section>
 

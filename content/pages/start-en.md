@@ -16,7 +16,7 @@ Penetration tests, workshops and bug bounty design for public authorities, mid-s
 [Services & prices]({filename}/pages/business-en.md){: .btn .btn--main } [Send an enquiry](mailto:mail@k11h.de?subject=Enquiry){: .btn }
 {: .intro__cta }
 
-Engagements from January 2027, enquiries are welcome now at [mail@k11h.de](mailto:mail@k11h.de).
+Enquiries are welcome by email at [mail@k11h.de](mailto:mail@k11h.de).
 {: .intro__note }
 </section>
 

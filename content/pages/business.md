@@ -7,7 +7,7 @@ Summary: Penetrationstests für Web-Anwendungen nach OWASP, Security-Workshops, 
 
 # k11h SecOps Services
 
-> **Aufträge ab Januar 2027.** Anfragen nehme ich schon jetzt gern entgegen: [mail@k11h.de](mailto:mail@k11h.de?subject=Anfrage)
+> Anfragen nehme ich gern per E-Mail entgegen: [mail@k11h.de](mailto:mail@k11h.de?subject=Anfrage)
 
 Ich analysiere die Sicherheit von Web-Anwendungen, schule Entwicklungs- und Betriebsteams und konzipiere Bug-Bounty- und Vulnerability-Disclosure-Programme. Alle Leistungen erbringe ich persönlich und eigenverantwortlich.
 

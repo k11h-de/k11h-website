@@ -119,6 +119,7 @@ ul, ol { padding-left: 1.25em; }
 li::marker { color: var(--teal); }
 hr { border: 0; border-top: 1px solid var(--line); margin: 2.5rem 0; }
 blockquote { margin: 1.5em 0; padding: .8rem 1.1rem; background: var(--surface-2); border-radius: 10px; color: var(--fg-2); }
+blockquote > :last-child { margin-bottom: 0; }
 
 code, samp, pre { font-family: var(--mono); font-size: .875em; }
 :not(pre) > code { background: var(--surface-2); padding: .12em .4em; border-radius: 6px; }
@@ -241,6 +242,10 @@ th { background: var(--surface-2); font-weight: 600; color: var(--fg-2); }
 .contact { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--line); }
 .contact h2 { margin-top: 0; }
 .contact p:last-child { margin: 0; }
+@media (min-width: 56.01rem) and (max-width: 64rem) { /* sidebar visible, narrow text column */
+  .intro > p:first-child { width: 8rem; margin-left: 1.5rem; }
+  .prose .intro h1 { font-size: 1.9rem; }
+}
 @media (max-width: 44rem) {
   .offers { grid-template-columns: 1fr; }
   .intro > p:first-child { width: clamp(4rem, 20vw, 5.5rem); margin: 0 0 .4rem .7rem; }
