@@ -37,7 +37,7 @@ Enquiries are welcome by email at [mail@k11h.de](mailto:mail@k11h.de).
 <div class="offer" markdown="1">
 ### [Workshop]({filename}/pages/workshop-en.md)
 
-Web app security for development and operations, with live demos and real vulnerabilities.
+Web app security with live demos.
 </div>
 </div>
 <div class="stop stop--2" markdown="1">
@@ -45,7 +45,7 @@ Web app security for development and operations, with live demos and real vulner
 <div class="offer" markdown="1">
 ### [Penetration test]({filename}/pages/pentest-en.md)
 
-Your web application from an attacker's point of view, tested against OWASP. You get a report with concrete recommendations.
+Your web application from an attacker's point of view.
 </div>
 </div>
 <div class="stop stop--3" markdown="1">
@@ -53,7 +53,7 @@ Your web application from an attacker's point of view, tested against OWASP. You
 <div class="offer" markdown="1">
 ### [Bug bounty & VDP]({filename}/pages/bug-bounty-en.md)
 
-A reporting channel for vulnerabilities that works: rules, rewards, triage. NIS2 already obliges many companies to handle and disclose vulnerabilities.
+A reporting channel that works. Also helps with NIS2.
 </div>
 </div>
 </div>

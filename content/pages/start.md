@@ -39,7 +39,7 @@ Anfragen gern per E-Mail an [mail@k11h.de](mailto:mail@k11h.de).
 <div class="offer" markdown="1">
 ### [Workshop]({filename}/pages/workshop.md)
 
-Web-App-Security für Entwicklung und Betrieb, mit Live-Demos und realen Schwachstellen.
+Web-App-Security mit Live-Demos.
 </div>
 </div>
 <div class="stop stop--2" markdown="1">
@@ -47,7 +47,7 @@ Web-App-Security für Entwicklung und Betrieb, mit Live-Demos und realen Schwach
 <div class="offer" markdown="1">
 ### [Penetrations&shy;test]({filename}/pages/pentest.md)
 
-Ihre Web-Anwendung aus Sicht eines Angreifers, geprüft nach OWASP. Sie bekommen einen Bericht mit konkreten Empfehlungen.
+Ihre Web-Anwendung aus Sicht eines Angreifers.
 </div>
 </div>
 <div class="stop stop--3" markdown="1">
@@ -55,7 +55,7 @@ Ihre Web-Anwendung aus Sicht eines Angreifers, geprüft nach OWASP. Sie bekommen
 <div class="offer" markdown="1">
 ### [Bug Bounty & VDP]({filename}/pages/bug-bounty.md)
 
-Ein Meldeweg für Sicherheitslücken, der funktioniert: Regeln, Belohnungen, Triage. NIS-2 verpflichtet viele Unternehmen ohnehin zu Management und Offenlegung von Schwachstellen.
+Ein Meldeweg, der funktioniert. Hilft auch bei NIS-2.
 </div>
 </div>
 </div>
