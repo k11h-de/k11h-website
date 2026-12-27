@@ -3,7 +3,7 @@ slug: business
 lang: de
 menu_item: 1
 Seo_title: Penetrationstest für Web-Anwendungen in Berlin | k11h SecOps
-Summary: Penetrationstests für Web-Anwendungen nach OWASP, Security-Workshops für Entwicklung und Betrieb sowie Konzeption von Bug-Bounty- und VDP-Programmen. Berlin und remote.
+Summary: Penetrationstests für Web-Anwendungen nach OWASP, Security-Workshops, Bug-Bounty- und VDP-Programme, auch für NIS-2. Berlin und remote.
 
 # k11h SecOps Services
 
@@ -48,6 +48,8 @@ Konzeption eines Bug-Bounty-Programms oder einer Vulnerability Disclosure Policy
 * `security.txt` und ein verlässlicher Meldeweg
 * Triage-Prozess, Bewertung nach CVSS und Kommunikation mit Researchern
 * Bewertung: Plattform oder Eigenbetrieb
+
+**NIS-2 und Cyber Resilience Act:** Seit Dezember 2025 müssen wichtige und besonders wichtige Einrichtungen Maßnahmen ergreifen, „einschließlich Management und Offenlegung von Schwachstellen“ ([§ 30 Abs. 2 Nr. 5 BSIG](https://www.gesetze-im-internet.de/bsig_2025/__30.html){:target="_blank"}). Ein VDP nennt das Gesetz nicht beim Namen, es ist aber ein naheliegender Weg, die Offenlegung zu regeln. Ausdrücklich wird der [Cyber Resilience Act](https://eur-lex.europa.eu/eli/reg/2024/2847/oj){:target="_blank"}: Ab dem 11. Dezember 2027 brauchen Hersteller von Software und vernetzten Geräten eine Strategie für die koordinierte Offenlegung von Schwachstellen. Ob Ihr Unternehmen betroffen ist, klären Sie bitte rechtlich. Ich übernehme das Konzept für Meldeweg und Prozess.
 
 **Umfang:** 3 Tage · **ab 3.600 €**
 

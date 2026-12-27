@@ -5,7 +5,7 @@ menu_item: 0
 url:
 save_as: index.html
 Seo_title: Pentests für Web-Anwendungen in Berlin | k11h SecOps, Karsten Brusch
-Summary: Penetrationstests für Web-Anwendungen, Security-Workshops und Bug-Bounty-Konzepte für Behörden, Mittelstand und Agenturen. Karsten Brusch, Berlin und remote.
+Summary: Penetrationstests für Web-Anwendungen, Workshops, Bug Bounty und VDP, auch für NIS-2. Für Behörden, Mittelstand und Agenturen, Berlin und remote.
 
 <section class="intro" markdown="1">
 ![Porträt Karsten Brusch]({static}/images/portrait-web.jpg){: .intro__photo width="531" height="520"}
@@ -44,7 +44,7 @@ Web-App-Security für Entwicklung und Betrieb, mit Live-Demos und realen Schwach
 <div class="offer" markdown="1">
 ### [Bug Bounty & VDP]({filename}/pages/business.md#bug-bounty)
 
-Ein Meldeweg für Sicherheitslücken, der funktioniert: Regeln, Belohnungen, Triage.
+Ein Meldeweg für Sicherheitslücken, der funktioniert: Regeln, Belohnungen, Triage. NIS-2 verpflichtet viele Unternehmen ohnehin zu Management und Offenlegung von Schwachstellen.
 
 3 Tage · **ab 3.600 €**
 {: .offer__price }
