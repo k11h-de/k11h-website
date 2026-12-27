@@ -57,7 +57,7 @@ All prices are final. As a small business under section 19 of the German VAT Act
 
 ## Approach and use of AI
 
-I combine manual testing with AI-assisted tools of the kind attackers now use as well. I reproduce and assess every finding myself. I only process client data with providers that have signed a data processing agreement, or, on request, exclusively with locally run models.
+I combine manual testing with AI-assisted tools of the kind attackers now use as well. I reproduce and assess every finding myself. I only process client data with providers that have signed a data processing agreement. On request, I work entirely without AI.
 
 A test is a sample within the agreed time frame and no guarantee that no further vulnerabilities exist.
 
