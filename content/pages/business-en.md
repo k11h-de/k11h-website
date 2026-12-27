@@ -1,4 +1,4 @@
-Title: business
+Title: services
 slug: business
 lang: en
 menu_item: 1
@@ -67,7 +67,7 @@ A test is a sample within the agreed time frame and no guarantee that no further
 * I do not accept engagements from the publishing and education sectors.
 * Testing only takes place with written authorisation and an agreed scope.
 
-## Credentials
+## Track record
 
 * security advisory on a critical vulnerability in [OpenCloud]({filename}/security/opencloud-advisory-en.md) (CVSS 9.1), December 2026
 * Workshop [Web App Security & Bug Bounty Lessons Learned]({filename}/security/conference.md), SLAC 2026

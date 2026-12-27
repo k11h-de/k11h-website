@@ -49,7 +49,7 @@ A reporting channel for vulnerabilities that works: rules, rewards, triage. NIS2
 </div>
 </div>
 
-## Credentials
+## Track record
 
 <div class="proof" markdown="1">
 **CVSS 9.1**{: .proof__score }
