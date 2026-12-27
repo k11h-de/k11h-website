@@ -60,7 +60,7 @@ Ein Test ist eine Stichprobe im vereinbarten Zeitraum und keine Garantie, dass k
 
 ## Erfolge
 
-* Security Advisory zu einer kritischen Lücke in [OpenCloud]({filename}/security/opencloud-advisory.md) (CVSS 9.1), Dezember 2026
+* Security Advisory zu einer kritischen Lücke in [OpenCloud]({filename}/security/opencloud-advisory.md) (CVE-2026-150156, CVSS 9.1), Dezember 2026
 * Workshop [Web App Security & Bug Bounty Lessons Learned]({filename}/security/conference.md), SLAC 2026
 * [GitLab Certified Security Associate]({static}/static/2026.07.GitLab-Certified-Security-Associate.pdf){:target="_blank"} (2026)
 * [IBM and ISC2 Cybersecurity Specialist]({static}/static/2025.09.IBM-CyberSecurity-Specialist.pdf){:target="_blank"} (2025)

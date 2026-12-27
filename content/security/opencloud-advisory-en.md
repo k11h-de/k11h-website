@@ -7,8 +7,8 @@ Summary: Two vulnerabilities in OpenCloud, one of them critical: anyone could re
 
 On 8 December 2026 OpenCloud published two security advisories for vulnerabilities I reported. They are my first own advisories:
 
-- [GHSA-wj8x-m9gv-8fw9](https://github.com/opencloud-eu/opencloud/security/advisories/GHSA-wj8x-m9gv-8fw9){:target="_blank"}: unauthenticated access to calendars and contacts, **critical (CVSS 3.1 9.1)**. A CVE number has been requested.
-- [GHSA-wrv2-rmfx-j2jv](https://github.com/opencloud-eu/opencloud/security/advisories/GHSA-wrv2-rmfx-j2jv){:target="_blank"}: user data via the Graph API, **moderate (CVSS 3.1 4.3)**, more on that below.
+- [GHSA-wj8x-m9gv-8fw9](https://github.com/opencloud-eu/opencloud/security/advisories/GHSA-wj8x-m9gv-8fw9){:target="_blank"} (CVE-2026-150156): unauthenticated access to calendars and contacts, **critical (CVSS 3.1 9.1)**.
+- [GHSA-wrv2-rmfx-j2jv](https://github.com/opencloud-eu/opencloud/security/advisories/GHSA-wrv2-rmfx-j2jv){:target="_blank"} (CVE-2026-150157): user data via the Graph API, **moderate (CVSS 3.1 4.3)**, more on that below.
 
 Most of this article is about the critical one.
 

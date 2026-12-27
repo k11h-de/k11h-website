@@ -7,8 +7,8 @@ Summary: Zwei Lücken in OpenCloud, eine davon kritisch: Ohne Anmeldung ließen 
 
 Am 8. Dezember 2026 hat OpenCloud zwei Security Advisories zu Lücken veröffentlicht, die ich gemeldet habe. Es sind meine ersten eigenen Advisories:
 
-- [GHSA-wj8x-m9gv-8fw9](https://github.com/opencloud-eu/opencloud/security/advisories/GHSA-wj8x-m9gv-8fw9){:target="_blank"}: unauthentisierter Zugriff auf Kalender und Kontakte, **kritisch (CVSS 3.1 9.1)**. Eine CVE-Nummer ist beantragt.
-- [GHSA-wrv2-rmfx-j2jv](https://github.com/opencloud-eu/opencloud/security/advisories/GHSA-wrv2-rmfx-j2jv){:target="_blank"}: Nutzerdaten über die Graph-API, **mittel (CVSS 3.1 4.3)**, mehr dazu weiter unten.
+- [GHSA-wj8x-m9gv-8fw9](https://github.com/opencloud-eu/opencloud/security/advisories/GHSA-wj8x-m9gv-8fw9){:target="_blank"} (CVE-2026-150156): unauthentisierter Zugriff auf Kalender und Kontakte, **kritisch (CVSS 3.1 9.1)**.
+- [GHSA-wrv2-rmfx-j2jv](https://github.com/opencloud-eu/opencloud/security/advisories/GHSA-wrv2-rmfx-j2jv){:target="_blank"} (CVE-2026-150157): Nutzerdaten über die Graph-API, **mittel (CVSS 3.1 4.3)**, mehr dazu weiter unten.
 
 Der Großteil dieses Artikels dreht sich um die kritische Lücke.
 

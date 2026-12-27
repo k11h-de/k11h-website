@@ -63,7 +63,7 @@ I only name affected organisations if they thank researchers publicly themselves
 
 ### advisories
 
-* Security advisory [OpenCloud, critical (CVSS 9.1)]({filename}/security/opencloud-advisory-en.md), December 2026
+* Security advisory [OpenCloud, critical (CVSS 9.1, CVE-2026-150156)]({filename}/security/opencloud-advisory-en.md), December 2026
 
 ### talks
 
