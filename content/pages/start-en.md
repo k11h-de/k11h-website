@@ -3,7 +3,7 @@ slug: start
 lang: en
 menu_item: 0
 Seo_title: Web application pentesting in Berlin | k11h SecOps, Karsten Brusch
-Summary: Web application penetration tests, security workshops and bug bounty design for public authorities, mid-sized companies and agencies. Karsten Brusch, Berlin and remote.
+Summary: Web application penetration tests, workshops, bug bounty and VDP, also for NIS2. For public authorities, companies and agencies, Berlin and remote.
 
 <section class="intro" markdown="1">
 ![Portrait Karsten Brusch]({static}/images/portrait-web.jpg){: .intro__photo width="531" height="520"}
@@ -42,7 +42,7 @@ Web app security for development and operations, with live demos and real vulner
 <div class="offer" markdown="1">
 ### [Bug bounty & VDP]({filename}/pages/business-en.md#bug-bounty)
 
-A reporting channel for vulnerabilities that works: rules, rewards, triage.
+A reporting channel for vulnerabilities that works: rules, rewards, triage. NIS2 already obliges many companies to handle and disclose vulnerabilities.
 
 3 days · **from €3,600**
 {: .offer__price }
