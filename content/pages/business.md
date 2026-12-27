@@ -1,4 +1,4 @@
-Title: business
+Title: services
 slug: business
 lang: de
 menu_item: 1
@@ -57,7 +57,7 @@ Alle Preise sind Endpreise. Als Kleinunternehmer berechne ich gemäß § 19 UStG
 
 ## Arbeitsweise und KI-Einsatz
 
-Ich kombiniere manuelle Prüfung mit KI-gestützten Werkzeugen, wie sie inzwischen auch Angreifer einsetzen. Jedes Finding reproduziere und bewerte ich selbst. Kundendaten verarbeite ich nur bei Anbietern, mit denen ein Vertrag zur Auftragsverarbeitung besteht, oder auf Wunsch ausschließlich mit lokal betriebenen Modellen.
+Ich kombiniere manuelle Prüfung mit KI-gestützten Werkzeugen, wie sie inzwischen auch Angreifer einsetzen. Jedes Finding reproduziere und bewerte ich selbst. Kundendaten verarbeite ich nur bei Anbietern, mit denen ein Vertrag zur Auftragsverarbeitung besteht. Wie ich KI einsetze, stimmen wir vorab ab. Auf Wunsch steuere ich alle Anfragen an Ihre Anwendung selbst und nutze KI nur für die Auswertung pseudonymisierter Daten.
 
 Ein Test ist eine Stichprobe im vereinbarten Zeitraum und keine Garantie, dass keine weiteren Schwachstellen bestehen.
 
@@ -67,7 +67,7 @@ Ein Test ist eine Stichprobe im vereinbarten Zeitraum und keine Garantie, dass k
 * Aufträge aus der Verlags- und Bildungsbranche nehme ich nicht an.
 * Tests finden nur mit schriftlicher Freigabe und festgelegtem Scope statt.
 
-## Nachweise
+## Erfolge
 
 * Security Advisory zu einer kritischen Lücke in [OpenCloud]({filename}/security/opencloud-advisory.md) (CVSS 9.1), Dezember 2026
 * Workshop [Web App Security & Bug Bounty Lessons Learned]({filename}/security/conference.md), SLAC 2026

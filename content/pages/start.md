@@ -60,7 +60,7 @@ Ein Meldeweg für Sicherheitslücken, der funktioniert: Regeln, Belohnungen, Tri
 </div>
 </div>
 
-## Nachweise
+## Erfolge
 
 <div class="proof" markdown="1">
 **CVSS 9.1**{: .proof__score }

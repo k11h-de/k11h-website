@@ -1,4 +1,4 @@
-Title: business
+Title: services
 slug: business
 lang: en
 menu_item: 1
@@ -57,7 +57,7 @@ All prices are final. As a small business under section 19 of the German VAT Act
 
 ## Approach and use of AI
 
-I combine manual testing with AI-assisted tools of the kind attackers now use as well. I reproduce and assess every finding myself. I only process client data with providers that have signed a data processing agreement, or, on request, exclusively with locally run models.
+I combine manual testing with AI-assisted tools of the kind attackers now use as well. I reproduce and assess every finding myself. I only process client data with providers that have signed a data processing agreement. We agree in advance how I use AI. On request, I control all requests to your application myself and use AI only to analyse pseudonymised data.
 
 A test is a sample within the agreed time frame and no guarantee that no further vulnerabilities exist.
 
@@ -67,7 +67,7 @@ A test is a sample within the agreed time frame and no guarantee that no further
 * I do not accept engagements from the publishing and education sectors.
 * Testing only takes place with written authorisation and an agreed scope.
 
-## Credentials
+## Track record
 
 * security advisory on a critical vulnerability in [OpenCloud]({filename}/security/opencloud-advisory-en.md) (CVSS 9.1), December 2026
 * Workshop [Web App Security & Bug Bounty Lessons Learned]({filename}/security/conference.md), SLAC 2026
