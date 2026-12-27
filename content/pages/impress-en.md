@@ -2,6 +2,7 @@ Title: Legal notice
 slug: impress
 lang: en
 menu_item: 8
+Summary: Legal notice of k11h SecOps, Karsten Brusch, Berlin.
 
 # Legal notice
 
@@ -15,7 +16,7 @@ Germany
 
 ## Contact
 
-Phone: +49 30 50341959<br>
+Phone: +49 1515 6915191<br>
 Email: [mail@k11h.de](mailto:mail@k11h.de)
 
 <!--
