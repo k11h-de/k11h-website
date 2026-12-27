@@ -17,7 +17,7 @@ Ich suche in meiner Freizeit nach Schwachstellen in Web-Anwendungen und melde si
 <li class="num num--t"><strong>Erlaubnis</strong> Ich teste nur mit Autorisierung: auf Plattformen, in Programmen mit Safe Harbor oder im Auftrag.</li>
 <li class="num num--o"><strong>Nachweis</strong> Ich greife nur so weit zu wie nötig und lösche Daten, auf die ich dabei stoße.</li>
 <li class="num num--r"><strong>Meldung</strong> Vertraulich an den Betreiber, bei öffentlichen Stellen auf Wunsch über das zuständige CERT.</li>
-<li class="num num--g"><strong>Veröffentlichung</strong> Erst wenn die Lücke geschlossen ist, und nur in Absprache.</li>
+<li class="num num--g"><strong>Veröffent&shy;lichung</strong> Erst wenn die Lücke geschlossen ist, und nur in Absprache.</li>
 </ol>
 </div>
 

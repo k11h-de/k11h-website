@@ -17,11 +17,11 @@ security researcher in Berlin
 
 <div class="stairs">
 <ol class="stairs__steps">
-<li class="stair stair--1"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 14v-2a8 8 0 0 1 16 0v2M4 14h3v5H5.500A1.500 1.500 0 0 1 4 17.500zM20 14h-3v5h1.500a1.500 1.500 0 0 0 1.500-1.500z"/></svg><span class="stair__bar"></span><strong>Support</strong> <span>from 2006</span></li>
-<li class="stair stair--2"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="4" width="16" height="6.500" rx="1.500"/><rect x="4" y="13.500" width="16" height="6.500" rx="1.500"/><path d="M8 7.200h.01M8 16.800h.01"/></svg><span class="stair__bar"></span><strong>Ops</strong> <span>from 2012</span></li>
-<li class="stair stair--3"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 8.500c-5 0-5 7 0 7 3.500 0 4.500-7 8-7 5 0 5 7 0 7-3.500 0-4.500-7-8-7z"/></svg><span class="stair__bar"></span><strong>DevOps</strong> <span>from 2019</span></li>
-<li class="stair stair--4"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.500 18.500a4 4 0 0 1-.5-8 5.500 5.500 0 0 1 10.500 1.200 3.500 3.500 0 0 1-.5 6.800z"/></svg><span class="stair__bar"></span><strong>Cloud</strong> <span>from 2023</span></li>
-<li class="stair stair--5"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.500l7 2.500v5.500c0 4.500-3 7.500-7 9-4-1.500-7-4.500-7-9V6zM9 12l2.200 2.200L15.200 10"/></svg><span class="stair__bar"></span><strong>Security</strong> <span>since 2025</span></li>
+<li class="stair stair--1"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 14v-2a8 8 0 0 1 16 0v2M4 14h3v5H5.500A1.500 1.500 0 0 1 4 17.500zM20 14h-3v5h1.500a1.500 1.500 0 0 0 1.500-1.500z"/></svg><span class="stair__bar"></span><strong>Support</strong> <span>2006</span></li>
+<li class="stair stair--2"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="4" width="16" height="6.500" rx="1.500"/><rect x="4" y="13.500" width="16" height="6.500" rx="1.500"/><path d="M8 7.200h.01M8 16.800h.01"/></svg><span class="stair__bar"></span><strong>Ops</strong> <span>2012</span></li>
+<li class="stair stair--3"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 8.500c-5 0-5 7 0 7 3.500 0 4.500-7 8-7 5 0 5 7 0 7-3.500 0-4.500-7-8-7z"/></svg><span class="stair__bar"></span><strong>DevOps</strong> <span>2019</span></li>
+<li class="stair stair--4"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.500 18.500a4 4 0 0 1-.5-8 5.500 5.500 0 0 1 10.500 1.200 3.500 3.500 0 0 1-.5 6.800z"/></svg><span class="stair__bar"></span><strong>Cloud</strong> <span>2023</span></li>
+<li class="stair stair--5"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.500l7 2.500v5.500c0 4.500-3 7.500-7 9-4-1.500-7-4.500-7-9V6zM9 12l2.200 2.200L15.200 10"/></svg><span class="stair__bar"></span><strong>Security</strong> <span>2025</span></li>
 </ol>
 <p class="stairs__extra"><strong>Since 2021</strong> finding and reporting vulnerabilities in my free time</p>
 </div>
