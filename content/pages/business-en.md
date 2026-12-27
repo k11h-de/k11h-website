@@ -52,10 +52,9 @@ A test is a sample within the agreed time frame and no guarantee that no further
 
 ## Terms {: #terms }
 
-<div class="tiles">
-<div class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="5.500" width="16" height="14.500" rx="2"/><path d="M4 10h16M8.500 3v4M15.500 3v4"/></svg><h3>Four weeks of lead time</h3><p>I work on this part-time and take on few engagements at a time.</p></div>
+<div class="tiles tiles--2">
+<div class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="5.500" width="16" height="14.500" rx="2"/><path d="M4 10h16M8.500 3v4M15.500 3v4"/></svg><h3>Four weeks of lead time</h3><p>I work on this part-time and deliberately take on only a few engagements at a time. That gives me the time to work thoroughly on your project.</p></div>
 <div class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 14.500l2 2 4-4"/></svg><h3>Only with authorisation</h3><p>Testing only takes place with written authorisation and an agreed scope.</p></div>
-<div class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.500"/><path d="M6 6l12 12"/></svg><h3>Excluded sectors</h3><p>I do not accept engagements from the publishing and education sectors.</p></div>
 </div>
 
 ## Track record

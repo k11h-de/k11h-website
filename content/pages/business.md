@@ -52,10 +52,9 @@ Ein Test ist eine Stichprobe im vereinbarten Zeitraum und keine Garantie, dass k
 
 ## Rahmenbedingungen {: #rahmen }
 
-<div class="tiles">
-<div class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="5.500" width="16" height="14.500" rx="2"/><path d="M4 10h16M8.500 3v4M15.500 3v4"/></svg><h3>Vier Wochen Vorlauf</h3><p>Ich arbeite nebenberuflich und nehme wenige Aufträge parallel an.</p></div>
+<div class="tiles tiles--2">
+<div class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="5.500" width="16" height="14.500" rx="2"/><path d="M4 10h16M8.500 3v4M15.500 3v4"/></svg><h3>Vier Wochen Vorlauf</h3><p>Ich arbeite nebenberuflich und nehme bewusst nur wenige Aufträge gleichzeitig an. So habe ich Zeit für Ihr Projekt und arbeite gründlich.</p></div>
 <div class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 14.500l2 2 4-4"/></svg><h3>Nur mit Freigabe</h3><p>Tests finden nur mit schriftlicher Freigabe und festgelegtem Scope statt.</p></div>
-<div class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.500"/><path d="M6 6l12 12"/></svg><h3>Ausgenommene Branchen</h3><p>Aufträge aus der Verlags- und Bildungsbranche nehme ich nicht an.</p></div>
 </div>
 
 ## Erfolge
