@@ -57,7 +57,7 @@ Alle Preise sind Endpreise. Als Kleinunternehmer berechne ich gemäß § 19 UStG
 
 ## Arbeitsweise und KI-Einsatz
 
-Ich kombiniere manuelle Prüfung mit KI-gestützten Werkzeugen, wie sie inzwischen auch Angreifer einsetzen. Jedes Finding reproduziere und bewerte ich selbst. Kundendaten verarbeite ich nur bei Anbietern, mit denen ein Vertrag zur Auftragsverarbeitung besteht, oder auf Wunsch ausschließlich mit lokal betriebenen Modellen.
+Ich kombiniere manuelle Prüfung mit KI-gestützten Werkzeugen, wie sie inzwischen auch Angreifer einsetzen. Jedes Finding reproduziere und bewerte ich selbst. Kundendaten verarbeite ich nur bei Anbietern, mit denen ein Vertrag zur Auftragsverarbeitung besteht. Wie ich KI einsetze, stimmen wir vorab ab. Auf Wunsch steuere ich alle Anfragen an Ihre Anwendung selbst und nutze KI nur für die Auswertung pseudonymisierter Daten.
 
 Ein Test ist eine Stichprobe im vereinbarten Zeitraum und keine Garantie, dass keine weiteren Schwachstellen bestehen.
 
