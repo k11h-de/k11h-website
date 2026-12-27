@@ -10,12 +10,17 @@ Summary: Web app security workshop with live demos and real vulnerabilities for 
 
 Hands-on web app security workshops for development, operations and security teams, built on real vulnerabilities from bug bounty reports and including live demos.
 
-## Contents
+## Four building blocks
 
-* common vulnerabilities such as SQL injection, XSS, path traversal and broken access control
-* the external researcher's perspective: what they find and what internal teams miss
-* defence at code, server and browser level
-* on site in Berlin or remote, up to 12 participants
+<div class="tiles tiles--2">
+<div class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 8.500c3 0 4.500 2 4.500 5s-1.500 6-4.500 6-4.500-3-4.500-6 1.500-5 4.500-5zM9 8.500a3 3 0 0 1 6 0M7.500 12H4M16.500 12H20M7.500 15.500L5 18M16.500 15.500L19 18M12 11v8"/></svg><h3>Understand attacks</h3><p>SQL injection, XSS, path traversal and remote code execution, explained with real cases.</p></div>
+<div class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.500l7 2.500v5.500c0 4.500-3 7.500-7 9-4-1.500-7-4.500-7-9V6zM9 12l2.200 2.200L15.200 10"/></svg><h3>Protect applications</h3><p>Secure code, same-origin policy, CORS, Content Security Policy and tools for code and container scans.</p></div>
+<div class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="7"/><path d="M12 2.500v5M12 16.500v5M2.500 12h5M16.500 12h5"/></svg><h3>Think like an attacker</h3><p>Finding attack surface, fuzzing and nuclei: what outsiders see and internal teams miss.</p></div>
+<div class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16v11H11l-4.500 4v-4H4zM8.500 10.500l2.200 2.200 4.300-4.200"/></svg><h3>Bug bounty in practice</h3><p>Assess reports, talk to researchers and fix root causes for good.</p></div>
+</div>
+
+Exercises use a deliberately vulnerable training application, not your systems. Basic knowledge of HTTP and Linux is enough. The workshop takes place on site in Berlin or remotely, with up to 12 participants. We agree on the focus in advance.
+{: .after }
 
 ## Defence on three levels
 
@@ -24,9 +29,20 @@ Hands-on web app security workshops for development, operations and security tea
 <ol class="nums">
 <li class="num num--t"><strong>Browser</strong> Limit XSS, for example with a Content Security Policy.</li>
 <li class="num num--o"><strong>Server</strong> Stop path traversal, for example with tight file permissions.</li>
-<li class="num num--r"><strong>Code</strong> Fix SQL injection and broken access control at the cause.</li>
+<li class="num num--r"><strong>Code</strong> Prevent SQL injection, for example with prepared statements.</li>
 </ol>
 </div>
+
+## What your team takes away
+
+<ul class="checks">
+<li>spot common vulnerabilities in your own code and fix them at the cause</li>
+<li>treat user input as untrusted throughout, also behind the frontend</li>
+<li>understand a Content Security Policy and introduce it in report-only mode first</li>
+<li>check your own systems with tools that researchers use as well</li>
+</ul>
+
+I gave this workshop at SLAC 2026. [Recap with slides]({filename}/security/conference-en.md)
 
 ## Price
 

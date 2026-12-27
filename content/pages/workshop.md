@@ -10,12 +10,17 @@ Summary: Workshop zu Web-App-Security mit Live-Demos und realen Schwachstellen, 
 
 Praxisnahe Workshops zu Web-App-Security für Entwicklung, Betrieb und Security-Teams. Grundlage sind reale Schwachstellen aus Bug-Bounty-Meldungen, mit Live-Demos.
 
-## Inhalte
+## Vier Bausteine
 
-* typische Schwachstellen wie SQL Injection, XSS, Path Traversal und fehlerhafte Zugriffskontrolle
-* die Perspektive externer Researcher: was sie finden und was interne Teams übersehen
-* Abwehr auf Code-, Server- und Browserebene
-* vor Ort in Berlin oder remote, bis 12 Teilnehmende
+<div class="tiles tiles--2">
+<div class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 8.500c3 0 4.500 2 4.500 5s-1.500 6-4.500 6-4.500-3-4.500-6 1.500-5 4.500-5zM9 8.500a3 3 0 0 1 6 0M7.500 12H4M16.500 12H20M7.500 15.500L5 18M16.500 15.500L19 18M12 11v8"/></svg><h3>Angriffe verstehen</h3><p>SQL Injection, XSS, Path Traversal und Remote Code Execution, erklärt an echten Fällen.</p></div>
+<div class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.500l7 2.500v5.500c0 4.500-3 7.500-7 9-4-1.500-7-4.500-7-9V6zM9 12l2.200 2.200L15.200 10"/></svg><h3>Anwendungen schützen</h3><p>Sicherer Code, Same-Origin-Policy, CORS, Content Security Policy und Werkzeuge für Code- und Container-Scans.</p></div>
+<div class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="7"/><path d="M12 2.500v5M12 16.500v5M2.500 12h5M16.500 12h5"/></svg><h3>Wie Angreifer denken</h3><p>Angriffsflächen finden, Fuzzing und nuclei: was Externe sehen und interne Teams übersehen.</p></div>
+<div class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16v11H11l-4.500 4v-4H4zM8.500 10.500l2.200 2.200 4.300-4.200"/></svg><h3>Bug Bounty in der Praxis</h3><p>Meldungen einordnen, mit Researchern sprechen und Ursachen dauerhaft beheben.</p></div>
+</div>
+
+Geübt wird an einer absichtlich verwundbaren Übungsanwendung, nicht an Ihren Systemen. Grundkenntnisse in HTTP und Linux genügen. Der Workshop findet vor Ort in Berlin oder remote statt, mit bis zu 12 Teilnehmenden. Schwerpunkte stimmen wir vorher ab.
+{: .after }
 
 ## Abwehr auf drei Ebenen
 
@@ -24,9 +29,20 @@ Praxisnahe Workshops zu Web-App-Security für Entwicklung, Betrieb und Security-
 <ol class="nums">
 <li class="num num--t"><strong>Browser</strong> XSS begrenzen, zum Beispiel mit einer Content Security Policy.</li>
 <li class="num num--o"><strong>Server</strong> Path Traversal stoppen, zum Beispiel mit engen Dateirechten.</li>
-<li class="num num--r"><strong>Code</strong> SQL Injection und fehlerhafte Zugriffskontrolle an der Ursache beheben.</li>
+<li class="num num--r"><strong>Code</strong> SQL Injection verhindern, zum Beispiel mit Prepared Statements.</li>
 </ol>
 </div>
+
+## Das nimmt Ihr Team mit
+
+<ul class="checks">
+<li>typische Schwachstellen im eigenen Code erkennen und an der Ursache beheben</li>
+<li>Nutzereingaben konsequent als unsicher behandeln, auch hinter dem Frontend</li>
+<li>eine Content Security Policy verstehen und zuerst im Testmodus einführen</li>
+<li>eigene Systeme mit Werkzeugen prüfen, die auch Researcher einsetzen</li>
+</ul>
+
+Den Workshop habe ich auf der SLAC 2026 gehalten. [Zum Rückblick mit Folien]({filename}/security/conference.md)
 
 ## Preis
 
