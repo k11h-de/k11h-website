@@ -323,6 +323,7 @@ th { background: var(--surface-2); font-weight: 600; color: var(--fg-2); }
 }
 .offers--path .stop { scroll-margin-top: 1rem; }
 .offers--path + p { margin-top: 1.5rem; }
+.offers--path .offer > p:last-child { margin-bottom: 0; }
 .offer__price strong { white-space: nowrap; }
 @media (min-width: 56.01rem) and (max-width: 64rem) { .offer { padding: 1rem .9rem; } .offer h3 { font-size: 1rem; } }
 
