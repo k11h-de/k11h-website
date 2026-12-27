@@ -1,4 +1,4 @@
-Title: business
+Title: services
 slug: business
 lang: de
 menu_item: 1
@@ -67,7 +67,7 @@ Ein Test ist eine Stichprobe im vereinbarten Zeitraum und keine Garantie, dass k
 * Aufträge aus der Verlags- und Bildungsbranche nehme ich nicht an.
 * Tests finden nur mit schriftlicher Freigabe und festgelegtem Scope statt.
 
-## Nachweise
+## Erfolge
 
 * Security Advisory zu einer kritischen Lücke in [OpenCloud]({filename}/security/opencloud-advisory.md) (CVSS 9.1), Dezember 2026
 * Workshop [Web App Security & Bug Bounty Lessons Learned]({filename}/security/conference.md), SLAC 2026
