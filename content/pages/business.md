@@ -15,45 +15,34 @@ Die Leistungen richten sich an Behörden und öffentliche Auftraggeber, an mitte
 
 ## Leistungen
 
-### Penetrationstest für Web-Anwendungen {: #pentest }
+<div class="offers offers--path" markdown="1">
+<div class="stop stop--1" id="workshop" markdown="1">
+<div class="stop__head"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 7 4 12l5 5M15 7l5 5-5 5"/></svg><span>Entwickeln</span></div>
+<div class="offer" markdown="1">
+### [Workshop]({filename}/pages/workshop.md)
 
-Analyse einer Web-Anwendung aus Sicht eines Angreifers, Bewertung der Befunde und Empfehlungen zur Behebung. Grundlage sind OWASP Top 10 und OWASP ASVS.
+Web-App-Security für Entwicklung und Betrieb, mit Live-Demos und realen Schwachstellen.
+</div>
+</div>
+<div class="stop stop--2" id="pentest" markdown="1">
+<div class="stop__head"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span>Prüfen</span></div>
+<div class="offer" markdown="1">
+### [Penetrations&shy;test]({filename}/pages/pentest.md)
 
-* Scoping-Termin, schriftliche Testfreigabe, Testzeitraum nach Absprache
-* manuelle Prüfung, unterstützt durch Tools wie Burp Suite, ffuf und nuclei
-* Bericht mit nachvollziehbaren Befunden, CVSS-Bewertung und konkreten Empfehlungen
-* Abschlussbesprechung mit Entwicklung und Betrieb
+Ihre Web-Anwendung aus Sicht eines Angreifers, geprüft nach OWASP. Sie bekommen einen Bericht mit konkreten Empfehlungen.
+</div>
+</div>
+<div class="stop stop--3" id="bug-bounty" markdown="1">
+<div class="stop__head"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 13v6h16v-6M4 13h4l1.5 2.5h5L16 13h4M12 4v7M9 8.5l3 3 3-3"/></svg><span>Betreiben</span></div>
+<div class="offer" markdown="1">
+### [Bug Bounty & VDP]({filename}/pages/bug-bounty.md)
 
-**S** · eine Anwendung, bis 2 Rollen · 3 Tage · **3.600 €**<br>
-**M** · mehrere Rollen, Mandanten oder API · 5 Tage · **6.000 €**<br>
-**L** · umfangreiche Anwendungen · **nach Scoping**<br>
-**Nachtest** nach Behebung: 0,5 Tage · 600 €
+Ein Meldeweg für Sicherheitslücken, der funktioniert: Regeln, Belohnungen, Triage. NIS-2 verpflichtet viele Unternehmen ohnehin zu Management und Offenlegung von Schwachstellen.
+</div>
+</div>
+</div>
 
-### Workshops und Schulungen {: #workshop }
-
-Praxisnahe Workshops zu Web-App-Security für Entwicklung, Betrieb und Security-Teams. Grundlage sind reale Schwachstellen aus Bug-Bounty-Meldungen, mit Live-Demos.
-
-* typische Schwachstellen wie SQL Injection, XSS, Path Traversal und fehlerhafte Zugriffskontrolle
-* die Perspektive externer Researcher: was sie finden und was interne Teams übersehen
-* Abwehr auf Code-, Server- und Browserebene
-* vor Ort in Berlin oder remote, bis 12 Teilnehmende
-
-**Umfang:** 1 Tag inkl. Vorbereitung · **ab 1.800 €**
-
-### Konzeption von Bug-Bounty- und VDP-Programmen {: #bug-bounty }
-
-Konzeption eines Bug-Bounty-Programms oder einer Vulnerability Disclosure Policy, aus Sicht der Organisation, die Meldungen empfängt.
-
-* Scope, Regeln und Belohnungsmodell
-* `security.txt` und ein verlässlicher Meldeweg
-* Triage-Prozess, Bewertung nach CVSS und Kommunikation mit Researchern
-* Bewertung: Plattform oder Eigenbetrieb
-
-**NIS-2 und Cyber Resilience Act:** Seit Dezember 2025 müssen wichtige und besonders wichtige Einrichtungen Maßnahmen ergreifen, „einschließlich Management und Offenlegung von Schwachstellen“ ([§ 30 Abs. 2 Nr. 5 BSIG](https://www.gesetze-im-internet.de/bsig_2025/__30.html){:target="_blank"}). Ein VDP nennt das Gesetz nicht beim Namen, es ist aber ein naheliegender Weg, die Offenlegung zu regeln. Ausdrücklich wird der [Cyber Resilience Act](https://eur-lex.europa.eu/eli/reg/2024/2847/oj){:target="_blank"}: Ab dem 11. Dezember 2027 brauchen Hersteller von Software und vernetzten Geräten eine Strategie für die koordinierte Offenlegung von Schwachstellen. Ob Ihr Unternehmen betroffen ist, klären Sie bitte rechtlich. Ich übernehme das Konzept für Meldeweg und Prozess.
-
-**Umfang:** 3 Tage · **ab 3.600 €**
-
-Alle Preise sind Endpreise. Als Kleinunternehmer berechne ich gemäß § 19 UStG keine Umsatzsteuer. Die Angebote richten sich an Unternehmen und öffentliche Auftraggeber.
+Preise stehen auf der Seite der jeweiligen Leistung. Alle Preise sind Endpreise. Als Kleinunternehmer berechne ich gemäß § 19 UStG keine Umsatzsteuer. Die Angebote richten sich an Unternehmen und öffentliche Auftraggeber.
 
 ## Arbeitsweise und KI-Einsatz
 
@@ -61,11 +50,13 @@ Ich kombiniere manuelle Prüfung mit KI-gestützten Werkzeugen, wie sie inzwisch
 
 Ein Test ist eine Stichprobe im vereinbarten Zeitraum und keine Garantie, dass keine weiteren Schwachstellen bestehen.
 
-## Rahmenbedingungen
+## Rahmenbedingungen {: #rahmen }
 
-* Ich arbeite nebenberuflich und nehme wenige Aufträge parallel an. Planen Sie etwa vier Wochen Vorlauf ein.
-* Aufträge aus der Verlags- und Bildungsbranche nehme ich nicht an.
-* Tests finden nur mit schriftlicher Freigabe und festgelegtem Scope statt.
+<div class="tiles">
+<div class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="5.500" width="16" height="14.500" rx="2"/><path d="M4 10h16M8.500 3v4M15.500 3v4"/></svg><h3>Vier Wochen Vorlauf</h3><p>Ich arbeite nebenberuflich und nehme wenige Aufträge parallel an.</p></div>
+<div class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 14.500l2 2 4-4"/></svg><h3>Nur mit Freigabe</h3><p>Tests finden nur mit schriftlicher Freigabe und festgelegtem Scope statt.</p></div>
+<div class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.500"/><path d="M6 6l12 12"/></svg><h3>Ausgenommene Branchen</h3><p>Aufträge aus der Verlags- und Bildungsbranche nehme ich nicht an.</p></div>
+</div>
 
 ## Erfolge
 

@@ -19,14 +19,30 @@
             <span class="side__title">{{ SITETITLE }}</span>
             {%- if SITESUBTITLE %}<span class="side__sub">{{ SITESUBTITLE }}</span>{% endif %}
           </span>
-          <span class="prompt" aria-hidden="true"><span class="prompt__user">karsten</span><span class="prompt__at">@</span><span class="prompt__host">k11h</span><span class="prompt__path">:~/{{ active if active != 'start' else '' }}</span><span class="prompt__sign">$</span><span class="cursor"></span></span>
+          <span class="prompt" aria-hidden="true"><span class="prompt__user">karsten</span><span class="prompt__at">@</span><span class="prompt__host">k11h</span><span class="prompt__path">:~/{{ {'start': '', 'vita': 'about'}.get(active, active) }}</span><span class="prompt__sign">$</span><span class="cursor"></span></span>
         </a>
         <nav class="side__nav" aria-label="main">
           {#- pages with menu_item 1-4, then LINKS (blog); start (0) is the logo link, legal pages (>= 5) are in the footer -#}
-          {%- for p in pages if 0 < (p.menu_item|default(99)|int) < 5 %}
+          {%- for p in pages if 0 < (p.menu_item|default(99)|int) < 5 and not p.parent %}
             {%- set tr = p.translations|selectattr('lang', 'equalto', cur_lang)|list %}
             {%- set target = tr[0] if tr and p.lang != cur_lang else p %}
+            {%- set subs = pages|selectattr('parent', 'defined')|selectattr('parent', 'equalto', p.slug)|list %}
+            {%- if subs %}
+          {%- set open = active == p.slug or active in subs|map(attribute='slug')|list %}
+          <div class="side__group">
+            <a href="{{ SITEURL }}/{{ target.url }}"{% if active == p.slug %} aria-current="page"{% endif %}>{{ p.title|lower }}</a>
+            <button type="button" class="side__toggle" aria-expanded="{{ 'true' if open else 'false' }}" aria-controls="menu-{{ p.slug }}" aria-label="{{ 'Show services' if cur_lang == 'en' else 'Leistungen anzeigen' }}">{{ ui('chevron') }}</button>
+            <div class="side__menu" id="menu-{{ p.slug }}">
+              {%- for q in subs %}
+                {%- set qt = q.translations|selectattr('lang', 'equalto', cur_lang)|list %}
+                {%- set sub = qt[0] if qt and q.lang != cur_lang else q %}
+              <a href="{{ SITEURL }}/{{ sub.url }}"{% if active == q.slug %} aria-current="page"{% endif %}>{{ sub.title|lower|e }}</a>
+              {%- endfor %}
+            </div>
+          </div>
+            {%- else %}
           <a href="{{ SITEURL }}/{{ target.url }}"{% if active == p.slug %} aria-current="page"{% endif %}>{{ p.title|lower }}</a>
+            {%- endif %}
           {%- endfor %}
           {%- for name, link in LINKS %}
           <a href="{{ link }}"{% if active == name %} aria-current="page"{% endif %}>{{ name }}</a>

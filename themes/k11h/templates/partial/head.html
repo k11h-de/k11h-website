@@ -54,6 +54,10 @@
   {#- skin.js picks sidebar|terminal and light|dark|auto from localStorage before first paint -#}
   <script src="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/js/skin.js" data-css="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/css/"></script>
   <script src="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/js/eggs.js" defer></script>
+  {%- if page is defined and page and page.slug == 'business' %}
+  {#- old deep links such as business.html#pentest lead to the page of that service; without JS they reach its card -#}
+  <script>(function (m) { if (m) location.replace(m[1] + '{{ '-en' if page.lang == 'en' else '' }}.html'); })(/^#(pentest|workshop|bug-bounty)$/.exec(location.hash));</script>
+  {%- endif %}
   {%- if page is defined and page and page.slug == 'start' %}
   <script src="{{ SITEURL }}/{{ THEME_STATIC_DIR }}/js/intro.js" defer></script>
   {%- endif %}

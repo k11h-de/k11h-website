@@ -50,4 +50,4 @@ Betroffen sind Versionen bis 9.2.0, behoben in 9.3.0, 9.1.2, 7.2.7 und 4.0.11. D
 
 Danke an das OpenCloud-Team für die schnelle Antwort, die offene Kommunikation und die faire Bewertung. So macht Responsible Disclosure Spaß.
 
-Wenn Sie wissen möchten, ob Ihre eigene Web-Anwendung ähnliche Schwachstellen hat: Genau das prüfe ich in meiner [Web-App-Analyse](/business.html). Wie ich Schwachstellen melde, steht auf meiner [Disclosure-Seite](/disclosure.html).
+Wenn Sie wissen möchten, ob Ihre eigene Web-Anwendung ähnliche Schwachstellen hat: Genau das prüfe ich in meiner [Web-App-Analyse](/pentest.html). Wie ich Schwachstellen melde, steht auf meiner [Disclosure-Seite](/disclosure.html).

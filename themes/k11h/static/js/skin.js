@@ -15,6 +15,7 @@
   var skin = SKINS.indexOf(get('k11h-skin')) > 0 ? get('k11h-skin') : 'sidebar';
   var theme = THEMES.indexOf(get('k11h-theme')) > 0 ? get('k11h-theme') : 'auto';
   d.setAttribute('data-skin', skin);
+  d.setAttribute('data-js', ''); // submenus are open without JS
   if (theme !== 'auto') d.setAttribute('data-theme', theme);
 
   document.write(
@@ -36,6 +37,11 @@
   }
 
   document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('.side__toggle').forEach(function (b) {
+      b.addEventListener('click', function () {
+        b.setAttribute('aria-expanded', b.getAttribute('aria-expanded') === 'true' ? 'false' : 'true');
+      });
+    });
     var tools = document.querySelector('.side__tools');
     if (!tools) return;
     var tb = tools.querySelector('[data-action=theme]');

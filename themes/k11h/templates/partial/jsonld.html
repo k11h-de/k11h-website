@@ -29,12 +29,14 @@
     "areaServed": [{"@type": "City", "name": "Berlin"}, {"@type": "Country", "name": "Germany" if en else "Deutschland"}],
     "knowsLanguage": ["de", "en"],
     "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Services" if en else "Leistungen", "itemListElement": [
-      {"@type": "Offer", "price": "3600", "priceCurrency": "EUR", "itemOffered": {"@type": "Service", "name": "Web application penetration test" if en else "Penetrationstest für Web-Anwendungen"}},
-      {"@type": "Offer", "price": "1800", "priceCurrency": "EUR", "itemOffered": {"@type": "Service", "name": "Web application security workshop" if en else "Workshop Web-App-Security"}},
-      {"@type": "Offer", "price": "3600", "priceCurrency": "EUR", "itemOffered": {"@type": "Service", "name": "Bug bounty and vulnerability disclosure programme design" if en else "Konzeption von Bug-Bounty- und VDP-Programmen"}}
+      {"@type": "Offer", "price": "3600", "priceCurrency": "EUR", "itemOffered": {"@type": "Service", "url": SITEURL ~ "/pentest" ~ ("-en" if en else "") ~ ".html", "name": "Web application penetration test" if en else "Penetrationstest für Web-Anwendungen"}},
+      {"@type": "Offer", "price": "1800", "priceCurrency": "EUR", "itemOffered": {"@type": "Service", "url": SITEURL ~ "/workshop" ~ ("-en" if en else "") ~ ".html", "name": "Web application security workshop" if en else "Workshop Web-App-Security"}},
+      {"@type": "Offer", "price": "3600", "priceCurrency": "EUR", "itemOffered": {"@type": "Service", "url": SITEURL ~ "/bug-bounty" ~ ("-en" if en else "") ~ ".html", "name": "Bug bounty and vulnerability disclosure programme design" if en else "Konzeption von Bug-Bounty- und VDP-Programmen"}}
     ]}
   } %}
   <script type="application/ld+json">{{ {"@context": "https://schema.org", "@graph": [svc, person]}|tojson }}</script>
+{%- elif page is defined and page and page.parent == 'business' %}
+  <script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "Service", "name": page.title|striptags, "description": page.summary|striptags, "url": SITEURL ~ "/" ~ page.url, "areaServed": "DE", "provider": {"@type": "ProfessionalService", "@id": SITEURL ~ "/business.html#service", "name": "k11h SecOps Services", "url": SITEURL ~ "/business.html"}}|tojson }}</script>
 {%- elif article is defined and article %}
   <script type="application/ld+json">{{ {"@context": "https://schema.org", "@type": "BlogPosting", "headline": article.title|striptags, "datePublished": article.date.isoformat(), "dateModified": (article.modified or article.date).isoformat(), "inLanguage": article.lang, "url": SITEURL ~ "/" ~ article.url, "image": SITEURL ~ "/images/og-k11h.jpg", "author": {"@type": "Person", "name": "Karsten Brusch", "url": SITEURL ~ "/"}}|tojson }}</script>
 {%- endif %}

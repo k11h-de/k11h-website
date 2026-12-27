@@ -1,0 +1,10 @@
+{#- the line build / test / run as navigation on the service pages -#}
+{%- set icons = {'workshop': '<path d="M9 7 4 12l5 5M15 7l5 5-5 5"/>', 'pentest': '<circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/>', 'bug-bounty': '<path d="M4 13v6h16v-6M4 13h4l1.5 2.5h5L16 13h4M12 4v7M9 8.5l3 3 3-3"/>'} -%}
+{%- set stage = {'de': {'workshop': 'Entwickeln', 'pentest': 'Prüfen', 'bug-bounty': 'Betreiben'}, 'en': {'workshop': 'Build', 'pentest': 'Test', 'bug-bounty': 'Run'}} -%}
+<nav class="stations" aria-label="{{ 'Services' if page.lang == 'en' else 'Leistungen' }}">
+  {%- for q in pages|selectattr('parent', 'defined')|selectattr('parent', 'equalto', page.parent) %}
+  {%- set qt = q.translations|selectattr('lang', 'equalto', page.lang)|list %}
+  {%- set t = qt[0] if qt and q.lang != page.lang else q %}
+  <a class="stop stop--{{ loop.index }}" href="{{ SITEURL }}/{{ t.url }}"{% if q.slug == page.slug %} aria-current="page"{% endif %}><span class="stop__head"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">{{ icons[q.slug] }}</svg><span>{{ stage[page.lang][q.slug] }}<small>{{ t.title|e }}</small></span></span></a>
+  {%- endfor %}
+</nav>

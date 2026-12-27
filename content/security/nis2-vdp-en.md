@@ -34,9 +34,9 @@ For two groups it becomes more binding:
 
 ### How I can help
 
-- **[VDP concept]({filename}/pages/business-en.md#bug-bounty):** rules, reporting channel and triage process
-- **[Penetration test]({filename}/pages/business-en.md#pentest):** find, rate and document vulnerabilities
-- **[Workshop]({filename}/pages/business-en.md#workshop):** web app security for development and operations
+- **[VDP concept]({filename}/pages/bug-bounty-en.md):** rules, reporting channel and triage process
+- **[Penetration test]({filename}/pages/pentest-en.md):** find, rate and document vulnerabilities
+- **[Workshop]({filename}/pages/workshop-en.md):** web app security for development and operations
 
 This does not complete NIS2 for you, but it gets the part about vulnerabilities well prepared. Write to me: [mail@k11h.de](mailto:mail@k11h.de?subject=VDP%20and%20NIS2).
 
