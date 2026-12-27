@@ -10,6 +10,9 @@
   {%- if page.slug not in ['start', 'vita'] and not own_h1 %}
   <h1 class="page__title">{{ page.title }}</h1>
   {%- endif %}
+  {%- if page.parent %}
+  {% include "partial/stations.html" %}
+  {%- endif %}
   <div class="prose">
     {{ page.content }}
   </div>

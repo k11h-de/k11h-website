@@ -60,4 +60,4 @@ Kommt ein `404` oder eine HTML-Seite zurück, fehlt die Datei. Einen Generator u
 
 Eine security.txt ist in fünf Minuten angelegt und kostet nichts. Sie ersetzt keinen Prozess, aber sie sorgt dafür, dass die erste Meldung dort ankommt, wo sie hingehört, und nicht im Spam oder beim Vertrieb. Ehrlich gesagt: Bis heute hatte k11h.de selbst keine. Jetzt schon.
 
-Sie möchten nicht nur die Datei, sondern einen ganzen Meldeprozess mit Richtlinie und Abläufen? Das gehört zu meinen [Leistungen]({filename}/pages/business.md).
+Sie möchten nicht nur die Datei, sondern einen ganzen Meldeprozess mit Richtlinie und Abläufen? Das gehört zu meinen [Leistungen]({filename}/pages/bug-bounty.md).

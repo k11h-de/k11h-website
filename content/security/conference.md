@@ -25,4 +25,4 @@ Am 13. Mai 2026 habe ich auf der [SLAC](https://www.heinlein-support.de/slac){:t
 
 Die Folien gibt es als PDF bei Heinlein Support: [Web App Security und Bug Bounty – Lessons Learned](https://www.heinlein-support.de/sites/default/files/media/documents/2026-05/SLAC2026_Web_App_Security_und_Bug_Bounty_Lessons_Learned_Karsten_Brusch%20.pdf){:target="_blank"}.
 
-Den Workshop biete ich auch als Inhouse-Schulung für Ihr Team an, angepasst an Ihre Anwendungen: [Angebote](/business.html).
+Den Workshop biete ich auch als Inhouse-Schulung für Ihr Team an, angepasst an Ihre Anwendungen: [Angebote](/workshop.html).

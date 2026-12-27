@@ -28,7 +28,7 @@ Anfragen gern per E-Mail an [mail@k11h.de](mailto:mail@k11h.de).
 <div class="stop stop--1" markdown="1">
 <div class="stop__head"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 7 4 12l5 5M15 7l5 5-5 5"/></svg><span>Entwickeln</span></div>
 <div class="offer" markdown="1">
-### [Workshop]({filename}/pages/business.md#workshop)
+### [Workshop]({filename}/pages/workshop.md)
 
 Web-App-Security für Entwicklung und Betrieb, mit Live-Demos und realen Schwachstellen.
 
@@ -39,7 +39,7 @@ Web-App-Security für Entwicklung und Betrieb, mit Live-Demos und realen Schwach
 <div class="stop stop--2" markdown="1">
 <div class="stop__head"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg><span>Prüfen</span></div>
 <div class="offer" markdown="1">
-### [Penetrationstest]({filename}/pages/business.md#pentest)
+### [Penetrations&shy;test]({filename}/pages/pentest.md)
 
 Ihre Web-Anwendung aus Sicht eines Angreifers, geprüft nach OWASP. Sie bekommen einen Bericht mit konkreten Empfehlungen.
 
@@ -50,7 +50,7 @@ Ihre Web-Anwendung aus Sicht eines Angreifers, geprüft nach OWASP. Sie bekommen
 <div class="stop stop--3" markdown="1">
 <div class="stop__head"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 13v6h16v-6M4 13h4l1.5 2.5h5L16 13h4M12 4v7M9 8.5l3 3 3-3"/></svg><span>Betreiben</span></div>
 <div class="offer" markdown="1">
-### [Bug Bounty & VDP]({filename}/pages/business.md#bug-bounty)
+### [Bug Bounty & VDP]({filename}/pages/bug-bounty.md)
 
 Ein Meldeweg für Sicherheitslücken, der funktioniert: Regeln, Belohnungen, Triage. NIS-2 verpflichtet viele Unternehmen ohnehin zu Management und Offenlegung von Schwachstellen.
 

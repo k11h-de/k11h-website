@@ -60,4 +60,4 @@ If you get a `404` or an HTML page, the file is missing. A generator and validat
 
 A security.txt takes five minutes to create and costs nothing. It does not replace a process, but it makes sure the first report ends up where it belongs and not in spam or with sales. To be honest: until today, k11h.de did not have one either. Now it does.
 
-Want more than the file, a whole reporting process with policy and workflows? That is part of my [services]({filename}/pages/business-en.md).
+Want more than the file, a whole reporting process with policy and workflows? That is part of my [services]({filename}/pages/bug-bounty-en.md).

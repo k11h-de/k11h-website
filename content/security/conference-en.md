@@ -25,4 +25,4 @@ On 13 May 2026 I gave a workshop on web application security and bug bounty at [
 
 The slides (in German) are available as a PDF from Heinlein Support: [Web App Security und Bug Bounty – Lessons Learned](https://www.heinlein-support.de/sites/default/files/media/documents/2026-05/SLAC2026_Web_App_Security_und_Bug_Bounty_Lessons_Learned_Karsten_Brusch%20.pdf){:target="_blank"}.
 
-I also offer the workshop as in-house training for your team, tailored to your applications: [services](/business-en.html).
+I also offer the workshop as in-house training for your team, tailored to your applications: [services](/workshop-en.html).

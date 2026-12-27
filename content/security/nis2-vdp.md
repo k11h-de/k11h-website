@@ -34,9 +34,9 @@ Für zwei Gruppen wird es verbindlicher:
 
 ### Wobei ich unterstütze
 
-- **[VDP-Konzept]({filename}/pages/business.md#bug-bounty):** Regeln, Meldeweg und Triage-Prozess
-- **[Penetrationstest]({filename}/pages/business.md#pentest):** Schwachstellen finden, bewerten und dokumentieren
-- **[Workshop]({filename}/pages/business.md#workshop):** Web-App-Security für Entwicklung und Betrieb
+- **[VDP-Konzept]({filename}/pages/bug-bounty.md):** Regeln, Meldeweg und Triage-Prozess
+- **[Penetrationstest]({filename}/pages/pentest.md):** Schwachstellen finden, bewerten und dokumentieren
+- **[Workshop]({filename}/pages/workshop.md):** Web-App-Security für Entwicklung und Betrieb
 
 Damit ist NIS-2 nicht komplett erledigt, aber der Teil rund um Schwachstellen gut vorbereitet. Schreiben Sie mir: [mail@k11h.de](mailto:mail@k11h.de?subject=VDP%20und%20NIS-2).
 

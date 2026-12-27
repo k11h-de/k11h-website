@@ -26,4 +26,4 @@ Automated scanners find a lot but assess very little. Whether an anomaly is a re
 
 bbot-ui is open source (MIT licence): [github.com/k11h-de/bbot-ui](https://github.com/k11h-de/bbot-ui){:target="_blank"}.
 
-If you want to know what your own attack surface looks like from the outside: that is part of my [web application assessment](/business-en.html).
+If you want to know what your own attack surface looks like from the outside: that is part of my [web application assessment](/pentest-en.html).

@@ -25,4 +25,4 @@ Die Grenzen: Derzeit werden nur GET-Parameter geprüft, und reflektiertes XSS is
 
 Am besten gegen eine absichtlich verwundbare Testseite wie `ginandjuice.shop` von PortSwigger, und nur gegen Ziele, für die Sie eine Erlaubnis haben. Quellcode und Anleitung: [github.com/k11h-de/bbot-module-xsspop](https://github.com/k11h-de/bbot-module-xsspop){:target="_blank"}.
 
-Solche automatisierten Vorprüfungen sind ein Baustein meiner [Web-App-Analyse](/business.html). Die eigentliche Arbeit beginnt danach: Ergebnisse einordnen und erklären, was zu tun ist.
+Solche automatisierten Vorprüfungen sind ein Baustein meiner [Web-App-Analyse](/pentest.html). Die eigentliche Arbeit beginnt danach: Ergebnisse einordnen und erklären, was zu tun ist.

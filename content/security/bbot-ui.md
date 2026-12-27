@@ -26,4 +26,4 @@ Automatische Scanner finden viel, bewerten aber wenig. Ob eine Auffälligkeit ei
 
 bbot-ui ist Open Source (MIT-Lizenz): [github.com/k11h-de/bbot-ui](https://github.com/k11h-de/bbot-ui){:target="_blank"}.
 
-Wenn Sie wissen möchten, wie Ihre eigene Angriffsfläche von außen aussieht: Das ist Teil meiner [Web-App-Analyse](/business.html).
+Wenn Sie wissen möchten, wie Ihre eigene Angriffsfläche von außen aussieht: Das ist Teil meiner [Web-App-Analyse](/pentest.html).

@@ -25,4 +25,4 @@ The limits: only GET parameters are tested so far, and reflected XSS is not stor
 
 Ideally against a deliberately vulnerable test site such as PortSwigger's `ginandjuice.shop`, and only against targets you are authorised to test. Source code and instructions: [github.com/k11h-de/bbot-module-xsspop](https://github.com/k11h-de/bbot-module-xsspop){:target="_blank"}.
 
-Automated pre-checks like this are one building block of my [web application assessment](/business-en.html). The real work starts afterwards: putting results into context and explaining what to do.
+Automated pre-checks like this are one building block of my [web application assessment](/pentest-en.html). The real work starts afterwards: putting results into context and explaining what to do.
