@@ -22,9 +22,6 @@ My services are aimed at public authorities, mid-sized companies running their o
 ### [Workshop]({filename}/pages/workshop-en.md)
 
 Web app security for development and operations, with live demos and real vulnerabilities.
-
-1 day · **from €1,800**
-{: .offer__price }
 </div>
 </div>
 <div class="stop stop--2" id="pentest" markdown="1">
@@ -33,9 +30,6 @@ Web app security for development and operations, with live demos and real vulner
 ### [Penetration test]({filename}/pages/pentest-en.md)
 
 Your web application from an attacker's point of view, tested against OWASP. You get a report with concrete recommendations.
-
-3 days · **from €3,600**
-{: .offer__price }
 </div>
 </div>
 <div class="stop stop--3" id="bug-bounty" markdown="1">
@@ -44,14 +38,11 @@ Your web application from an attacker's point of view, tested against OWASP. You
 ### [Bug bounty & VDP]({filename}/pages/bug-bounty-en.md)
 
 A reporting channel for vulnerabilities that works: rules, rewards, triage. NIS2 already obliges many companies to handle and disclose vulnerabilities.
-
-3 days · **from €3,600**
-{: .offer__price }
 </div>
 </div>
 </div>
 
-All prices are final. As a small business under section 19 of the German VAT Act (UStG), I do not charge VAT. Offers are for businesses and public sector clients only.
+Prices are listed on the page of each service. All prices are final. As a small business under section 19 of the German VAT Act (UStG), I do not charge VAT. Offers are for businesses and public sector clients only.
 
 ## Approach and use of AI
 
@@ -61,9 +52,11 @@ A test is a sample within the agreed time frame and no guarantee that no further
 
 ## Terms {: #terms }
 
-* I work on this part-time and take on few engagements at a time. Please allow about four weeks of lead time.
-* I do not accept engagements from the publishing and education sectors.
-* Testing only takes place with written authorisation and an agreed scope.
+<div class="tiles">
+<div class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="5.500" width="16" height="14.500" rx="2"/><path d="M4 10h16M8.500 3v4M15.500 3v4"/></svg><h3>Four weeks of lead time</h3><p>I work on this part-time and take on few engagements at a time.</p></div>
+<div class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 14.500l2 2 4-4"/></svg><h3>Only with authorisation</h3><p>Testing only takes place with written authorisation and an agreed scope.</p></div>
+<div class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.500"/><path d="M6 6l12 12"/></svg><h3>Excluded sectors</h3><p>I do not accept engagements from the publishing and education sectors.</p></div>
+</div>
 
 ## Track record
 

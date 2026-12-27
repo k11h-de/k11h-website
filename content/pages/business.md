@@ -22,9 +22,6 @@ Die Leistungen richten sich an Behörden und öffentliche Auftraggeber, an mitte
 ### [Workshop]({filename}/pages/workshop.md)
 
 Web-App-Security für Entwicklung und Betrieb, mit Live-Demos und realen Schwachstellen.
-
-1 Tag · **ab 1.800 €**
-{: .offer__price }
 </div>
 </div>
 <div class="stop stop--2" id="pentest" markdown="1">
@@ -33,9 +30,6 @@ Web-App-Security für Entwicklung und Betrieb, mit Live-Demos und realen Schwach
 ### [Penetrations&shy;test]({filename}/pages/pentest.md)
 
 Ihre Web-Anwendung aus Sicht eines Angreifers, geprüft nach OWASP. Sie bekommen einen Bericht mit konkreten Empfehlungen.
-
-3 Tage · **ab 3.600 €**
-{: .offer__price }
 </div>
 </div>
 <div class="stop stop--3" id="bug-bounty" markdown="1">
@@ -44,14 +38,11 @@ Ihre Web-Anwendung aus Sicht eines Angreifers, geprüft nach OWASP. Sie bekommen
 ### [Bug Bounty & VDP]({filename}/pages/bug-bounty.md)
 
 Ein Meldeweg für Sicherheitslücken, der funktioniert: Regeln, Belohnungen, Triage. NIS-2 verpflichtet viele Unternehmen ohnehin zu Management und Offenlegung von Schwachstellen.
-
-3 Tage · **ab 3.600 €**
-{: .offer__price }
 </div>
 </div>
 </div>
 
-Alle Preise sind Endpreise. Als Kleinunternehmer berechne ich gemäß § 19 UStG keine Umsatzsteuer. Die Angebote richten sich an Unternehmen und öffentliche Auftraggeber.
+Preise stehen auf der Seite der jeweiligen Leistung. Alle Preise sind Endpreise. Als Kleinunternehmer berechne ich gemäß § 19 UStG keine Umsatzsteuer. Die Angebote richten sich an Unternehmen und öffentliche Auftraggeber.
 
 ## Arbeitsweise und KI-Einsatz
 
@@ -61,9 +52,11 @@ Ein Test ist eine Stichprobe im vereinbarten Zeitraum und keine Garantie, dass k
 
 ## Rahmenbedingungen {: #rahmen }
 
-* Ich arbeite nebenberuflich und nehme wenige Aufträge parallel an. Planen Sie etwa vier Wochen Vorlauf ein.
-* Aufträge aus der Verlags- und Bildungsbranche nehme ich nicht an.
-* Tests finden nur mit schriftlicher Freigabe und festgelegtem Scope statt.
+<div class="tiles">
+<div class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="5.500" width="16" height="14.500" rx="2"/><path d="M4 10h16M8.500 3v4M15.500 3v4"/></svg><h3>Vier Wochen Vorlauf</h3><p>Ich arbeite nebenberuflich und nehme wenige Aufträge parallel an.</p></div>
+<div class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 14.500l2 2 4-4"/></svg><h3>Nur mit Freigabe</h3><p>Tests finden nur mit schriftlicher Freigabe und festgelegtem Scope statt.</p></div>
+<div class="tile"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.500"/><path d="M6 6l12 12"/></svg><h3>Ausgenommene Branchen</h3><p>Aufträge aus der Verlags- und Bildungsbranche nehme ich nicht an.</p></div>
+</div>
 
 ## Erfolge
 

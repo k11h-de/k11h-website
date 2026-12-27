@@ -325,3 +325,55 @@ th { background: var(--surface-2); font-weight: 600; color: var(--fg-2); }
 .offers--path + p { margin-top: 1.5rem; }
 .offer__price strong { white-space: nowrap; }
 @media (min-width: 56.01rem) and (max-width: 64rem) { .offer { padding: 1rem .9rem; } .offer h3 { font-size: 1rem; } }
+
+/* ---------- graphics on the service pages, achievements, tiles ---------- */
+:root { --art-ink: var(--logo-ink); }
+.wins, .tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.win, .tile, .date { padding: 1.2rem; background: var(--surface-2); border-radius: 12px; }
+.win p, .tile p { margin: 0 0 .5rem; font-size: .95rem; line-height: 1.55; }
+.win h3, .tile h3 { margin: 0 0 .4rem; font-size: 1.1rem; }
+.win > a, .win--lead a { font-size: .95rem; font-weight: 600; }
+.win--lead { grid-column: 1 / -1; display: grid; grid-template-columns: 13rem minmax(0, 1fr); gap: 1.8rem; align-items: center; padding: 1.5rem; }
+.win--lead h3 { font-size: 1.45rem; }
+.win--lead p { font-size: 1rem; }
+.win .win__big { margin: 0 0 .5rem; font-size: 1.45rem; font-weight: 700; line-height: 1.25; letter-spacing: -.02em; }
+.win__big a { margin-right: .35em; white-space: nowrap; }
+.gauge { display: block; width: 100%; height: auto; }
+.gauge path { fill: none; stroke-width: 18; }
+.gauge .gauge__track { stroke: var(--line); }
+.gauge text { font: 700 46px var(--sans); fill: var(--fg); }
+.gauge .gauge__unit { font-size: 15px; font-weight: 600; fill: var(--fg-2); }
+.ico { display: block; width: 2rem; height: 2rem; margin-bottom: .7rem; fill: none; stroke: var(--teal); stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.dates { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-bottom: 1.1em; }
+.date p { margin: 0; font-size: .95rem; line-height: 1.6; }
+.date .date__when { margin-bottom: .7rem; font-size: 1.15rem; font-weight: 700; line-height: 1.3; }
+.date__when span { display: block; font-size: .95rem; font-weight: 600; color: var(--teal); }
+.price strong { display: block; font-size: 1.7rem; line-height: 1.3; letter-spacing: -.02em; }
+.layers { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 1.8rem; align-items: center; }
+.layers__art, .flow__art { display: block; width: 100%; height: auto; }
+.layers__art text { font: 700 15px var(--sans); fill: #14191f; }
+.layers__core { stroke: var(--art-ink); }
+.layers__path { fill: none; stroke: var(--fg-2); stroke-width: 2.5; stroke-dasharray: 2 8; stroke-linecap: round; }
+.layers__src { fill: none; stroke: var(--art-ink); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+.flow__pipe { fill: none; stroke: var(--line); stroke-width: 3; stroke-linecap: round; }
+.flow__back { fill: none; stroke: var(--fg-2); stroke-width: 2.5; stroke-dasharray: 2 8; stroke-linecap: round; }
+.flow__tip { fill: none; stroke: var(--fg-2); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.nums { list-style: none; margin: 0; padding: 0; counter-reset: n; }
+.nums .num { position: relative; margin: 0 0 1.1rem; padding-left: 2.6rem; font-size: .95rem; line-height: 1.55; counter-increment: n; }
+.num::before { content: counter(n); position: absolute; left: 0; top: 0; display: grid; place-items: center; width: 1.8rem; height: 1.8rem; border-radius: 50%; background: var(--n); color: #14191f; font-weight: 700; font-size: .9rem; }
+.num strong { display: block; font-size: 1.05rem; }
+.num--t { --n: #72aec0; } .num--o { --n: #eaa258; } .num--r { --n: #e38b8b; } .num--g { --n: #b9b6c0; }
+.nums--row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.2rem; margin-top: 1rem; }
+.nums--row .num { margin: 0; padding: 2.3rem 0 0; }
+@media (max-width: 44rem) {
+  .wins, .tiles, .dates, .layers { grid-template-columns: minmax(0, 1fr); }
+  .win--lead { grid-template-columns: minmax(0, 1fr); gap: .8rem; }
+  .gauge { width: 11rem; }
+  .nums--row { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+  .nums--row .num { padding: 0 0 0 2.6rem; }
+}
+@media (min-width: 56.01rem) and (max-width: 64rem) {
+  .win, .tile { padding: 1rem .9rem; }
+  .win--lead { grid-template-columns: 10rem minmax(0, 1fr); }
+  .win .win__big { font-size: 1.25rem; }
+}
