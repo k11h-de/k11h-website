@@ -39,7 +39,7 @@ Nebenberuflich biete ich das als [k11h SecOps Services](/business.html) an.
 <div class="wins">
 <div class="win"><p class="win__big">CVSS 9.1</p><p>Kritische Lücke in OpenCloud, <span class="nw">CVE-2026-150156</span>, Dezember 2026</p><a href="{filename}/security/opencloud-advisory.md">Zum Advisory-Artikel</a></div>
 <div class="win"><p class="win__big">SLAC 2026</p><p>Workshop „Web App Security &amp; Bug Bounty Lessons Learned“</p><a href="{filename}/security/conference.md">Zum Workshop</a></div>
-<div class="win"><p class="win__big">Mit Erlaubnis</p><p>Ich teste nur mit Autorisierung und melde kostenlos und ohne Bedingung.</p><a href="{filename}/pages/disclosure.md">So melde ich</a></div>
+<div class="win"><p class="win__big">Vertraulich</p><p>Ich melde Schwachstellen vertraulich, kostenlos und ohne Bedingung.</p><a href="{filename}/pages/disclosure.md">So melde ich</a></div>
 </div>
 
 Profile: [Intigriti](https://app.intigriti.com/profile/karsten_berlin){:target="_blank"} · [HackerOne](https://hackerone.com/k11h){:target="_blank"}
