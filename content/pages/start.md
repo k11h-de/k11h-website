@@ -55,7 +55,7 @@ Ein Meldeweg für Sicherheitslücken, der funktioniert: Regeln, Belohnungen, Tri
 
 <div class="proof" markdown="1">
 **CVSS 9.1**{: .proof__score }
-Kritische Lücke in OpenCloud gefunden und gemeldet, seit Dezember 2026 behoben. [Zum Advisory-Artikel]({filename}/security/opencloud-advisory.md)
+Kritische Lücke in OpenCloud (CVE-2026-150156) gefunden und gemeldet, seit Dezember 2026 behoben. [Zum Advisory-Artikel]({filename}/security/opencloud-advisory.md)
 </div>
 
 * **Öffentlicher Dank** für gemeldete Schwachstellen, unter anderem von [IBM](https://www.ibm.com/support/pages/node/6610583){:target="_blank"}, [Bayer](https://www.bayer.com/en/about-us/explore-bayer/corporate-compliance/cybersecurity-hall-of-fame){:target="_blank"} und der [init AG](https://www.init.de/security/thanks/){:target="_blank"}

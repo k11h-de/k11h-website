@@ -53,7 +53,7 @@ A reporting channel for vulnerabilities that works: rules, rewards, triage. NIS2
 
 <div class="proof" markdown="1">
 **CVSS 9.1**{: .proof__score }
-Critical vulnerability in OpenCloud, found and reported by me, fixed since December 2026. [Read the advisory article]({filename}/security/opencloud-advisory-en.md)
+Critical vulnerability in OpenCloud (CVE-2026-150156), found and reported by me, fixed since December 2026. [Read the advisory article]({filename}/security/opencloud-advisory-en.md)
 </div>
 
 * **Public acknowledgements** for reported vulnerabilities, including [IBM](https://www.ibm.com/support/pages/node/6610583){:target="_blank"}, [Bayer](https://www.bayer.com/en/about-us/explore-bayer/corporate-compliance/cybersecurity-hall-of-fame){:target="_blank"} and [init AG](https://www.init.de/security/thanks/){:target="_blank"}

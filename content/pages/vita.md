@@ -63,7 +63,7 @@ Betroffene Organisationen nenne ich nur, wenn sie selbst öffentlich danken.
 
 ### advisories
 
-* Security Advisory [OpenCloud, kritisch (CVSS 9.1)]({filename}/security/opencloud-advisory.md), Dezember 2026
+* Security Advisory [OpenCloud, kritisch (CVSS 9.1, CVE-2026-150156)]({filename}/security/opencloud-advisory.md), Dezember 2026
 
 ### vorträge
 
