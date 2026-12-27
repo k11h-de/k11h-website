@@ -7,7 +7,7 @@ Summary: Web application penetration testing based on OWASP, security workshops 
 
 # k11h SecOps Services
 
-> **Engagements from January 2027.** Enquiries are welcome now: [mail@k11h.de](mailto:mail@k11h.de?subject=Enquiry)
+> Enquiries are welcome by email: [mail@k11h.de](mailto:mail@k11h.de?subject=Enquiry)
 
 I analyse the security of web applications, train development and operations teams, and design bug bounty and vulnerability disclosure programmes. I deliver all services personally and on my own responsibility.
 
