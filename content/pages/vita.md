@@ -1,9 +1,9 @@
-Title: vita
+Title: über mich
 slug: vita
 lang: de
 menu_item: 2
 Summary: Karsten Brusch, IT Security Engineer in Berlin: Penetrationstests für Web-Anwendungen, Security-Workshops und Bug-Bounty-Programme, mit rund 20 Jahren Erfahrung in Betrieb, DevOps und Cloud.
-Seo_title: Vita: Karsten Brusch, IT Security Engineer in Berlin | k11h SecOps
+Seo_title: Über mich: Karsten Brusch, IT Security Engineer in Berlin | k11h SecOps
 
 <p class='portrait' markdown="1">![Porträt Karsten Brusch]({static}/images/portrait-web.jpg){: width="531" height="520"}</p>
 

@@ -19,7 +19,7 @@
             <span class="side__title">{{ SITETITLE }}</span>
             {%- if SITESUBTITLE %}<span class="side__sub">{{ SITESUBTITLE }}</span>{% endif %}
           </span>
-          <span class="prompt" aria-hidden="true"><span class="prompt__user">karsten</span><span class="prompt__at">@</span><span class="prompt__host">k11h</span><span class="prompt__path">:~/{{ active if active != 'start' else '' }}</span><span class="prompt__sign">$</span><span class="cursor"></span></span>
+          <span class="prompt" aria-hidden="true"><span class="prompt__user">karsten</span><span class="prompt__at">@</span><span class="prompt__host">k11h</span><span class="prompt__path">:~/{{ {'start': '', 'vita': 'about'}.get(active, active) }}</span><span class="prompt__sign">$</span><span class="cursor"></span></span>
         </a>
         <nav class="side__nav" aria-label="main">
           {#- pages with menu_item 1-4, then LINKS (blog); start (0) is the logo link, legal pages (>= 5) are in the footer -#}
