@@ -2,6 +2,7 @@ Title: Impressum
 slug: impress
 lang: de
 menu_item: 8
+Summary: Impressum von k11h SecOps, Karsten Brusch, Berlin.
 
 # Impressum
 
@@ -15,7 +16,7 @@ Deutschland
 
 ## Kontakt
 
-Telefon: +49 30 50341959<br>
+Telefon: +49 1515 6915191<br>
 E-Mail: [mail@k11h.de](mailto:mail@k11h.de)
 
 <!--
